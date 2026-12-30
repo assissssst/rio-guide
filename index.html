@@ -510,7 +510,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
     <div class="eyebrow">Рио · Гастрономия</div>
     <h1>Где поесть</h1>
     <p>Европейская, славянская, ПП, бразильская, кондитерские и доставка · 🏖️ — места в Барре</p>
-    <div class="stats"><div><b>58</b><span>мест</span></div><div><b>20</b><span>в Барре</span></div><div><b>5</b><span>своя доставка</span></div><div><b>3</b><span>приложения</span></div></div>
+    <div class="stats"><div><b>72</b><span>места</span></div><div><b>20</b><span>в Барре</span></div><div><b>16</b><span>Michelin</span></div><div><b>5</b><span>своя доставка</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="food">
@@ -521,6 +521,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <button class="chip" aria-pressed="false" data-f="br">🇧🇷 Бразильская</button>
       <button class="chip" aria-pressed="false" data-f="bake">🥐 Кондитерские</button>
       <button class="chip" aria-pressed="false" data-f="del">🛵 Доставка</button>
+      <button class="chip" aria-pressed="false" data-f="michelin">⭐ Michelin</button>
     </div>
 
     <div data-group="eu">
@@ -690,9 +691,6 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
         <article class="card"><div class="tag gold">Por quilo · Ипанема</div><h3>Frontera</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Visconde de Pirajá, 128</div><p>Горячий буфет + суши-стойка. Одно из лучших по цене мест для обеда в Ипанеме. С 12:00 очередь — лучше прийти к 11:45.</p><span class="pill">Выгодно</span>
           <div class="actions"><a class="btn" data-map="Frontera, Rua Visconde de Pirajá 128, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
-        <article class="card"><div class="tag red">Michelin · Ботафогу</div><h3>Lasai</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Irajá, 191</div><p>Дегустационное меню, овощи с собственных органических огородов.</p>
-          <div class="actions"><a class="btn" data-map="Lasai, Rua Conde de Irajá 191, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Ботеко · Санта-Тереза</div><h3>Bar do Mineiro</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Paschoal Carlos Magno, 99</div>
           <p>Классический бар кухни штата Минас-Жерайс: фейжоада, вяленое мясо, фасоль. Рядом с Largo dos Guimarães.</p>
@@ -803,6 +801,81 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <p class="note">У Parmê есть точки в Барре и Recreio — на сайте выбери ближайшую. Хочешь заказать у конкретного ресторана — найди его в iFood или Rappi; ещё стоит заглянуть в Instagram заведения: иногда там указан собственный сайт или WhatsApp для заказа. Keeta (Meituan) в Рио не работает.</p>
     </div>
 
+    <div data-group="michelin">
+      <h2 class="sec">⭐ Michelin — звёзды</h2>
+      <p class="note">По гиду <strong>Michelin Rio &amp; São Paulo 2026</strong> (объявлен 13 апреля 2026). Ресторанов с 3 звёздами в Рио нет. В Барре звёздных и Bib Gourmand нет — всё в Зоне Сул. Почти везде нужна бронь заранее. <strong>Cipriani</strong> (Copacabana Palace) имел звезду в 2025; в списках 2026 его называет только Visit Rio, поэтому здесь не указан.</p>
+      <div class="grid">
+        <article class="card"><div class="tag red">2★ · Ботафогу</div><h3>Lasai</h3>
+          <span class="pill gold">⭐⭐ 2 звезды</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Irajá, 191</div><p>Шеф Rafa Costa e Silva. Дегустационное меню, овощи с собственных органических огородов.</p>
+          <div class="actions"><a class="btn" data-map="Lasai, Rua Conde de Irajá 191, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">2★ · Леблон</div><h3>Oro</h3>
+          <span class="pill gold">⭐⭐ 2 звезды</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. General San Martin, 889</div><p>Шеф Felipe Bronze. Авангардная бразильская кухня (так на сайте ресторана).</p>
+          <div class="actions"><a class="btn" href="https://ororestaurante.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Сайт</a><a class="btn" data-map="Oro, Rua General San Martin 889, Leblon, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">1★ · Леблон</div><h3>Madame Olympe</h3>
+          <span class="pill gold">⭐ 1 звезда</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Bernadotte, 26</div><p>Новая звезда 2026. Шефы Claude Troisgros и Jessica Trindade. 24 места; меню из 8 подач — R$ 540, из 4 — R$ 440 (по данным Folha PE).</p>
+          <div class="actions"><a class="btn call" href="tel:+5521994830075"><span class="emo" aria-hidden="true">📞</span>21 99483-0075</a><a class="btn" data-map="Madame Olympe, Rua Conde de Bernadotte 26, Leblon, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">1★ · Леблон</div><h3>San Omakase</h3>
+          <span class="pill gold">⭐ 1 звезда</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Bernadotte, 26, loja 103</div><p>Японский омакасе на 1-м этаже торгового центра. Ср–Сб 20:00–00:00, около R$ 740 без вина (Time Out). Бронь — напрямую.</p>
+          <div class="actions"><a class="btn call" href="tel:+552121125199"><span class="emo" aria-hidden="true">📞</span>21 2112-5199</a><a class="btn" data-map="San Omakase, Rua Conde de Bernadotte 26, Leblon, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">1★ · Ипанема</div><h3>Oseille</h3>
+          <span class="pill gold">⭐ 1 звезда</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Joana Angélica, 155</div><p>Ресторан шефа Thomas Troisgros.</p>
+          <div class="actions"><a class="btn" data-map="Oseille, Rua Joana Angélica 155, Ipanema, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">1★ · Ботафогу</div><h3>Oteque</h3>
+          <span class="pill gold">⭐ 1 звезда</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Irajá, 581</div><p>Была 2 звезды, с 2025 — одна.</p>
+          <div class="actions"><a class="btn" data-map="Oteque, Rua Conde de Irajá 581, Botafogo, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">1★ · Жардин-Ботанику</div><h3>Casa 201</h3>
+          <span class="pill gold">⭐ 1 звезда</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Lopes Quintas, 201</div><p>В 2026 Raphael Zanon из Casa 201 получил премию Michelin за сервис.</p>
+          <div class="actions"><a class="btn" data-map="Casa 201, Rua Lopes Quintas 201, Jardim Botânico, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">1★ · Копакабана</div><h3>Mee</h3>
+          <span class="pill gold">⭐ 1 звезда</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Atlântica, 1702 (в отеле Copacabana Palace)</div><p>Паназиатская кухня.</p>
+          <div class="actions"><a class="btn" data-map="Mee Copacabana Palace"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <h3 class="sub">😋 Bib Gourmand — хорошо и недорого</h3>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Bib · Ипанема</div><h3>Koral</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Barão da Torre, 446</div><p>Новинка 2026. Шеф Pedro Coronha получил премию Michelin «Молодой шеф».</p>
+          <div class="actions"><a class="btn" data-map="Koral, Rua Barão da Torre 446, Ipanema, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib · Ипанема</div><h3>Artigiano</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Epitácio Pessoa, 204</div><p>Итальянская кухня региона Эмилия-Романья.</p>
+          <div class="actions"><a class="btn" data-map="Artigiano, Avenida Epitácio Pessoa 204, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib · Ипанема</div><h3>Pici Trattoria</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Barão da Torre, 348</div><p>Траттория.</p>
+          <div class="actions"><a class="btn" data-map="Pici Trattoria, Rua Barão da Torre 348, Ipanema, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib · Ипанема</div><h3>Didier</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Vinicius de Moraes, 124</div>
+          <div class="actions"><a class="btn" data-map="Didier, Rua Vinicius de Moraes 124, Ipanema, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib · Ботафогу</div><h3>Sult</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Fernandes Guimarães, 77</div><p>Индустриальный интерьер, открытая кухня.</p>
+          <div class="actions"><a class="btn" data-map="Sult, Rua Fernandes Guimarães 77, Botafogo, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib · Ботафогу</div><h3>Miam Miam</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. General Góis Monteiro, 34</div>
+          <div class="actions"><a class="btn" data-map="Miam Miam, Rua General Góis Monteiro 34, Botafogo, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib</div><h3>Brota</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Адрес не подтвердила — уточните на карте</div>
+          <div class="actions"><a class="btn" data-map="Brota restaurante Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Bib</div><h3>Maria e o Boi</h3>
+          <span class="pill">😋 Bib Gourmand</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Адрес не подтвердила — уточните на карте</div>
+          <div class="actions"><a class="btn" data-map="Maria e o Boi restaurante Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <p class="note">Bib Gourmand — отметка Michelin за хорошую еду по разумной цене. Одна статья относит к Bib Gourmand Рио 2026 ещё <strong>Tanit</strong>, другие источники — нет. Звёзды и часы проверяйте на <a href="https://guide.michelin.com/br/pt_BR/rio-de-janeiro-region/rio-de-janeiro/restaurants" target="_blank" rel="noopener">guide.michelin.com</a>.</p>
+    </div>
+
     <div data-group="other">
       <h2 class="sec">🌏 Другие кухни и места</h2>
       <div class="grid">
@@ -815,9 +888,6 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
         <article class="card"><div class="tag gold">Фастфуд · сеть из Рио</div><h3>Koni</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>Много точек</div><p>Японский фастфуд: темаки (рожки из нори). Сеть основана в Рио.</p>
           <div class="actions"><a class="btn" href="https://www.koni.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>koni.com.br</a><a class="btn" data-map="Koni Store Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
-        <article class="card"><div class="tag red">Michelin · Копакабана</div><h3>Mee</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Atlântica, 1702 (в отеле Copacabana Palace)</div><p>Паназиатская кухня, звезда Michelin.</p>
-          <div class="actions"><a class="btn" data-map="Mee Copacabana Palace"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">У пляжа · Барра</div><h3>Hollandaise</h3>
           <span class="pill gold">🏖️ Барра</span>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>На пляже, у отеля Windsor Barra</div><p>Кафе-ресторан прямо на берегу.</p>
@@ -829,7 +899,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       </div>
     </div>
 
-    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a> · <a href="https://www.riotur.rio/en/restaurants/mocellin-steak" target="_blank" rel="noopener">Riotur — Mocellin</a> · <a href="https://blog.espaces.com.br/restaurantes-barra-da-tijuca/" target="_blank" rel="noopener">Espaces — рестораны Барры</a> · <a href="https://www.tripadvisor.com/Restaurants-g303506-zfn15621792-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Барра</a> · <a href="https://www.yelp.com/search?find_desc=Restaurants&find_loc=Barra+da+Tijuca%2C+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener">Yelp — Барра</a> · <a href="https://bafafa.com.br/mais-coisas/jornal-bafafa/fundado-em-1948-restaurante-a-polonesa-fecha-as-portas-em-copacabana" target="_blank" rel="noopener">Bafafá — закрытие A Polonesa</a> · <a href="https://www.tripadvisor.com/ShowUserReviews-g303509-d2235358-r524974163-Dona_Irene-Teresopolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Dona Irene</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303504-d28147070-Reviews-Romano_Russo-Petropolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Romano Russo</a> · <a href="https://planrio.com/best-padarias-rio" target="_blank" rel="noopener">PlanRio — пекарни</a> · <a href="https://planrio.com/best-pao-de-queijo-rio" target="_blank" rel="noopener">PlanRio — pão de queijo</a> · <a href="https://riodejaneiroportal.com.br/as-melhores-docerias-na-barra-da-tijuca-no-rj/" target="_blank" rel="noopener">Кондитерские Барры</a> · <a href="https://visitrio.com.br/padarias-artesanais-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — пекарни</a> · <a href="https://www.odiariodeumaviajante.com.br/locais-para-tomar-cafe-na-barra-da-tijuca/" target="_blank" rel="noopener">Завтраки в Барре</a> · <a href="https://visitrio.com.br/restaurantes-franceses-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — французские</a> · <a href="https://youmustgo.com.br/8-restaurantes-franceses-no-rio/" target="_blank" rel="noopener">You Must Go — французские</a> · <a href="https://www.foodtosave.com.br/onde-estamos/rj/rio-de-janeiro/barra-da-tijuca/mr-fit-fast-food-saudavel" target="_blank" rel="noopener">Mr. Fit</a> · <a href="https://www.barradatijuca.com.br/canal/restaurante/vegan-way-barra/" target="_blank" rel="noopener">Vegan Way Barra</a> · <a href="https://www.barradatijuca.com.br/canal/restaurante/vegano/" target="_blank" rel="noopener">Веган в Барре</a> · <a href="https://diariosgastronomicos.com.br/bar-do-mineiro-da-carne-seca-ao-impecavel-feijao/" target="_blank" rel="noopener">Bar do Mineiro</a></p>
+    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a> · <a href="https://www.riotur.rio/en/restaurants/mocellin-steak" target="_blank" rel="noopener">Riotur — Mocellin</a> · <a href="https://blog.espaces.com.br/restaurantes-barra-da-tijuca/" target="_blank" rel="noopener">Espaces — рестораны Барры</a> · <a href="https://www.tripadvisor.com/Restaurants-g303506-zfn15621792-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Барра</a> · <a href="https://www.yelp.com/search?find_desc=Restaurants&find_loc=Barra+da+Tijuca%2C+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener">Yelp — Барра</a> · <a href="https://bafafa.com.br/mais-coisas/jornal-bafafa/fundado-em-1948-restaurante-a-polonesa-fecha-as-portas-em-copacabana" target="_blank" rel="noopener">Bafafá — закрытие A Polonesa</a> · <a href="https://www.tripadvisor.com/ShowUserReviews-g303509-d2235358-r524974163-Dona_Irene-Teresopolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Dona Irene</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303504-d28147070-Reviews-Romano_Russo-Petropolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Romano Russo</a> · <a href="https://planrio.com/best-padarias-rio" target="_blank" rel="noopener">PlanRio — пекарни</a> · <a href="https://planrio.com/best-pao-de-queijo-rio" target="_blank" rel="noopener">PlanRio — pão de queijo</a> · <a href="https://riodejaneiroportal.com.br/as-melhores-docerias-na-barra-da-tijuca-no-rj/" target="_blank" rel="noopener">Кондитерские Барры</a> · <a href="https://visitrio.com.br/padarias-artesanais-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — пекарни</a> · <a href="https://www.odiariodeumaviajante.com.br/locais-para-tomar-cafe-na-barra-da-tijuca/" target="_blank" rel="noopener">Завтраки в Барре</a> · <a href="https://visitrio.com.br/restaurantes-franceses-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — французские</a> · <a href="https://youmustgo.com.br/8-restaurantes-franceses-no-rio/" target="_blank" rel="noopener">You Must Go — французские</a> · <a href="https://www.foodtosave.com.br/onde-estamos/rj/rio-de-janeiro/barra-da-tijuca/mr-fit-fast-food-saudavel" target="_blank" rel="noopener">Mr. Fit</a> · <a href="https://www.barradatijuca.com.br/canal/restaurante/vegan-way-barra/" target="_blank" rel="noopener">Vegan Way Barra</a> · <a href="https://www.barradatijuca.com.br/canal/restaurante/vegano/" target="_blank" rel="noopener">Веган в Барре</a> · <a href="https://diariosgastronomicos.com.br/bar-do-mineiro-da-carne-seca-ao-impecavel-feijao/" target="_blank" rel="noopener">Bar do Mineiro</a> · <a href="https://www.cnnbrasil.com.br/viagemegastronomia/gastronomia/guia-michelin-2026-lista-completa-dos-restaurantes-brasileiros/" target="_blank" rel="noopener">CNN Brasil — Michelin 2026</a> · <a href="https://informa-rio.com/2026/04/14/restaurantes-rio-de-janeiro-estrela-michelin-2026" target="_blank" rel="noopener">Informa Rio — звёзды 2026</a> · <a href="https://visitrio.com.br/restaurantes-estrela-michelin-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — адреса звёздных</a> · <a href="https://guide.michelin.com/br/pt_BR/rio-de-janeiro-region/rio-de-janeiro/restaurant/san-omakase-room" target="_blank" rel="noopener">Michelin — San Omakase</a> · <a href="https://www.folhape.com.br/sabores/madame-olympe/502602/" target="_blank" rel="noopener">Folha PE — Madame Olympe</a> · <a href="https://exame.com/casual/bib-gourmand-2026-seis-restaurantes-brasileiros-entram-na-lista-dos-mais-acessiveis-do-michelin/" target="_blank" rel="noopener">Exame — Bib Gourmand 2026</a> · <a href="https://visitrio.com.br/guia-michelin-no-rio-tour-pelos-restaurantes-cariocas-no-bib-gourmand/" target="_blank" rel="noopener">Visit Rio — Bib Gourmand</a></p>
   </main>
 </section>
 
