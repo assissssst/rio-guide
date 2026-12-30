@@ -175,6 +175,12 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 .upd a{color:var(--muted)}
 @media(max-width:520px){.fx-grid{grid-template-columns:1fr}.wx{flex-direction:column-reverse}.wx-r{text-align:left}}
 
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;align-items:start}
+.ph-grid .panel{margin:0}
+.panel li.ph{align-items:center;justify-content:space-between}
+.panel li.ph span{line-height:1.45}
+.panel li.ph .btn{flex:none;min-width:44px;min-height:40px;justify-content:center}
+.note a{color:var(--accent)}
 /* эмодзи и фото-шапки */
 .emo{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:16px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 .addr .emo{font-size:13px;margin-top:2px}
@@ -257,7 +263,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
 
     <h2 class="sec">🧭 Разделы</h2>
     <div class="tiles">
-      <a class="tile t1" href="#med"><span class="emo" aria-hidden="true">🏥</span><b>Медицина</b><span>Больницы 24/7, аптеки, номера</span></a>
+      <a class="tile t1" href="#med"><span class="emo" aria-hidden="true">🏥</span><b>Медицина</b><span>13 больниц, UPA, 19 аптек 24/7</span></a>
       <a class="tile t2" href="#food"><span class="emo" aria-hidden="true">🍽️</span><b>Еда</b><span>Классика Рио и доставка</span></a>
       <a class="tile t3" href="#shops"><span class="emo" aria-hidden="true">🛍️</span><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
       <a class="tile t4" href="#online"><span class="emo" aria-hidden="true">💻</span><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
@@ -279,8 +285,8 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <div class="hero photo" style="--img:url('img/med.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Здоровье</div>
     <h1>Медицина</h1>
-    <p>Больницы с круглосуточной неотложкой, аптеки 24 часа и экстренные номера</p>
-    <div class="stats"><div><b>9</b><span>больниц</span></div><div><b>3</b><span>аптеки 24/7</span></div></div>
+    <p>Больницы с круглосуточной неотложкой, пункты UPA, аптеки 24 часа по районам и экстренные номера</p>
+    <div class="stats"><div><b>13</b><span>больниц</span></div><div><b>3</b><span>UPA / CER</span></div><div><b>19</b><span>аптек 24/7</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="med">
@@ -324,11 +330,31 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. General Polidoro, 192</div>
           <p>Боль в груди, одышка, подозрение на инфаркт.</p>
           <div class="actions"><a class="btn" data-map="Hospital Pró-Cardíaco, Rua General Polidoro 192, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag red">Частная · Гавеа · Rede D’Or</div><h3>Clínica São Vicente</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. João Borges, 204</div>
+          <p>Неотложка 24 часа, стационар, реанимация, онкология.</p>
+          <div class="actions"><a class="btn call" href="tel:+552125294422"><span class="emo" aria-hidden="true">📞</span>21 2529-4422</a><a class="btn" data-map="Clínica São Vicente, Rua João Borges 204, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag red">Частная · Умаита</div><h3>Casa de Saúde São José</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Macedo Sobrinho, 21</div>
+          <p>Крупная частная больница рядом с Ботафогу.</p>
+          <div class="actions"><a class="btn" data-map="Casa de Saúde São José, Rua Macedo Sobrinho 21, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag red">Частная · Сан-Кристован · Rede D’Or</div><h3>Hospital Quinta D’Or</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Almirante Baltazar, 435</div>
+          <p>Напротив парка Quinta da Boa Vista. Неотложка 24 часа.</p>
+          <div class="actions"><a class="btn" data-map="Hospital Quinta D’Or, Rua Almirante Baltazar 435, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag red">Частная · Тижука / Маракана</div><h3>Hospital Badim</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. São Francisco Xavier, 390</div>
+          <p>Частная больница для северной части города.</p>
+          <div class="actions"><a class="btn" data-map="Hospital Badim, Rua São Francisco Xavier 390, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="public">
-      <h2 class="sec">🏛️ Государственные (SUS — бесплатно, 24 часа)</h2>
+      <h2 class="sec">🏛️ Государственные и UPA (SUS — бесплатно, 24 часа)</h2>
       <div class="grid">
         <article class="card"><div class="tag blue">Муниципальная · Леблон / Гавеа</div><h3>Hospital Municipal Miguel Couto</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Mário Ribeiro, 117</div>
@@ -344,11 +370,26 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praça da República, 111</div>
           <p>Крупная скоропомощная больница в центре города.</p>
           <div class="actions"><a class="btn call" href="tel:+552131112611"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-2611</a><a class="btn" data-map="Hospital Municipal Souza Aguiar, Praça da República 111, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag blue">UPA · Копакабана · 24 часа</div><h3>UPA 24h Copacabana</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Siqueira Campos, 129</div>
+          <p>Пункт неотложной помощи: температура, травмы, отравления. Бесплатно.</p>
+          <div class="actions"><a class="btn" data-map="UPA 24h Copacabana, Rua Siqueira Campos 129, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag blue">UPA · Ботафогу · 24 часа</div><h3>UPA 24h Botafogo</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. São Clemente, у метро Botafogo</div>
+          <p>Пункт неотложной помощи, бесплатно. Точный вход уточни в картах.</p>
+          <div class="actions"><a class="btn" data-map="UPA 24h Botafogo, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag blue">CER · Барра</div><h3>CER Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div>
+          <p>Региональный центр неотложной помощи (Centro de Emergência Regional).</p>
+          <div class="actions"><a class="btn call" href="tel:+552135507060"><span class="emo" aria-hidden="true">📞</span>21 3550-7060</a><a class="btn" data-map="CER Barra da Tijuca, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="pharm">
-      <h2 class="sec">💊 Аптеки 24 часа (Копакабана)</h2>
+      <h2 class="sec">💊 Аптеки 24 часа — Копакабана</h2>
       <div class="grid">
         <article class="card"><div class="tag">Аптека · 24/7 · доставка</div><h3>Drogaria Pacheco</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Nossa Senhora de Copacabana, 698</div>
@@ -360,11 +401,46 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
           <p>Национальная сеть, открыта круглосуточно.</p>
           <div class="actions"><a class="btn" data-map="Droga Raia, Avenida Nossa Senhora de Copacabana 919, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
-        <article class="card"><div class="tag">Аптека · 24/7 · доставка</div><h3>Drogaria Peixoto</h3>
+        <article class="card"><div class="tag">Аптека · доставка</div><h3>Drogaria Peixoto</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Figueiredo de Magalhães, 615</div>
-          <p>Круглосуточно, доставка 24 часа.</p>
+          <p>Доставка ночью. В справочниках часы расходятся: в одном — 24 часа, в другом — 7:00–23:00. Перед походом позвони.</p>
           <div class="actions"><a class="btn call" href="tel:+552138166969"><span class="emo" aria-hidden="true">📞</span>21 3816-6969</a><a class="btn" data-map="Drogaria Peixoto, Rua Figueiredo de Magalhães 615, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+
+        <article class="card"><div class="tag ">Аптека · 24/7</div><h3>Drogaria Venancio</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Nossa Senhora de Copacabana, 738</div>
+          <p>Сеть аптек Рио, точка в Копакабане указана как круглосуточная.</p>
+          <div class="actions"><a class="btn" data-map="Drogaria Venancio, Avenida Nossa Senhora de Copacabana 738, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
+      <h2 class="sec">💊 Аптеки 24 часа — другие районы Зоны Сул</h2>
+      <div class="ph-grid">
+        <div class="panel"><h4>📍 Ипанема</h4><ul>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>R. Visconde de Pirajá, 592</span><a class="btn" data-map="Drogaria Pacheco, R. Visconde de Pirajá, 592, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, R. Visconde de Pirajá, 592"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Droga Raia</strong><br>R. Visconde de Pirajá, 210</span><a class="btn" data-map="Droga Raia, R. Visconde de Pirajá, 210, Rio de Janeiro" aria-label="Карта: Droga Raia, R. Visconde de Pirajá, 210"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+        </ul></div>
+        <div class="panel"><h4>📍 Леблон</h4><ul>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>Av. Ataulfo de Paiva, 1151</span><a class="btn" data-map="Drogaria Pacheco, Av. Ataulfo de Paiva, 1151, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, Av. Ataulfo de Paiva, 1151"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Cristal</strong><br>R. José Linhares, 244</span><a class="btn" data-map="Drogaria Cristal, R. José Linhares, 244, Rio de Janeiro" aria-label="Карта: Drogaria Cristal, R. José Linhares, 244"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Cristal</strong><br>R. Dias Ferreira, 420</span><a class="btn" data-map="Drogaria Cristal, R. Dias Ferreira, 420, Rio de Janeiro" aria-label="Карта: Drogaria Cristal, R. Dias Ferreira, 420"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+        </ul></div>
+        <div class="panel"><h4>📍 Гавеа и Жардин-Ботанику</h4><ul>
+          <li class="ph"><span><strong>Droga Raia</strong><br>R. Marquês de São Vicente, 22 (Shopping da Gávea)</span><a class="btn" data-map="Droga Raia, R. Marquês de São Vicente, 22, Rio de Janeiro" aria-label="Карта: Droga Raia, R. Marquês de São Vicente, 22 (Shopping da Gávea)"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>R. Jardim Botânico, 700</span><a class="btn" data-map="Drogaria Pacheco, R. Jardim Botânico, 700, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, R. Jardim Botânico, 700"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Cristal</strong><br>R. Jardim Botânico, 584</span><a class="btn" data-map="Drogaria Cristal, R. Jardim Botânico, 584, Rio de Janeiro" aria-label="Карта: Drogaria Cristal, R. Jardim Botânico, 584"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+        </ul></div>
+        <div class="panel"><h4>📍 Ботафогу и Умаита</h4><ul>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>R. São Clemente, 91</span><a class="btn" data-map="Drogaria Pacheco, R. São Clemente, 91, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, R. São Clemente, 91"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Cristal</strong><br>R. São Clemente, 12</span><a class="btn" data-map="Drogaria Cristal, R. São Clemente, 12, Rio de Janeiro" aria-label="Карта: Drogaria Cristal, R. São Clemente, 12"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Cristal</strong><br>R. do Humaitá, 261</span><a class="btn" data-map="Drogaria Cristal, R. do Humaitá, 261, Rio de Janeiro" aria-label="Карта: Drogaria Cristal, R. do Humaitá, 261"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+        </ul></div>
+        <div class="panel"><h4>📍 Фламенгу, Катете, Ларанжейрас</h4><ul>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>R. Marquês de Abrantes, 144</span><a class="btn" data-map="Drogaria Pacheco, R. Marquês de Abrantes, 144, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, R. Marquês de Abrantes, 144"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Droga Raia</strong><br>R. Marquês de Abrantes, 143</span><a class="btn" data-map="Droga Raia, R. Marquês de Abrantes, 143, Rio de Janeiro" aria-label="Карта: Droga Raia, R. Marquês de Abrantes, 143"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>FarmaHall</strong><br>R. Marquês de Abrantes, 185</span><a class="btn" data-map="FarmaHall, R. Marquês de Abrantes, 185, Rio de Janeiro" aria-label="Карта: FarmaHall, R. Marquês de Abrantes, 185"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>R. do Catete, 300</span><a class="btn" data-map="Drogaria Pacheco, R. do Catete, 300, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, R. do Catete, 300"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>R. das Laranjeiras, 430</span><a class="btn" data-map="Drogaria Pacheco, R. das Laranjeiras, 430, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, R. das Laranjeiras, 430"><span class="emo" aria-hidden="true">🗺️</span></a></li>
+        </ul></div>
+      </div>
+      <p class="note">Список круглосуточных аптек — по справочнику nool.com.br; часы иногда меняются, перед ночным походом лучше позвонить или проверить в картах. <strong>Доставка ночью:</strong> у Drogaria Cristal есть интернет-магазин с доставкой 24 часа — <a href="https://www.drogariacristalonline.com.br/" target="_blank" rel="noopener">drogariacristalonline.com.br</a>; аптеки также есть в iFood и Rappi.</p>
       <p class="note">Аптека по-португальски — <strong>farmácia</strong> или <strong>drogaria</strong>. Чтобы найти ближайшую открытую — поиск «farmácia 24 horas» в Google Maps.</p>
     </div>
 
@@ -379,7 +455,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       </div>
     </div>
 
-    <p class="src">Источники: <a href="https://www.gov.uk/government/publications/list-of-doctors--2/list-of-doctors-in-brazil" target="_blank" rel="noopener">GOV.UK — врачи в Бразилии</a> · <a href="https://www.rededorsaoluiz.com.br/emergencias" target="_blank" rel="noopener">Rede D'Or — неотложки</a> · <a href="https://www.expatarrivals.com/americas/brazil/rio-de-janeiro/healthcare-rio-de-janeiro" target="_blank" rel="noopener">Expat Arrivals</a> · <a href="https://brazil-selection.com/informations/infos-pratiques/urgence-soins-bresil-police-pompiers-hopital/" target="_blank" rel="noopener">Brazil Selection</a> · <a href="https://www.riotur.rio/informacoes-uteis/telefones-uteis-atendimentos-especiais" target="_blank" rel="noopener">Riotur</a> · <a href="https://brazil.embassy.gov.au/bras/consular.html" target="_blank" rel="noopener">Посольство Австралии (DEAT)</a> · <a href="https://www.expatfocus.com/brazil/guide/brazil-emergencies" target="_blank" rel="noopener">Expat Focus</a> · <a href="https://nool.com.br/list/204/farmacia-24-horas-rj-rio-de-janeiro-copacabana-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч</a></p>
+    <p class="src">Источники: <a href="https://www.gov.uk/government/publications/list-of-doctors--2/list-of-doctors-in-brazil" target="_blank" rel="noopener">GOV.UK — врачи в Бразилии</a> · <a href="https://www.rededorsaoluiz.com.br/emergencias" target="_blank" rel="noopener">Rede D'Or — неотложки</a> · <a href="https://www.expatarrivals.com/americas/brazil/rio-de-janeiro/healthcare-rio-de-janeiro" target="_blank" rel="noopener">Expat Arrivals</a> · <a href="https://brazil-selection.com/informations/infos-pratiques/urgence-soins-bresil-police-pompiers-hopital/" target="_blank" rel="noopener">Brazil Selection</a> · <a href="https://www.riotur.rio/informacoes-uteis/telefones-uteis-atendimentos-especiais" target="_blank" rel="noopener">Riotur</a> · <a href="https://brazil.embassy.gov.au/bras/consular.html" target="_blank" rel="noopener">Посольство Австралии (DEAT)</a> · <a href="https://www.expatfocus.com/brazil/guide/brazil-emergencies" target="_blank" rel="noopener">Expat Focus</a> · <a href="https://nool.com.br/list/204/farmacia-24-horas-rj-rio-de-janeiro-copacabana-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Копакабана</a> · <a href="https://nool.com.br/list/180/farmacia-24-horas-rj-rio-de-janeiro-zona-sul-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Зона Сул</a> · <a href="https://invexo.com.br/blog/farmacias-zona-sul/" target="_blank" rel="noopener">Invexo — аптеки Зоны Сул</a> · <a href="https://copacabana24horas.com.br/delivery-24h-copacabana/farmacias-em-copacabana/" target="_blank" rel="noopener">Copacabana 24 Horas (Venancio)</a> · <a href="https://www.rededorsaoluiz.com.br/hospital/clinicasaovicente/emergencias" target="_blank" rel="noopener">Rede D’Or — Clínica São Vicente</a> · <a href="https://www.encontrariodejaneiro.com.br/guia/hospitais-particulares-rio-de-janeiro/" target="_blank" rel="noopener">Encontra Rio — частные больницы</a> · <a href="https://www.telelistas.net/rj/rio+de+janeiro/hospitais+particulares" target="_blank" rel="noopener">TeleListas</a> · <a href="https://suportemedico.com.br/upa-24h-copacabana" target="_blank" rel="noopener">UPA Copacabana</a> · <a href="https://listatudo.com.br/rio-de-janeiro/rio-de-janeiro-e-regiao/rio-de-janeiro/governo-servicos-publicos-e-sociais/saude-e-educacao/pronto-socorro-publico/upa-24-horas-botafogo/" target="_blank" rel="noopener">UPA Botafogo</a> · <a href="https://postosdesaude.com.br/upa/rio-de-janeiro" target="_blank" rel="noopener">UPA Рио (CER Barra)</a></p>
   </main>
 </section>
 
