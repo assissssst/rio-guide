@@ -266,7 +266,7 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
     <div class="tiles">
       <a class="tile t1" href="#med"><svg class="svg"><use href="#i-med"/></svg><b>Медицина</b><span>Больницы 24/7, аптеки, номера</span></a>
       <a class="tile t2" href="#food"><svg class="svg"><use href="#i-food"/></svg><b>Еда</b><span>Классика Рио и доставка</span></a>
-      <a class="tile t3" href="#shops"><svg class="svg"><use href="#i-shop"/></svg><b>Магазины</b><span>Супермаркеты, ТЦ, рынки</span></a>
+      <a class="tile t3" href="#shops"><svg class="svg"><use href="#i-shop"/></svg><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
       <a class="tile t4" href="#online"><svg class="svg"><use href="#i-web"/></svg><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
     </div>
 
@@ -590,8 +590,8 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
   <div class="hero" style="background:linear-gradient(135deg,#1E4E8C,#2F6DB5 60%,#4C8BD1)"><div class="wrap">
     <div class="eyebrow">Рио · Шопинг офлайн</div>
     <h1>Магазины</h1>
-    <p>Супермаркеты, торговые центры и рынки</p>
-    <div class="stats"><div><b>5</b><span>сетей</span></div><div><b>6</b><span>ТЦ</span></div><div><b>4</b><span>рынка</span></div></div>
+    <p>Супермаркеты, торговые центры, рынки, дом и одежда</p>
+    <div class="stats"><div><b>8</b><span>супермаркетов</span></div><div><b>8</b><span>магазинов</span></div><div><b>6</b><span>ТЦ</span></div><div><b>4</b><span>рынка</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="shops">
@@ -599,6 +599,8 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
       <button class="chip" aria-pressed="false" data-f="super">Супермаркеты</button>
       <button class="chip" aria-pressed="false" data-f="malls">ТЦ</button>
       <button class="chip" aria-pressed="false" data-f="markets">Рынки</button>
+      <button class="chip" aria-pressed="false" data-f="home">Дом и техника</button>
+      <button class="chip" aria-pressed="false" data-f="clothes">Одежда</button>
     </div>
 
     <div data-group="super">
@@ -611,16 +613,25 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
           <p>Национальная сеть: органика, деликатесы, своя пекарня.</p>
           <div class="actions"><a class="btn" data-map="Pão de Açúcar supermercado Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a><a class="btn ghost" href="https://www.paodeacucar.com" target="_blank" rel="noopener">Сайт</a></div></article>
         <article class="card"><div class="tag blue">Сеть · бюджет</div><h3>Guanabara</h3>
-          <p>Крупнейшая по выручке сеть Рио. Низкие цены, большие магазины.</p>
+          <p>Одна из крупнейших местных сетей Рио. Низкие цены, большие магазины.</p>
           <div class="actions"><a class="btn" data-map="Supermercados Guanabara Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Сеть · бюджет</div><h3>Mundial</h3>
           <p>Местная сеть с хорошими ценами, топ-3 по выручке в регионе.</p>
           <div class="actions"><a class="btn" data-map="Supermercados Mundial Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Сеть · овощи и фрукты</div><h3>Hortifruti</h3>
-          <p>Фрукты, овощи, зелень — плюс базовые продукты.</p>
+          <p>Фрукты, овощи, зелень — плюс базовые продукты. Например, Леблон: R. Dias Ferreira, 57.</p>
           <div class="actions"><a class="btn" data-map="Hortifruti Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Сеть · 140+ магазинов</div><h3>Supermarket</h3>
+          <p>Одна из крупнейших сетей штата Рио: больше 140 магазинов, много точек в жилых районах.</p>
+          <div class="actions"><a class="btn" data-map="Rede Supermarket Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Сеть · Cencosud · ~39 магазинов</div><h3>Prezunic</h3>
+          <p>Средний ценовой сегмент. В 2026 обновили магазины в Барре, Катумби и Кампиньо; в Барре можно с собакой — есть специальные тележки.</p>
+          <div class="actions"><a class="btn" data-map="Prezunic supermercado Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Атакадан · дёшево оптом</div><h3>Assaí Atacadista</h3>
+          <p>Крупнейшая по выручке сеть штата. Формат «cash & carry»: большие упаковки, низкие цены — выгодно для закупки впрок.</p><span class="pill">Самое дешёвое</span>
+          <div class="actions"><a class="btn" data-map="Assaí Atacadista Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
       </div>
-      <p class="note">Самые свежие и дешёвые фрукты — на уличных <strong>feiras livres</strong>: еженедельные рынки в каждом районе, у каждого свой день недели.</p>
+      <p class="note">Самые свежие и дешёвые фрукты — на уличных <strong>feiras livres</strong>: еженедельные рынки в каждом районе, у каждого свой день недели.<br><strong>Поздно вечером:</strong> по отзывам, ночью работали Pão de Açúcar (Av. N. S. de Copacabana, 493) и Zona Sul (Av. N. S. de Copacabana, 936), но сейчас в справочниках у них указано открытие в 7:00 — перед ночным походом проверь в картах.</p>
     </div>
 
     <div data-group="malls">
@@ -649,6 +660,42 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
       </div>
     </div>
 
+    <div data-group="home">
+      <h2 class="sec">Дом, техника, спорт</h2>
+      <div class="grid">
+        <article class="card"><div class="tag blue">Универмаг · у дома</div><h3>Lojas Americanas</h3>
+          <p>Штаб-квартира в Рио, магазины почти в каждом районе: бытовая химия, снеки, мелочи для дома, электроника.</p>
+          <div class="actions"><a class="btn" data-map="Lojas Americanas"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Дом и техника · сеть</div><h3>Casa &amp; Video</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. das Américas, 15500 (Américas Shopping)</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. das Américas, 19019 (Recreio Shopping)</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. das Laranjeiras, 49</div><p>Посуда, текстиль, мелкая техника, вентиляторы — всё для обустройства квартиры.</p>
+          <div class="actions"><a class="btn" data-map="Casa & Video Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Стройка и ремонт · Барра</div><h3>Leroy Merlin</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Барра-да-Тижука; также Жакарепагуа</div><p>Гипермаркет товаров для ремонта, дома и сада.</p>
+          <div class="actions"><a class="btn" data-map="Leroy Merlin Barra da Tijuca"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Спорт</div><h3>Decathlon</h3>
+          <p>Спортивные товары: для пляжа, бега, плавания, походов.</p>
+          <div class="actions"><a class="btn" data-map="Decathlon Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+      </div>
+    </div>
+
+    <div data-group="clothes">
+      <h2 class="sec">Одежда и обувь</h2>
+      <div class="grid">
+        <article class="card"><div class="tag blue">Одежда · масс-маркет</div><h3>Renner</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. N. S. de Copacabana, 739</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Sete de Setembro, 111 (Центр)</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>ТЦ Rio Sul</div><p>Бразильская сеть недорогой одежды — хорошее соотношение цены и качества.</p>
+          <div class="actions"><a class="btn" data-map="Lojas Renner Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Одежда · масс-маркет</div><h3>Riachuelo</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Центр — R. do Ouvidor; есть в ТЦ</div><p>Недорогая одежда, бельё, товары для дома.</p>
+          <div class="actions"><a class="btn" data-map="Riachuelo Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Одежда · масс-маркет</div><h3>C&amp;A</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Есть в BarraShopping и других ТЦ</div><p>Базовая одежда для всей семьи.</p>
+          <div class="actions"><a class="btn" data-map="C&A Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+        <article class="card"><div class="tag blue">Шлёпанцы · Ипанема</div><h3>Havaianas</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Garcia d’Ávila, 124 — флагман</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Farme de Amoedo, 76</div><p>Во флагмане можно собрать свою пару. На пляжных лотках официально не продают — там часто подделки.</p><span class="pill gold">Оригинал — только в магазинах</span>
+          <div class="actions"><a class="btn" data-map="Havaianas, Rua Garcia d’Avila 124, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+    </div>
+
     <div data-group="markets">
       <h2 class="sec">Рынки</h2>
       <div class="grid">
@@ -674,7 +721,7 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
       <p class="note">Часы работы рынков в разных источниках расходятся — проверь в картах перед поездкой.</p>
     </div>
 
-    <p class="src">Источники: <a href="https://planrio.com/rio-grocery-shopping-guide" target="_blank" rel="noopener">PlanRio — продукты</a> · <a href="https://en.clickpetroleoegas.com.br/os-maiores-supermercados-do-rio-de-janeiro-primeiro-lugar-fatura-r-10-bilhoes-flpc96/" target="_blank" rel="noopener">рейтинг супермаркетов RJ</a> · <a href="https://www.expatexchange.com/gdcviewtr/87/1/24/4088/Brazil/Rio-de-Janeiro/Where-will-I-buy-groceries-and-do-other-shopping-in-Rio-de-Janeiro" target="_blank" rel="noopener">Expat Exchange</a> · <a href="https://riodejaneirobycariocas.com/where-to-go-shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Rio by Cariocas</a> · <a href="https://planrio.com/feira-hippie-ipanema" target="_blank" rel="noopener">PlanRio — Feira Hippie</a> · <a href="https://planrio.com/best-markets-rio" target="_blank" rel="noopener">PlanRio — рынки</a></p>
+    <p class="src">Источники: <a href="https://planrio.com/rio-grocery-shopping-guide" target="_blank" rel="noopener">PlanRio — продукты</a> · <a href="https://en.clickpetroleoegas.com.br/os-maiores-supermercados-do-rio-de-janeiro-primeiro-lugar-fatura-r-10-bilhoes-flpc96/" target="_blank" rel="noopener">рейтинг супермаркетов RJ</a> · <a href="https://www.expatexchange.com/gdcviewtr/87/1/24/4088/Brazil/Rio-de-Janeiro/Where-will-I-buy-groceries-and-do-other-shopping-in-Rio-de-Janeiro" target="_blank" rel="noopener">Expat Exchange</a> · <a href="https://riodejaneirobycariocas.com/where-to-go-shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Rio by Cariocas</a> · <a href="https://planrio.com/feira-hippie-ipanema" target="_blank" rel="noopener">PlanRio — Feira Hippie</a> · <a href="https://planrio.com/best-markets-rio" target="_blank" rel="noopener">PlanRio — рынки</a> · <a href="https://exame.com/negocios/quais-sao-os-10-maiores-supermercados-do-rio-de-janeiro-veja-quanto-eles-faturam/" target="_blank" rel="noopener">Exame — крупнейшие супермаркеты RJ</a> · <a href="https://diariodorio.com/prezunic-reabre-unidades-da-barra-catumbi-e-campinho/" target="_blank" rel="noopener">Diário do Rio — Prezunic</a> · <a href="https://www.asserj.com.br/pt/w/prezunic-reinaugura-lojas-apostando-em-experiencia-tecnologia-e-produtos-frescos" target="_blank" rel="noopener">ASSERJ</a> · <a href="https://copacabana.com/supermercados" target="_blank" rel="noopener">copacabana.com — супермаркеты</a> · <a href="https://en.wikipedia.org/wiki/Lojas_Americanas" target="_blank" rel="noopener">Wikipedia — Americanas</a> · <a href="https://caminhoslanguages.com/blog/shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Caminhos — шопинг</a> · <a href="https://www.tiendeo.com.br/Lojas/rio-de-janeiro/casa-e-video" target="_blank" rel="noopener">Tiendeo — Casa &amp; Video</a> · <a href="https://www.lojas24.com/rio-de-janeiro/leroy-merlin/" target="_blank" rel="noopener">lojas24 — Leroy Merlin</a> · <a href="https://planrio.com/havaianas-rio" target="_blank" rel="noopener">PlanRio — Havaianas</a> · <a href="https://www.yelp.com/biz/havaianas-rio-de-janeiro-13" target="_blank" rel="noopener">Yelp — Havaianas</a></p>
   </main>
 </section>
 
