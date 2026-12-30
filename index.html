@@ -181,6 +181,12 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 .panel li.ph span{line-height:1.45}
 .panel li.ph .btn{flex:none;min-width:44px;min-height:40px;justify-content:center}
 .note a{color:var(--accent)}
+h3.sub{font-size:14px;font-weight:700;margin:18px 0 10px;color:var(--fg)}
+.barra-zone{background:linear-gradient(180deg,color-mix(in srgb,var(--gold-soft) 70%,transparent),transparent 70%);border:1px solid color-mix(in srgb,var(--gold) 25%,transparent);border-radius:20px;padding:4px 14px 14px;margin:14px -14px 8px}
+.barra-zone h2.sec{color:var(--gold)}
+.chip-barra[aria-pressed=false]{border-color:color-mix(in srgb,var(--gold) 45%,transparent);background:var(--gold-soft)}
+.ph-act{display:flex;gap:6px;flex:none}
+.panel li a{color:var(--accent)}
 /* эмодзи и фото-шапки */
 .emo{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:16px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 .addr .emo{font-size:13px;margin-top:2px}
@@ -216,7 +222,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
 <!-- ================= ГЛАВНАЯ ================= -->
 <section class="view" id="v-home" data-hero="home">
   <div class="hero photo" style="--img:url('img/home.jpg')"><div class="wrap">
-    <div class="eyebrow">Рио · Бразилия</div>
+    <div class="eyebrow">Рио · Барра-да-Тижука</div>
     <h1>Добро пожаловать в Рио 🇧🇷</h1>
     <p id="greet">Хорошего дня! Всё идёт по плану.</p>
   </div></div>
@@ -261,9 +267,18 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <a class="sosc" href="tel:193"><b>193</b><span>Пожарные / спасатели</span><small>утечка газа, наводнение</small></a>
     </div>
 
+    <h2 class="sec">🏖️ Барра — самое нужное рядом</h2>
+    <div class="panel"><ul>
+      <li><span class="emo" aria-hidden="true">🏥</span><span><strong>Больница 24/7:</strong> Barra D’Or — Av. Nelson Mufarrej Filho, 255 (дети — Av. Ayrton Senna, 3079) · Samaritano Barra — Av. Jorge Curi, 550</span></li>
+      <li><span class="emo" aria-hidden="true">🆓</span><span><strong>Бесплатно (SUS):</strong> Hospital Lourenço Jorge — Av. Ayrton Senna, 2000 · CER Barra — <a href="tel:+552135507060">21 3550-7060</a></span></li>
+      <li><span class="emo" aria-hidden="true">💊</span><span><strong>Аптека 24 часа:</strong> FarmaHall — Av. das Américas, 1600 · <a href="tel:+552124312000">21 2431-2000</a></span></li>
+      <li><span class="emo" aria-hidden="true">🛒</span><span><strong>Дёшево закупиться:</strong> Assaí — Av. das Américas, 900 · Guanabara — Av. das Américas, 3501</span></li>
+      <li><span class="emo" aria-hidden="true">🏬</span><span><strong>Главный ТЦ:</strong> BarraShopping — Av. das Américas, 4666</span></li>
+    </ul></div>
+
     <h2 class="sec">🧭 Разделы</h2>
     <div class="tiles">
-      <a class="tile t1" href="#med"><span class="emo" aria-hidden="true">🏥</span><b>Медицина</b><span>13 больниц, UPA, 19 аптек 24/7</span></a>
+      <a class="tile t1" href="#med"><span class="emo" aria-hidden="true">🏥</span><b>Медицина</b><span>Барра + город: больницы, UPA, 27 аптек 24/7</span></a>
       <a class="tile t2" href="#food"><span class="emo" aria-hidden="true">🍽️</span><b>Еда</b><span>Классика Рио и доставка</span></a>
       <a class="tile t3" href="#shops"><span class="emo" aria-hidden="true">🛍️</span><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
       <a class="tile t4" href="#online"><span class="emo" aria-hidden="true">💻</span><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
@@ -285,17 +300,64 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <div class="hero photo" style="--img:url('img/med.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Здоровье</div>
     <h1>Медицина</h1>
-    <p>Больницы с круглосуточной неотложкой, пункты UPA, аптеки 24 часа по районам и экстренные номера</p>
-    <div class="stats"><div><b>13</b><span>больниц</span></div><div><b>3</b><span>UPA / CER</span></div><div><b>19</b><span>аптек 24/7</span></div></div>
+    <p>Упор на Барру: больницы, UPA, аптеки 24 часа — плюс остальной город и экстренные номера</p>
+    <div class="stats"><div><b>15</b><span>больниц и PA</span></div><div><b>3</b><span>UPA / CER</span></div><div><b>27</b><span>аптек 24/7</span></div><div><b>8</b><span>в Барре</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="med">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
+      <button class="chip chip-barra" aria-pressed="false" data-f="barra">🏖️ Барра</button>
       <button class="chip" aria-pressed="false" data-f="private">🏥 Частные</button>
       <button class="chip" aria-pressed="false" data-f="public">🏛️ Государственные</button>
       <button class="chip" aria-pressed="false" data-f="pharm">💊 Аптеки</button>
       <button class="chip" aria-pressed="false" data-f="sos">🚨 Номера</button>
     </div>
+
+    <div data-group="barra" class="barra-zone">
+      <h2 class="sec">🏖️ Барра-да-Тижука — больницы и аптеки</h2>
+      <h3 class="sub">🏥 Частные больницы</h3>
+      <div class="grid">
+        <article class="card"><div class="tag red">Частная · Барра · Rede D'Or</div><h3>Hospital Barra D'Or</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Взрослые и травма: Av. Nelson Mufarrej Filho, 255</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Дети: Av. Ayrton Senna, 3079</div>
+          <p>Взрослая и детская неотложка — по разным адресам.</p>
+          <div class="actions"><a class="btn" data-map="Hospital Barra D'Or, Avenida Ayrton Senna 3079, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">Частная · Барра-да-Тижука</div><h3>Hospital Samaritano Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Jorge Curi, 550</div>
+          <p>Неотложка 24 часа. Сюда же вошла бывшая больница Hospital Vitória — тот же комплекс.</p>
+          <div class="actions"><a class="btn call" href="tel:+552132631000"><span class="emo" aria-hidden="true">📞</span>+55 21 3263-1000</a><a class="btn" data-map="Hospital Samaritano Barra, Avenida Jorge Curi 550, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">Частная · Барра · Rede Casa</div><h3>Hospital Casa São Bernardo</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3250</div><p>Неотложка 24 часа — взрослая и детская.</p>
+          <div class="actions"><a class="btn call" href="tel:+552135540500"><span class="emo" aria-hidden="true">📞</span>21 3554-0500</a><a class="btn" data-map="Hospital Casa São Bernardo, Avenida das Américas 3250, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag red">Пункт неотложки · Барра · Unimed</div><h3>Pronto Atendimento Unimed Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 777</div><p>Терапевт, ортопед и педиатр 24 часа. Для клиентов страховки Unimed. На сайте Unimed встречается и адрес Av. Ayrton Senna, 2550 — уточни перед поездкой.</p>
+          <div class="actions"><a class="btn" data-map="Unimed Pronto Atendimento Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <h3 class="sub">🏛️ Бесплатно (SUS), 24 часа</h3>
+      <div class="grid">
+        <article class="card"><div class="tag blue">Муниципальная · Барра</div><h3>Hospital Municipal Lourenço Jorge</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ayrton Senna, 2000</div>
+          <p>Главная госбольница западной части (Барра, Recreio).</p>
+          <div class="actions"><a class="btn call" href="tel:+552131114603"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-4603</a><a class="btn" data-map="Hospital Municipal Lourenço Jorge, Avenida Ayrton Senna 2000, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">CER · Барра</div><h3>CER Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div>
+          <p>Региональный центр неотложной помощи (Centro de Emergência Regional).</p>
+          <div class="actions"><a class="btn call" href="tel:+552135507060"><span class="emo" aria-hidden="true">📞</span>21 3550-7060</a><a class="btn" data-map="CER Barra da Tijuca, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <h3 class="sub">💊 Аптеки 24 часа в Барре</h3>
+      <div class="panel"><ul>
+          <li class="ph"><span><strong>FarmaHall</strong><br>Av. das Américas, 1600<br>21 2431-2000</span><span class="ph-act"><a class="btn call" href="tel:+552124312000" aria-label="Позвонить FarmaHall"><span class="emo" aria-hidden="true">📞</span></a><a class="btn" data-map="FarmaHall, Av. das Américas, 1600, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: FarmaHall, Av. das Américas, 1600"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>FarmaHall</strong><br>Av. das Américas, 2111</span><span class="ph-act"><a class="btn" data-map="FarmaHall, Av. das Américas, 2111, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: FarmaHall, Av. das Américas, 2111"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>Av. das Américas, 1800</span><span class="ph-act"><a class="btn" data-map="Drogaria Pacheco, Av. das Américas, 1800, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, Av. das Américas, 1800"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>Av. Olegário Maciel, 256</span><span class="ph-act"><a class="btn" data-map="Drogaria Pacheco, Av. Olegário Maciel, 256, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, Av. Olegário Maciel, 256"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>Av. das Américas, 7000</span><span class="ph-act"><a class="btn" data-map="Drogaria Pacheco, Av. das Américas, 7000, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, Av. das Américas, 7000"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>Drogaria Pacheco</strong><br>Av. Embaixador Abelardo Bueno, 2840</span><span class="ph-act"><a class="btn" data-map="Drogaria Pacheco, Av. Embaixador Abelardo Bueno, 2840, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: Drogaria Pacheco, Av. Embaixador Abelardo Bueno, 2840"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>Droga Raia</strong><br>Av. das Américas, 1880</span><span class="ph-act"><a class="btn" data-map="Droga Raia, Av. das Américas, 1880, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: Droga Raia, Av. das Américas, 1880"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+          <li class="ph"><span><strong>Droga Raia</strong><br>Av. Olegário Maciel, 194</span><span class="ph-act"><a class="btn" data-map="Droga Raia, Av. Olegário Maciel, 194, Barra da Tijuca, Rio de Janeiro" aria-label="Карта: Droga Raia, Av. Olegário Maciel, 194"><span class="emo" aria-hidden="true">🗺️</span></a></span></li>
+        </ul></div>
+      <p class="note">FarmaHall на Av. das Américas, 1600 — круглосуточно по данным сайта самой сети. Остальные аптеки — по справочнику nool.com.br; часы иногда меняются, ночью лучше сначала позвонить.</p>
+    </div>
+
 
     <div data-group="private">
       <h2 class="sec">🏥 Частные больницы (платно / по страховке)</h2>
@@ -315,16 +377,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
           <p>Многопрофильная частная больница, есть в списке клиник британского правительства (GOV.UK).</p>
           <div class="actions"><a class="btn call" href="tel:+552134441000"><span class="emo" aria-hidden="true">📞</span>+55 21 3444-1000</a><a class="btn" data-map="Hospital Samaritano Botafogo, Rua Bambina 98, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
-        <article class="card"><div class="tag red">Частная · Барра-да-Тижука</div><h3>Hospital Samaritano Barra</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Jorge Curi, 550</div>
-          <p>Неотложка 24 часа.</p>
-          <div class="actions"><a class="btn call" href="tel:+552132631000"><span class="emo" aria-hidden="true">📞</span>+55 21 3263-1000</a><a class="btn" data-map="Hospital Samaritano Barra, Avenida Jorge Curi 550, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
-        <article class="card"><div class="tag red">Частная · Барра · Rede D'Or</div><h3>Hospital Barra D'Or</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Взрослые и травма: Av. Nelson Mufarrej Filho, 255</div>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Дети: Av. Ayrton Senna, 3079</div>
-          <p>Взрослая и детская неотложка — по разным адресам.</p>
-          <div class="actions"><a class="btn" data-map="Hospital Barra D'Or, Avenida Ayrton Senna 3079, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag red">Частная · Ботафогу · Кардиология</div><h3>Hospital Pró-Cardíaco</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. General Polidoro, 192</div>
@@ -361,10 +414,6 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
           <p>Ближайшая госбольница для Леблона, Ипанемы, Гавеа.</p>
           <div class="actions"><a class="btn call" href="tel:+552131113720"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-3720</a><a class="btn" data-map="Hospital Municipal Miguel Couto, Rua Mário Ribeiro 117, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
-        <article class="card"><div class="tag blue">Муниципальная · Барра</div><h3>Hospital Municipal Lourenço Jorge</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ayrton Senna, 2000</div>
-          <p>Главная госбольница западной части (Барра, Recreio).</p>
-          <div class="actions"><a class="btn call" href="tel:+552131114603"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-4603</a><a class="btn" data-map="Hospital Municipal Lourenço Jorge, Avenida Ayrton Senna 2000, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag blue">Муниципальная · Центр</div><h3>Hospital Municipal Souza Aguiar</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praça da República, 111</div>
@@ -381,10 +430,6 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
           <p>Пункт неотложной помощи, бесплатно. Точный вход уточни в картах.</p>
           <div class="actions"><a class="btn" data-map="UPA 24h Botafogo, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
-        <article class="card"><div class="tag blue">CER · Барра</div><h3>CER Barra</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div>
-          <p>Региональный центр неотложной помощи (Centro de Emergência Regional).</p>
-          <div class="actions"><a class="btn call" href="tel:+552135507060"><span class="emo" aria-hidden="true">📞</span>21 3550-7060</a><a class="btn" data-map="CER Barra da Tijuca, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
@@ -455,7 +500,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       </div>
     </div>
 
-    <p class="src">Источники: <a href="https://www.gov.uk/government/publications/list-of-doctors--2/list-of-doctors-in-brazil" target="_blank" rel="noopener">GOV.UK — врачи в Бразилии</a> · <a href="https://www.rededorsaoluiz.com.br/emergencias" target="_blank" rel="noopener">Rede D'Or — неотложки</a> · <a href="https://www.expatarrivals.com/americas/brazil/rio-de-janeiro/healthcare-rio-de-janeiro" target="_blank" rel="noopener">Expat Arrivals</a> · <a href="https://brazil-selection.com/informations/infos-pratiques/urgence-soins-bresil-police-pompiers-hopital/" target="_blank" rel="noopener">Brazil Selection</a> · <a href="https://www.riotur.rio/informacoes-uteis/telefones-uteis-atendimentos-especiais" target="_blank" rel="noopener">Riotur</a> · <a href="https://brazil.embassy.gov.au/bras/consular.html" target="_blank" rel="noopener">Посольство Австралии (DEAT)</a> · <a href="https://www.expatfocus.com/brazil/guide/brazil-emergencies" target="_blank" rel="noopener">Expat Focus</a> · <a href="https://nool.com.br/list/204/farmacia-24-horas-rj-rio-de-janeiro-copacabana-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Копакабана</a> · <a href="https://nool.com.br/list/180/farmacia-24-horas-rj-rio-de-janeiro-zona-sul-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Зона Сул</a> · <a href="https://invexo.com.br/blog/farmacias-zona-sul/" target="_blank" rel="noopener">Invexo — аптеки Зоны Сул</a> · <a href="https://copacabana24horas.com.br/delivery-24h-copacabana/farmacias-em-copacabana/" target="_blank" rel="noopener">Copacabana 24 Horas (Venancio)</a> · <a href="https://www.rededorsaoluiz.com.br/hospital/clinicasaovicente/emergencias" target="_blank" rel="noopener">Rede D’Or — Clínica São Vicente</a> · <a href="https://www.encontrariodejaneiro.com.br/guia/hospitais-particulares-rio-de-janeiro/" target="_blank" rel="noopener">Encontra Rio — частные больницы</a> · <a href="https://www.telelistas.net/rj/rio+de+janeiro/hospitais+particulares" target="_blank" rel="noopener">TeleListas</a> · <a href="https://suportemedico.com.br/upa-24h-copacabana" target="_blank" rel="noopener">UPA Copacabana</a> · <a href="https://listatudo.com.br/rio-de-janeiro/rio-de-janeiro-e-regiao/rio-de-janeiro/governo-servicos-publicos-e-sociais/saude-e-educacao/pronto-socorro-publico/upa-24-horas-botafogo/" target="_blank" rel="noopener">UPA Botafogo</a> · <a href="https://postosdesaude.com.br/upa/rio-de-janeiro" target="_blank" rel="noopener">UPA Рио (CER Barra)</a></p>
+    <p class="src">Источники: <a href="https://www.gov.uk/government/publications/list-of-doctors--2/list-of-doctors-in-brazil" target="_blank" rel="noopener">GOV.UK — врачи в Бразилии</a> · <a href="https://www.rededorsaoluiz.com.br/emergencias" target="_blank" rel="noopener">Rede D'Or — неотложки</a> · <a href="https://www.expatarrivals.com/americas/brazil/rio-de-janeiro/healthcare-rio-de-janeiro" target="_blank" rel="noopener">Expat Arrivals</a> · <a href="https://brazil-selection.com/informations/infos-pratiques/urgence-soins-bresil-police-pompiers-hopital/" target="_blank" rel="noopener">Brazil Selection</a> · <a href="https://www.riotur.rio/informacoes-uteis/telefones-uteis-atendimentos-especiais" target="_blank" rel="noopener">Riotur</a> · <a href="https://brazil.embassy.gov.au/bras/consular.html" target="_blank" rel="noopener">Посольство Австралии (DEAT)</a> · <a href="https://www.expatfocus.com/brazil/guide/brazil-emergencies" target="_blank" rel="noopener">Expat Focus</a> · <a href="https://nool.com.br/list/204/farmacia-24-horas-rj-rio-de-janeiro-copacabana-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Копакабана</a> · <a href="https://nool.com.br/list/180/farmacia-24-horas-rj-rio-de-janeiro-zona-sul-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Зона Сул</a> · <a href="https://invexo.com.br/blog/farmacias-zona-sul/" target="_blank" rel="noopener">Invexo — аптеки Зоны Сул</a> · <a href="https://copacabana24horas.com.br/delivery-24h-copacabana/farmacias-em-copacabana/" target="_blank" rel="noopener">Copacabana 24 Horas (Venancio)</a> · <a href="https://www.rededorsaoluiz.com.br/hospital/clinicasaovicente/emergencias" target="_blank" rel="noopener">Rede D’Or — Clínica São Vicente</a> · <a href="https://www.encontrariodejaneiro.com.br/guia/hospitais-particulares-rio-de-janeiro/" target="_blank" rel="noopener">Encontra Rio — частные больницы</a> · <a href="https://www.telelistas.net/rj/rio+de+janeiro/hospitais+particulares" target="_blank" rel="noopener">TeleListas</a> · <a href="https://suportemedico.com.br/upa-24h-copacabana" target="_blank" rel="noopener">UPA Copacabana</a> · <a href="https://listatudo.com.br/rio-de-janeiro/rio-de-janeiro-e-regiao/rio-de-janeiro/governo-servicos-publicos-e-sociais/saude-e-educacao/pronto-socorro-publico/upa-24-horas-botafogo/" target="_blank" rel="noopener">UPA Botafogo</a> · <a href="https://postosdesaude.com.br/upa/rio-de-janeiro" target="_blank" rel="noopener">UPA Рио (CER Barra)</a> · <a href="https://www.rededorsaoluiz.com.br/hospital/barrador/o-hospital/sobre" target="_blank" rel="noopener">Barra D’Or</a> · <a href="https://www.hospitalsamaritano.com.br/unidades/unidade-barra/" target="_blank" rel="noopener">Samaritano Barra</a> · <a href="https://www.levesaudeconvenio.com.br/hospital/hospital-vitoria/" target="_blank" rel="noopener">Hospital Vitória</a> · <a href="https://www.redehospitalcasa.com.br/hospital-casa-sao-bernardo" target="_blank" rel="noopener">Casa São Bernardo</a> · <a href="https://hospital.unimedrj.coop.br/pronto-atendimentos/" target="_blank" rel="noopener">Unimed — PA</a> · <a href="https://farmahall24h.com.br/?page_id=8" target="_blank" rel="noopener">FarmaHall</a> · <a href="https://nool.com.br/list/197/farmacia-24-horas-rj-rio-de-janeiro-barra-da-tijuca-whatsapp-delivery" target="_blank" rel="noopener">nool — аптеки 24ч Барра</a></p>
   </main>
 </section>
 
@@ -464,12 +509,13 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <div class="hero photo" style="--img:url('img/food.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Гастрономия</div>
     <h1>Где поесть</h1>
-    <p>Классика, бразильская кухня, еда на вес, пицца, асаи — и кто доставляет сам</p>
-    <div class="stats"><div><b>27</b><span>мест</span></div><div><b>5</b><span>своя доставка</span></div><div><b>3</b><span>приложения</span></div></div>
+    <p>Упор на Барру — плюс классика, еда на вес, пицца, асаи и кто доставляет сам</p>
+    <div class="stats"><div><b>35</b><span>мест</span></div><div><b>8</b><span>в Барре</span></div><div><b>5</b><span>своя доставка</span></div><div><b>3</b><span>приложения</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="food">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
+      <button class="chip chip-barra" aria-pressed="false" data-f="barra">🏖️ Барра</button>
       <button class="chip" aria-pressed="false" data-f="own">🛵 Своя доставка</button>
       <button class="chip" aria-pressed="false" data-f="delivery">📱 Приложения</button>
       <button class="chip" aria-pressed="false" data-f="places">⭐ Классика</button>
@@ -480,6 +526,48 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <button class="chip" aria-pressed="false" data-f="japan">🍣 Японская</button>
       <button class="chip" aria-pressed="false" data-f="fine">🍷 Michelin</button>
     </div>
+
+    <div data-group="barra" class="barra-zone">
+      <h2 class="sec">🏖️ Барра-да-Тижука — где поесть</h2>
+      <h3 class="sub">🍽️ Рестораны</h3>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Стейкхаус · Барра</div><h3>Mocellin Steak</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Armando Lombardi, 1010</div><p>Один из самых известных стейкхаусов Барры. Пн–сб 12:00–23:00, вс 12:00–22:00.</p>
+          <div class="actions"><a class="btn" href="https://mocellinsteak.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>mocellinsteak.com.br</a><a class="btn" data-map="Mocellin Steak, Avenida Armando Lombardi 1010, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Итальянская · Барра</div><h3>Gabbiano</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3255, loja 142 (ТЦ Barra Garden)</div><p>Камерный зал, современная итальянская кухня.</p>
+          <div class="actions"><a class="btn" data-map="Gabbiano Ristorante Barra Garden, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Чурраскария · Барра</div><h3>Rio Brasa</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Дорогая чурраскария-родизио, высокие оценки на Yelp.</p>
+          <div class="actions"><a class="btn" data-map="Rio Brasa churrascaria Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Морепродукты · Барра</div><h3>Mocellin Mar</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Морской ресторан той же семьи Mocellin; гости хвалят свежесть рыбы.</p>
+          <div class="actions"><a class="btn" data-map="Mocellin Mar Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Ризотто · Барра</div><h3>Risoteria Gourmet</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Ресторан ризотто, тысячи отзывов на Tripadvisor с высокой оценкой.</p>
+          <div class="actions"><a class="btn" data-map="Risoteria Gourmet Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Морепродукты · рядом с Grand Hyatt</div><h3>Toca da Traíra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра, в квартале от Grand Hyatt</div><p>Простое место; советуют креветки в чесноке.</p>
+          <div class="actions"><a class="btn" data-map="Toca da Traíra Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">У пляжа · Барра</div><h3>Hollandaise</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>На пляже, у отеля Windsor Barra</div><p>Кафе-ресторан прямо на берегу.</p>
+          <div class="actions"><a class="btn" data-map="Hollandaise Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Ресторан · Барра</div><h3>Origens Rio</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Высокая оценка на Tripadvisor.</p>
+          <div class="actions"><a class="btn" data-map="Origens Rio Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <h3 class="sub">🛵 Доставка в Барре</h3>
+      <div class="grid">
+        <article class="card"><div class="tag ">Пицца · своя доставка · Барра</div><h3>Parmê Barra</h3>
+          <p>У сети Parmê есть точки в Барре и Recreio — заказ на своём сайте, выбираешь ближайшую.</p><span class="pill">Свой сайт</span>
+          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>delivery.parme.com.br</a></div></article>
+        <article class="card"><div class="tag ">Пицца · Барра · через iFood</div><h3>Ferro e Farinha Barra</h3>
+          <p>Неаполитанская пицца. Доставка — через iFood, бронь столика по телефону.</p><span class="pill gold">Через iFood</span>
+          <div class="actions"><a class="btn" href="https://www.ferroefarinha.com.br/barra-da-tijuca" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Сайт точки</a><a class="btn call" href="tel:+5521980222790"><span class="emo" aria-hidden="true">📞</span>21 98022-2790</a><a class="btn" data-map="Ferro e Farinha Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <p class="note">Адреса без номера дома — ищутся по названию через кнопку «Карта». Для доставки в Барре работают iFood, 99Food и Rappi.</p>
+    </div>
+
 
     <div data-group="own">
       <h2 class="sec">🛵 Рестораны со своей доставкой</h2>
@@ -651,7 +739,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <p class="note">Бронь обязательна. Звёзды Michelin обновляются каждый год — актуальный статус смотри на guide.michelin.com.</p>
     </div>
 
-    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a></p>
+    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a> · <a href="https://www.riotur.rio/en/restaurants/mocellin-steak" target="_blank" rel="noopener">Riotur — Mocellin</a> · <a href="https://blog.espaces.com.br/restaurantes-barra-da-tijuca/" target="_blank" rel="noopener">Espaces — рестораны Барры</a> · <a href="https://www.tripadvisor.com/Restaurants-g303506-zfn15621792-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Барра</a> · <a href="https://www.yelp.com/search?find_desc=Restaurants&find_loc=Barra+da+Tijuca%2C+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener">Yelp — Барра</a></p>
   </main>
 </section>
 
@@ -660,18 +748,79 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <div class="hero photo" style="--img:url('img/shops.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Шопинг офлайн</div>
     <h1>Магазины</h1>
-    <p>Супермаркеты, торговые центры, рынки, дом и одежда</p>
-    <div class="stats"><div><b>8</b><span>супермаркетов</span></div><div><b>8</b><span>магазинов</span></div><div><b>6</b><span>ТЦ</span></div><div><b>4</b><span>рынка</span></div></div>
+    <p>Упор на Барру — плюс супермаркеты, ТЦ, рынки, дом и одежда по городу</p>
+    <div class="stats"><div><b>7</b><span>супермаркетов в Барре</span></div><div><b>6</b><span>ТЦ в Барре</span></div><div><b>10</b><span>ТЦ всего</span></div><div><b>4</b><span>рынка</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="shops">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
+      <button class="chip chip-barra" aria-pressed="false" data-f="barra">🏖️ Барра</button>
       <button class="chip" aria-pressed="false" data-f="super">🛒 Супермаркеты</button>
       <button class="chip" aria-pressed="false" data-f="malls">🏬 ТЦ</button>
       <button class="chip" aria-pressed="false" data-f="markets">🧺 Рынки</button>
       <button class="chip" aria-pressed="false" data-f="home">🛋️ Дом и техника</button>
       <button class="chip" aria-pressed="false" data-f="clothes">👕 Одежда</button>
     </div>
+
+    <div data-group="barra" class="barra-zone">
+      <h2 class="sec">🏖️ Барра-да-Тижука — магазины</h2>
+      <h3 class="sub">🛒 Супермаркеты</h3>
+      <div class="grid">
+        <article class="card"><div class="tag blue">Атакадан · Барра</div><h3>Assaí Barra da Tijuca</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 900</div><p>Оптовые цены. Пн–сб 7:00–22:00, вс и праздники 8:00–20:00 (по сайту Assaí).</p><span class="pill">Самое дешёвое</span>
+          <div class="actions"><a class="btn" href="https://www.assai.com.br/loja/assai-barra-da-tijuca" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Страница магазина</a><a class="btn" data-map="Assaí Atacadista, Avenida das Américas 900, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Премиум · Барра</div><h3>Zona Sul</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 8888</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Lúcio Costa, 4700 (у пляжа)</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Érico Veríssimo, 565</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Olegário Maciel, 293</div><p>Несколько магазинов по всей Барре.</p>
+          <div class="actions"><a class="btn" data-map="Supermercado Zona Sul Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Средний+ · Барра</div><h3>Pão de Açúcar</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 2000 (Freeway Center)</div><p>Органика, деликатесы, пекарня.</p>
+          <div class="actions"><a class="btn" data-map="Pão de Açúcar, Avenida das Américas 2000, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Бюджет · Барра</div><h3>Guanabara</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3501</div><p>Большой магазин с низкими ценами.</p>
+          <div class="actions"><a class="btn" data-map="Supermercados Guanabara, Avenida das Américas 3501, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Бюджет · Барра</div><h3>Mundial</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Embaixador Abelardo Bueno, 2660</div><p>Местная сеть с хорошими ценами.</p>
+          <div class="actions"><a class="btn" data-map="Supermercado Mundial, Avenida Embaixador Abelardo Bueno 2660, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Средний · Барра</div><h3>Prezunic Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Магазин обновили в 2026: большой зал, можно с собакой. В источниках два разных адреса — открой в картах.</p>
+          <div class="actions"><a class="btn" data-map="Prezunic Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Овощи и фрукты · Барра</div><h3>Hortifruti Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas</div><p>Есть и в Rappi с доставкой. Номер дома в источниках расходится — открой в картах.</p>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br/lojas/900195782-hortifruti-especializada" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>В Rappi</a><a class="btn" data-map="Hortifruti Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <h3 class="sub">🏬 Торговые центры</h3>
+      <div class="grid">
+        <article class="card"><div class="tag blue">ТЦ · Барра · самый большой</div><h3>BarraShopping</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 4666</div>
+          <div class="actions"><a class="btn" data-map="BarraShopping"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">ТЦ · Барра · премиум</div><h3>Village Mall</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3900</div>
+          <div class="actions"><a class="btn" data-map="Village Mall Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">ТЦ · Барра</div><h3>New York City Center</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 5000</div><p>Рядом с BarraShopping, кинотеатр IMAX.</p>
+          <div class="actions"><a class="btn" data-map="New York City Center Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">ТЦ · Барра</div><h3>Downtown</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 500</div><p>Открытый торговый квартал: рестораны, магазины, кино.</p>
+          <div class="actions"><a class="btn" data-map="Downtown Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">ТЦ · Барра</div><h3>Barra Garden</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3255</div><p>Небольшой ТЦ, внутри ресторан Gabbiano.</p>
+          <div class="actions"><a class="btn" data-map="Barra Garden Shopping"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">ТЦ · Барра</div><h3>Rio Design Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 7777</div><p>Дизайн, мебель, рестораны.</p>
+          <div class="actions"><a class="btn" data-map="Rio Design Barra"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <h3 class="sub">🛋️ Дом и спорт</h3>
+      <div class="grid">
+        <article class="card"><div class="tag blue">Стройка и ремонт · Барра</div><h3>Leroy Merlin Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Всё для ремонта и дома.</p>
+          <div class="actions"><a class="btn" data-map="Leroy Merlin Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag blue">Спорт · Барра</div><h3>Decathlon Barra</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div><p>Спорттовары для пляжа, бега, плавания.</p>
+          <div class="actions"><a class="btn" data-map="Decathlon Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <p class="note">Главная улица шопинга Барры — Av. das Américas: почти все ТЦ и супермаркеты стоят вдоль неё.</p>
+    </div>
+
 
     <div data-group="super">
       <h2 class="sec">🛒 Супермаркеты</h2>
@@ -721,12 +870,6 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
         <article class="card"><div class="tag blue">ТЦ · Гавеа</div><h3>Shopping da Gávea</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Marquês de São Vicente, 52</div>
           <div class="actions"><a class="btn" data-map="Shopping da Gávea"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
-        <article class="card"><div class="tag blue">ТЦ · Барра · самый большой</div><h3>BarraShopping</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 4666</div>
-          <div class="actions"><a class="btn" data-map="BarraShopping"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
-        <article class="card"><div class="tag blue">ТЦ · Барра · премиум</div><h3>Village Mall</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3900</div>
-          <div class="actions"><a class="btn" data-map="Village Mall Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
@@ -791,7 +934,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <p class="note">Часы работы рынков в разных источниках расходятся — проверь в картах перед поездкой.</p>
     </div>
 
-    <p class="src">Источники: <a href="https://planrio.com/rio-grocery-shopping-guide" target="_blank" rel="noopener">PlanRio — продукты</a> · <a href="https://en.clickpetroleoegas.com.br/os-maiores-supermercados-do-rio-de-janeiro-primeiro-lugar-fatura-r-10-bilhoes-flpc96/" target="_blank" rel="noopener">рейтинг супермаркетов RJ</a> · <a href="https://www.expatexchange.com/gdcviewtr/87/1/24/4088/Brazil/Rio-de-Janeiro/Where-will-I-buy-groceries-and-do-other-shopping-in-Rio-de-Janeiro" target="_blank" rel="noopener">Expat Exchange</a> · <a href="https://riodejaneirobycariocas.com/where-to-go-shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Rio by Cariocas</a> · <a href="https://planrio.com/feira-hippie-ipanema" target="_blank" rel="noopener">PlanRio — Feira Hippie</a> · <a href="https://planrio.com/best-markets-rio" target="_blank" rel="noopener">PlanRio — рынки</a> · <a href="https://exame.com/negocios/quais-sao-os-10-maiores-supermercados-do-rio-de-janeiro-veja-quanto-eles-faturam/" target="_blank" rel="noopener">Exame — крупнейшие супермаркеты RJ</a> · <a href="https://diariodorio.com/prezunic-reabre-unidades-da-barra-catumbi-e-campinho/" target="_blank" rel="noopener">Diário do Rio — Prezunic</a> · <a href="https://www.asserj.com.br/pt/w/prezunic-reinaugura-lojas-apostando-em-experiencia-tecnologia-e-produtos-frescos" target="_blank" rel="noopener">ASSERJ</a> · <a href="https://copacabana.com/supermercados" target="_blank" rel="noopener">copacabana.com — супермаркеты</a> · <a href="https://en.wikipedia.org/wiki/Lojas_Americanas" target="_blank" rel="noopener">Wikipedia — Americanas</a> · <a href="https://caminhoslanguages.com/blog/shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Caminhos — шопинг</a> · <a href="https://www.tiendeo.com.br/Lojas/rio-de-janeiro/casa-e-video" target="_blank" rel="noopener">Tiendeo — Casa &amp; Video</a> · <a href="https://www.lojas24.com/rio-de-janeiro/leroy-merlin/" target="_blank" rel="noopener">lojas24 — Leroy Merlin</a> · <a href="https://planrio.com/havaianas-rio" target="_blank" rel="noopener">PlanRio — Havaianas</a> · <a href="https://www.yelp.com/biz/havaianas-rio-de-janeiro-13" target="_blank" rel="noopener">Yelp — Havaianas</a></p>
+    <p class="src">Источники: <a href="https://planrio.com/rio-grocery-shopping-guide" target="_blank" rel="noopener">PlanRio — продукты</a> · <a href="https://en.clickpetroleoegas.com.br/os-maiores-supermercados-do-rio-de-janeiro-primeiro-lugar-fatura-r-10-bilhoes-flpc96/" target="_blank" rel="noopener">рейтинг супермаркетов RJ</a> · <a href="https://www.expatexchange.com/gdcviewtr/87/1/24/4088/Brazil/Rio-de-Janeiro/Where-will-I-buy-groceries-and-do-other-shopping-in-Rio-de-Janeiro" target="_blank" rel="noopener">Expat Exchange</a> · <a href="https://riodejaneirobycariocas.com/where-to-go-shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Rio by Cariocas</a> · <a href="https://planrio.com/feira-hippie-ipanema" target="_blank" rel="noopener">PlanRio — Feira Hippie</a> · <a href="https://planrio.com/best-markets-rio" target="_blank" rel="noopener">PlanRio — рынки</a> · <a href="https://exame.com/negocios/quais-sao-os-10-maiores-supermercados-do-rio-de-janeiro-veja-quanto-eles-faturam/" target="_blank" rel="noopener">Exame — крупнейшие супермаркеты RJ</a> · <a href="https://diariodorio.com/prezunic-reabre-unidades-da-barra-catumbi-e-campinho/" target="_blank" rel="noopener">Diário do Rio — Prezunic</a> · <a href="https://www.asserj.com.br/pt/w/prezunic-reinaugura-lojas-apostando-em-experiencia-tecnologia-e-produtos-frescos" target="_blank" rel="noopener">ASSERJ</a> · <a href="https://copacabana.com/supermercados" target="_blank" rel="noopener">copacabana.com — супермаркеты</a> · <a href="https://en.wikipedia.org/wiki/Lojas_Americanas" target="_blank" rel="noopener">Wikipedia — Americanas</a> · <a href="https://caminhoslanguages.com/blog/shopping-in-rio-de-janeiro/" target="_blank" rel="noopener">Caminhos — шопинг</a> · <a href="https://www.tiendeo.com.br/Lojas/rio-de-janeiro/casa-e-video" target="_blank" rel="noopener">Tiendeo — Casa &amp; Video</a> · <a href="https://www.lojas24.com/rio-de-janeiro/leroy-merlin/" target="_blank" rel="noopener">lojas24 — Leroy Merlin</a> · <a href="https://planrio.com/havaianas-rio" target="_blank" rel="noopener">PlanRio — Havaianas</a> · <a href="https://www.yelp.com/biz/havaianas-rio-de-janeiro-13" target="_blank" rel="noopener">Yelp — Havaianas</a> · <a href="https://www.assai.com.br/loja/assai-barra-da-tijuca" target="_blank" rel="noopener">Assaí Barra</a> · <a href="https://classificadosbarra.com.br/listing/supermercados-zona-sul/" target="_blank" rel="noopener">Classificados Barra — Zona Sul</a> · <a href="https://invexo.com.br/blog/supermercados-na-barra-da-tijuca/" target="_blank" rel="noopener">Invexo — супермаркеты Барры</a> · <a href="https://diariodorio.com/prezunic-reabre-unidades-da-barra-catumbi-e-campinho/" target="_blank" rel="noopener">Diário do Rio — Prezunic Barra</a> · <a href="https://lancamentosrj.com/shoppings-na-barra-da-tijuca/" target="_blank" rel="noopener">ТЦ Барры</a> · <a href="https://invexo.com.br/blog/shoppings-na-barra-da-tijuca/" target="_blank" rel="noopener">Invexo — ТЦ Барры</a></p>
   </main>
 </section>
 
@@ -805,10 +948,28 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <main>
     <div class="chips" data-filter="online">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
+      <button class="chip chip-barra" aria-pressed="false" data-f="barra">🏖️ Барра</button>
       <button class="chip" aria-pressed="false" data-f="market">📦 Маркетплейсы</button>
       <button class="chip" aria-pressed="false" data-f="grocery">🥑 Продукты</button>
       <button class="chip" aria-pressed="false" data-f="howto">💡 Как покупать</button>
     </div>
+
+    <div data-group="barra" class="barra-zone">
+      <h2 class="sec">🏖️ Барра — заказать на дом</h2>
+      <div class="grid">
+        <article class="card"><div class="tag ">Доставка продуктов · Барра</div><h3>Hortifruti Barra в Rappi</h3>
+          <p>Овощи, фрукты и продукты из Hortifruti Барры с доставкой через Rappi.</p>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br/lojas/900195782-hortifruti-especializada" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Открыть в Rappi</a></div></article>
+        <article class="card"><div class="tag ">Пицца · Барра</div><h3>Parmê — точка в Барре</h3>
+          <p>Свой сайт доставки, выбери точку Барра или Recreio.</p>
+          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>delivery.parme.com.br</a></div></article>
+        <article class="card"><div class="tag ">Опт · Барра</div><h3>Assaí Barra</h3>
+          <p>Страница магазина в Барре: часы, акции.</p>
+          <div class="actions"><a class="btn" href="https://www.assai.com.br/loja/assai-barra-da-tijuca" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>assai.com.br</a></div></article>
+      </div>
+      <p class="note">Маркетплейсы (Mercado Livre, Amazon, Shopee, Magalu) доставляют в Барру так же, как в остальной город — просто укажи адрес и CEP.</p>
+    </div>
+
 
     <div data-group="market">
       <h2 class="sec">📦 Маркетплейсы</h2>
@@ -912,12 +1073,12 @@ setTheme(localStorage.getItem('rio-theme'));
 tb.onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
   const n=cur==='dark'?'light':'dark'; localStorage.setItem('rio-theme',n); setTheme(n);};
 // ===== Главная: время, погода, воздух, курс =====
-const TZ='America/Sao_Paulo', LAT=-22.9068, LON=-43.1729;
+const TZ='America/Sao_Paulo', LAT=-23.0003, LON=-43.3659; // Барра-да-Тижука
 const $=id=>document.getElementById(id);
 function tick(){
   const d=new Date();
   $('clock').textContent=d.toLocaleTimeString('ru-RU',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
-  $('date').textContent=d.toLocaleDateString('ru-RU',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'})+' · время Рио';
+  $('date').textContent=d.toLocaleDateString('ru-RU',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'})+' · Барра-да-Тижука';
   const h=+d.toLocaleString('en-GB',{timeZone:TZ,hour:'2-digit',hour12:false});
   $('greet').textContent=(h<5?'Доброй ночи!':h<12?'Доброе утро!':h<18?'Хорошего дня!':'Добрый вечер!')+' Всё идёт по плану.';
 }
