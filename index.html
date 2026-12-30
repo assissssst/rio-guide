@@ -394,14 +394,59 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
   <div class="hero" style="background:linear-gradient(135deg,#7A3E12,#B7791F 70%,#D9A441)"><div class="wrap">
     <div class="eyebrow">Рио · Гастрономия</div>
     <h1>Где поесть</h1>
-    <p>Проверенная классика Рио и приложения доставки</p>
-    <div class="stats"><div><b>7</b><span>мест</span></div><div><b>3</b><span>приложения</span></div></div>
+    <p>Классика, бразильская кухня, еда на вес, пицца, асаи — и кто доставляет сам</p>
+    <div class="stats"><div><b>27</b><span>мест</span></div><div><b>5</b><span>своя доставка</span></div><div><b>3</b><span>приложения</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="food">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
-      <button class="chip" aria-pressed="false" data-f="places">Заведения</button>
-      <button class="chip" aria-pressed="false" data-f="delivery">Доставка</button>
+      <button class="chip" aria-pressed="false" data-f="own">Своя доставка</button>
+      <button class="chip" aria-pressed="false" data-f="delivery">Приложения</button>
+      <button class="chip" aria-pressed="false" data-f="places">Классика</button>
+      <button class="chip" aria-pressed="false" data-f="brazil">Бразильская</button>
+      <button class="chip" aria-pressed="false" data-f="kilo">На вес</button>
+      <button class="chip" aria-pressed="false" data-f="pizza">Пицца</button>
+      <button class="chip" aria-pressed="false" data-f="acai">Асаи и соки</button>
+      <button class="chip" aria-pressed="false" data-f="japan">Японская</button>
+      <button class="chip" aria-pressed="false" data-f="fine">Michelin</button>
+    </div>
+
+    <div data-group="own">
+      <h2 class="sec">Рестораны со своей доставкой</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Пицца · сеть 30+ точек · своя доставка</div><h3>Parmê</h3>
+          <p>Кариокская сеть пиццерий. Свой сайт доставки: выбираешь ближайшую точку (Копакабана, Ларгу-ду-Машаду, Тижука, Барра, Recreio и др.). Доставка от R$ 7,90 — зависит от точки.</p><span class="pill">Свой сайт</span>
+          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>delivery.parme.com.br</a></div></article>
+        <article class="card"><div class="tag gold">Здоровая еда · салаты · своя доставка</div><h3>Delírio Tropical</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Ипанема — R. Garcia d’Ávila; есть и другие точки</div><p>Салаты, боулы, сэндвичи. Заказы — через свой сайт; телефон точки в Центре — 21 2242-6369.</p><span class="pill">Свой сайт</span>
+          <div class="actions"><a class="btn" href="https://encomendas.delirio.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>encomendas.delirio.com.br</a><a class="btn call" href="tel:+552122426369"><svg class="svg"><use href="#i-phone"/></svg>21 2242-6369</a><a class="btn" data-map="Delírio Tropical Ipanema"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Ресторан · Леблон · доставка и навынос</div><h3>Gula Gula</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Леблон</div><p>Салаты, гриль, домашняя кухня. По данным Tripadvisor, делает доставку и еду навынос. Телефон ресторана:</p><span class="pill">По телефону</span>
+          <div class="actions"><a class="btn call" href="tel:+552125408002"><svg class="svg"><use href="#i-phone"/></svg>21 2540-8002</a><a class="btn" data-map="Gula Gula Leblon"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Соки и асаи · Ипанема · доставка</div><h3>Polis Sucos</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Maria Quitéria, 70</div><p>Одно из самых известных мест Рио для соков и асаи. Есть доставка и навынос.</p><span class="pill">Доставка</span>
+          <div class="actions"><a class="btn" data-map="Polis Sucos, Rua Maria Quitéria 70, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Пицца · через iFood</div><h3>Ferro e Farinha</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Ботафогу — R. Arnaldo Quintela, 23; также Ипанема, Барра</div><p>Неаполитанская пицца. Официальный сайт отправляет заказы доставки в iFood (по каждой точке).</p><span class="pill gold">Через iFood</span>
+          <div class="actions"><a class="btn" href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ferroefarinha.com.br</a><a class="btn" data-map="Ferro e Farinha, Rua Arnaldo Quintela 23, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+      <p class="note">Хочешь заказать у конкретного ресторана — найди его в iFood или Rappi. Ещё стоит заглянуть в Instagram заведения: иногда там указан собственный сайт или WhatsApp для заказа.</p>
+    </div>
+
+    <div data-group="delivery">
+      <h2 class="sec">Доставка еды</h2>
+      <div class="grid">
+        <article class="card"><div class="tag">Доставка · №1 в Рио</div><h3>iFood</h3>
+          <p>Абсолютный лидер: больше всего ресторанов. Есть раздел продуктов и аптек.</p>
+          <div class="actions"><a class="btn" href="https://www.ifood.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ifood.com.br</a></div></article>
+        <article class="card"><div class="tag">Доставка · в приложении 99</div><h3>99Food</h3>
+          <p>Работает в Рио с 21 октября 2025, встроено в такси-приложение 99.</p>
+          <div class="actions"><a class="btn" href="https://99app.com" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>99app.com</a></div></article>
+        <article class="card"><div class="tag">Доставка · еда и продукты</div><h3>Rappi</h3>
+          <p>Рестораны, супермаркеты, аптеки. Rappi Turbo — быстрая доставка продуктов.</p>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>rappi.com.br</a></div></article>
+      </div>
+      <p class="note">Keeta (Meituan) в Рио не запустилась — в приложении город недоступен.</p>
     </div>
 
     <div data-group="places">
@@ -438,29 +483,105 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
           <div class="actions"><a class="btn" data-map="Restaurante Cervantes, Avenida Prado Júnior 335, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Соки · сеть</div><h3>Bibi Sucos</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Miguel Lemos, 31 (Копакабана) — есть и другие</div>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Miguel Lemos, 31 (Копакабана); Av. Ataulfo de Paiva, 591A (Леблон)</div>
           <p>Свежие соки и асаи, перекус.</p>
           <div class="actions"><a class="btn" data-map="Bibi Sucos Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Все точки</a></div></article>
       </div>
     </div>
 
-    <div data-group="delivery">
-      <h2 class="sec">Доставка еды</h2>
+    <div data-group="brazil">
+      <h2 class="sec">Бразильская кухня</h2>
       <div class="grid">
-        <article class="card"><div class="tag">Доставка · №1 в Рио</div><h3>iFood</h3>
-          <p>Абсолютный лидер: больше всего ресторанов. Есть раздел продуктов и аптек.</p>
-          <div class="actions"><a class="btn" href="https://www.ifood.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ifood.com.br</a></div></article>
-        <article class="card"><div class="tag">Доставка · в приложении 99</div><h3>99Food</h3>
-          <p>Работает в Рио с 21 октября 2025, встроено в такси-приложение 99.</p>
-          <div class="actions"><a class="btn" href="https://99app.com" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>99app.com</a></div></article>
-        <article class="card"><div class="tag">Доставка · еда и продукты</div><h3>Rappi</h3>
-          <p>Рестораны, супермаркеты, аптеки. Rappi Turbo — быстрая доставка продуктов.</p>
-          <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>rappi.com.br</a></div></article>
+        <article class="card"><div class="tag gold">Фейжоада · Ипанема · с 1989</div><h3>Casa da Feijoada</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Prudente de Morais, 10-B</div><p>Главное бразильское блюдо — фейжоада (чёрная фасоль с мясом) каждый день.</p>
+          <div class="actions"><a class="btn" data-map="Casa da Feijoada, Rua Prudente de Morais 10, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Стейкхаус · Леблон</div><h3>Giuseppe Grill</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Bartolomeu Mitre, 370</div><p>Мясной ресторан: стейки, гриль.</p>
+          <div class="actions"><a class="btn" data-map="Giuseppe Grill, Avenida Bartolomeu Mitre 370, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Морепродукты · Ипанема</div><h3>Satyricon</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barão da Torre, 192</div><p>Дорогой ресторан рыбы и морепродуктов.</p>
+          <div class="actions"><a class="btn" data-map="Satyricon, Rua Barão da Torre 192, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Бистро · Ипанема</div><h3>Zazá Bistrô Tropical</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Joana Angélica, 40</div><p>Тропическое бистро: бразильские продукты, азиатские нотки.</p>
+          <div class="actions"><a class="btn" data-map="Zazá Bistrô Tropical, Rua Joana Angélica 40, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
       </div>
-      <p class="note">Keeta (Meituan) в Рио не запустилась — в приложении город недоступен.</p>
     </div>
 
-    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a></p>
+    <div data-group="kilo">
+      <h2 class="sec">Por quilo — еда на вес</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Por quilo · Ипанема</div><h3>Frontera</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Visconde de Pirajá, 128</div><p>Горячий буфет + суши-стойка. Одно из лучших по цене мест для обеда в Ипанеме. С 12:00 очередь — лучше прийти к 11:45.</p><span class="pill">Выгодно</span>
+          <div class="actions"><a class="btn" data-map="Frontera, Rua Visconde de Pirajá 128, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Por quilo · вегетарианское · Ипанема</div><h3>Naturalie</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barão da Torre, 171</div><p>Лучшее «на вес» для вегетарианцев в Зоне Сул.</p><span class="pill">Вег</span>
+          <div class="actions"><a class="btn" data-map="Naturalie, Rua Barão da Torre 171, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+      <p class="note"><strong>Por quilo</strong> — набираешь что хочешь со шведского стола, тарелку взвешивают, платишь за вес. Самый простой и недорогой обед в Рио.</p>
+    </div>
+
+    <div data-group="pizza">
+      <h2 class="sec">Пицца</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Пиццерия · Жардин-Ботанику</div><h3>Bráz Pizzaria</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Maria Angélica, 129</div><p>Известная пиццерия из Сан-Паулу. Вс–чт 18:30–23:30, пт–сб 18:30–00:30. Есть доставка.</p>
+          <div class="actions"><a class="btn" data-map="Bráz Pizzaria, Rua Maria Angélica 129, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Пиццерия · Ботафогу / Ипанема / Барра</div><h3>Ferro e Farinha</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Arnaldo Quintela, 23 (Ботафогу)</div><p>Неаполитанская пицца на дровах. Доставка — через iFood.</p>
+          <div class="actions"><a class="btn" data-map="Ferro e Farinha, Rua Arnaldo Quintela 23, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Сеть · доставка</div><h3>Parmê</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>30+ точек по городу</div><p>Пицца и паста, свой сайт доставки.</p>
+          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>Заказать</a><a class="btn" data-map="Parmê pizzaria Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+    </div>
+
+    <div data-group="acai">
+      <h2 class="sec">Асаи и соки</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Асаи · Фламенгу · с 1973</div><h3>Tacacá do Norte</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barão do Flamengo, 35</div><p>Амазонский асаи — его часто называют лучшим в Рио. Простое место в стиле бара.</p><span class="pill gold">Лучший асаи</span>
+          <div class="actions"><a class="btn" data-map="Tacacá do Norte, Rua Barão do Flamengo 35, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Соки · Ипанема</div><h3>Polis Sucos</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Maria Quitéria, 70</div><p>Соки и асаи, есть доставка.</p>
+          <div class="actions"><a class="btn" data-map="Polis Sucos, Rua Maria Quitéria 70, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Асаи · Ипанема</div><h3>Amazônia Soul</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Teixeira de Melo, 37</div><p>Традиционный асаи в Зоне Сул.</p>
+          <div class="actions"><a class="btn" data-map="Amazônia Soul, Rua Teixeira de Melo 37, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Соки · Леблон</div><h3>Big Polis</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Ataulfo de Paiva, 505</div><p>Быстрый и надёжный вариант для сока или асаи.</p>
+          <div class="actions"><a class="btn" data-map="Big Polis, Avenida Ataulfo de Paiva 505, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+    </div>
+
+    <div data-group="japan">
+      <h2 class="sec">Японская кухня</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Суши · Леблон</div><h3>Sushi Leblon</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Dias Ferreira, 256</div><p>Одно из самых известных суши-мест Рио.</p>
+          <div class="actions"><a class="btn" data-map="Sushi Leblon, Rua Dias Ferreira 256, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Суши · Ипанема</div><h3>Gurume</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Aníbal de Mendonça, 132</div><p>Суши и японская кухня.</p>
+          <div class="actions"><a class="btn" data-map="Gurume, Rua Aníbal de Mendonça 132, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Фастфуд · сеть из Рио</div><h3>Koni</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Много точек</div><p>Японский фастфуд: темаки (рожки из нори). Сеть основана в Рио.</p>
+          <div class="actions"><a class="btn" href="https://www.koni.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>koni.com.br</a><a class="btn" data-map="Koni Store Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+    </div>
+
+    <div data-group="fine">
+      <h2 class="sec">Особый случай · звёзды Michelin</h2>
+      <div class="grid">
+        <article class="card"><div class="tag red">Michelin · Ботафогу</div><h3>Lasai</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Conde de Irajá, 191</div><p>Дегустационное меню, овощи с собственных органических огородов.</p>
+          <div class="actions"><a class="btn" data-map="Lasai, Rua Conde de Irajá 191, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+        <article class="card"><div class="tag red">Michelin · Копакабана</div><h3>Mee</h3>
+          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Atlântica, 1702 (в отеле Copacabana Palace)</div><p>Паназиатская кухня, звезда Michelin.</p>
+          <div class="actions"><a class="btn" data-map="Mee Copacabana Palace"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+      </div>
+      <p class="note">Бронь обязательна. Звёзды Michelin обновляются каждый год — актуальный статус смотри на guide.michelin.com.</p>
+    </div>
+
+    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a></p>
   </main>
 </section>
 
