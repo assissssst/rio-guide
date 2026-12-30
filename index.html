@@ -175,77 +175,70 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 .upd a{color:var(--muted)}
 @media(max-width:520px){.fx-grid{grid-template-columns:1fr}.wx{flex-direction:column-reverse}.wx-r{text-align:left}}
 
+/* эмодзи и фото-шапки */
+.emo{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:16px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.addr .emo{font-size:13px;margin-top:2px}
+.btn .emo{font-size:15px}
+.tile .emo{font-size:34px}
+nav.bottom a .emo{font-size:22px;filter:grayscale(.15)}
+nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
+.panel li .emo{font-size:16px;margin-top:2px}
+.wx-row .emo{font-size:14px}
+.fx-h b .emo{font-size:18px}
+.iconbtn .emo{font-size:20px}
+.wx-ico{font-size:40px;line-height:1}
+.hero.photo{position:relative;color:#fff;background:linear-gradient(180deg,rgba(18,14,12,.45),rgba(18,14,12,.72)),var(--img) center/cover no-repeat,#2B2522;padding:36px 20px 28px;min-height:190px;display:flex;align-items:flex-end}
+.hero.photo .wrap{width:100%}
+.hero.photo h1,.hero.photo p{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.hero.photo p{opacity:.92}
+.credits{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.7}
+.credits a{color:var(--muted)}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
-  <symbol id="i-med" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
-  <symbol id="i-food" viewBox="0 0 24 24"><path d="M4 3v8a3 3 0 0 0 3 3v7"/><path d="M10 3v8a3 3 0 0 1-3 3"/><path d="M7 3v6"/><path d="M17 21V3c-2 1-3 4-3 7s1 4 3 4"/></symbol>
-  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
-  <symbol id="i-web" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 10h4M7 13h7"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
-  <symbol id="i-map" viewBox="0 0 24 24"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></symbol>
-  <symbol id="i-link" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
-  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17h.01"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></symbol>
-  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h8"/></symbol>
-  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 18a9 9 0 1 1 16 0"/><path d="m12 14 4-5"/></symbol>
-  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 15-15-1 10-6 15-15 15Z"/><path d="M5 19 13 11"/></symbol>
-  <symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M5 18a7 7 0 0 1 14 0"/><path d="M2 21h20M12 3v6M9 6l3-3 3 3"/></symbol>
-  <symbol id="i-sunset" viewBox="0 0 24 24"><path d="M5 18a7 7 0 0 1 14 0"/><path d="M2 21h20M12 3v6M9 6l3 3 3-3"/></symbol>
-  <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="9" cy="9" r="6"/><path d="M15.5 9.5A6 6 0 1 1 9.5 15.5"/></symbol>
-  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 18Z"/></symbol>
-  <symbol id="i-psun" viewBox="0 0 24 24"><path d="M8 3v1.5M3.5 8H2M4.5 4.5l1 1M12.5 4.5l-1 1"/><path d="M5.3 10.2A4 4 0 0 1 12 6.6"/><path d="M9 20h8a3.5 3.5 0 0 0 0-7 5 5 0 0 0-9.6 1.2A3 3 0 0 0 9 20Z"/></symbol>
-  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 15Z"/><path d="M8 18l-1 3M12 18l-1 3M16 18l-1 3"/></symbol>
-  <symbol id="i-storm" viewBox="0 0 24 24"><path d="M7 15h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 15Z"/><path d="m12 15-2 4h4l-2 4"/></symbol>
-  <symbol id="i-fog" viewBox="0 0 24 24"><path d="M4 10h16M4 14h16M6 18h12M7 6h10"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol>
-</svg>
 
 <header class="top">
   <img class="logo" src="icon.svg" alt="">
   <div class="brand"><b>Рио-де-Жанейро</b><span>Гид-Хелпер · только нужное</span></div>
   <div class="sp"></div>
-  <button class="iconbtn" id="theme" aria-label="Сменить тему"><svg class="svg"><use href="#i-sun"/></svg></button>
+  <button class="iconbtn" id="theme" aria-label="Сменить тему"><span class="emo" id="themeico" aria-hidden="true">☀️</span></button>
 </header>
 
 <!-- ================= ГЛАВНАЯ ================= -->
 <section class="view" id="v-home" data-hero="home">
+  <div class="hero photo" style="--img:url('img/home.jpg')"><div class="wrap">
+    <div class="eyebrow">Рио · Бразилия</div>
+    <h1>Добро пожаловать в Рио 🇧🇷</h1>
+    <p id="greet">Хорошего дня! Всё идёт по плану.</p>
+  </div></div>
   <main>
-    <div class="welcome">
-      <h1>Добро пожаловать в Рио <span aria-hidden="true">🇧🇷</span></h1>
-      <p id="greet">Хорошего дня! Всё идёт по плану.</p>
-    </div>
 
     <div class="wx" aria-live="polite">
       <div class="wx-l">
         <div class="wx-time"><b id="clock">--:--</b><span id="date"></span></div>
         <div class="wx-row">
-          <span title="Влажность"><svg class="svg"><use href="#i-drop"/></svg><b id="hum">—</b></span>
-          <span title="Ветер"><svg class="svg"><use href="#i-wind"/></svg><b id="wind">—</b></span>
-          <span title="Давление"><svg class="svg"><use href="#i-gauge"/></svg><b id="pres">—</b></span>
+          <span title="Влажность"><span class="emo" aria-hidden="true">💧</span><b id="hum">—</b></span>
+          <span title="Ветер"><span class="emo" aria-hidden="true">🌬️</span><b id="wind">—</b></span>
+          <span title="Давление"><span class="emo" aria-hidden="true">⏲️</span><b id="pres">—</b></span>
         </div>
         <div class="wx-row">
-          <span title="УФ-индекс"><svg class="svg"><use href="#i-sun"/></svg>УФ <b id="uv">—</b><em id="uvl"></em></span>
-          <span title="Качество воздуха (US AQI)"><svg class="svg"><use href="#i-leaf"/></svg>AQI <b id="aqi">—</b><em id="aqil"></em></span>
-          <span title="Восход"><svg class="svg"><use href="#i-sunrise"/></svg><b id="rise">—</b></span>
-          <span title="Закат"><svg class="svg"><use href="#i-sunset"/></svg><b id="set">—</b></span>
+          <span title="УФ-индекс"><span class="emo" aria-hidden="true">☀️</span>УФ <b id="uv">—</b><em id="uvl"></em></span>
+          <span title="Качество воздуха (US AQI)"><span class="emo" aria-hidden="true">🌿</span>AQI <b id="aqi">—</b><em id="aqil"></em></span>
+          <span title="Восход"><span class="emo" aria-hidden="true">🌅</span><b id="rise">—</b></span>
+          <span title="Закат"><span class="emo" aria-hidden="true">🌇</span><b id="set">—</b></span>
         </div>
       </div>
       <div class="wx-r">
-        <svg class="wx-ico" id="wxico"><use href="#i-sun"/></svg>
+        <span class="wx-ico" id="wxico" aria-hidden="true">☀️</span>
         <div><b id="temp">—°C</b><small id="feels"></small><small id="wxdesc"></small></div>
       </div>
     </div>
 
     <div class="fx">
-      <div class="fx-h"><b><svg class="svg"><use href="#i-coins"/></svg>Конвертер</b><span id="fxrate">загрузка курса…</span></div>
+      <div class="fx-h"><b><span class="emo" aria-hidden="true">💱</span>Конвертер</b><span id="fxrate">загрузка курса…</span></div>
       <div class="fx-grid">
         <label><span>BRL · реал</span><input id="fx-BRL" inputmode="decimal" autocomplete="off" value="100"></label>
         <label><span>USD · доллар</span><input id="fx-USD" inputmode="decimal" autocomplete="off"></label>
@@ -255,34 +248,35 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
     </div>
     <p class="upd" id="upd"></p>
 
-    <h2 class="sec">Экстренно — нажми, чтобы позвонить</h2>
+    <h2 class="sec">🚨 Экстренно — нажми, чтобы позвонить</h2>
     <div class="sos">
       <a class="sosc" href="tel:192"><b>192</b><span>Скорая (SAMU)</span><small>бесплатно</small></a>
       <a class="sosc" href="tel:190"><b>190</b><span>Полиция</span><small>112 и 911 перенаправляют сюда</small></a>
       <a class="sosc" href="tel:193"><b>193</b><span>Пожарные / спасатели</span><small>утечка газа, наводнение</small></a>
     </div>
 
-    <h2 class="sec">Разделы</h2>
+    <h2 class="sec">🧭 Разделы</h2>
     <div class="tiles">
-      <a class="tile t1" href="#med"><svg class="svg"><use href="#i-med"/></svg><b>Медицина</b><span>Больницы 24/7, аптеки, номера</span></a>
-      <a class="tile t2" href="#food"><svg class="svg"><use href="#i-food"/></svg><b>Еда</b><span>Классика Рио и доставка</span></a>
-      <a class="tile t3" href="#shops"><svg class="svg"><use href="#i-shop"/></svg><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
-      <a class="tile t4" href="#online"><svg class="svg"><use href="#i-web"/></svg><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
+      <a class="tile t1" href="#med"><span class="emo" aria-hidden="true">🏥</span><b>Медицина</b><span>Больницы 24/7, аптеки, номера</span></a>
+      <a class="tile t2" href="#food"><span class="emo" aria-hidden="true">🍽️</span><b>Еда</b><span>Классика Рио и доставка</span></a>
+      <a class="tile t3" href="#shops"><span class="emo" aria-hidden="true">🛍️</span><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
+      <a class="tile t4" href="#online"><span class="emo" aria-hidden="true">💻</span><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
     </div>
 
-    <h2 class="sec">Коротко о главном</h2>
+    <h2 class="sec">💡 Коротко о главном</h2>
     <div class="panel"><ul>
-      <li><svg class="svg"><use href="#i-check"/></svg><span><strong>Государственная медицина (SUS) бесплатна</strong> — в т.ч. для иностранцев. Частные клиники быстрее, но платные: нужна страховка или карта.</span></li>
-      <li><svg class="svg"><use href="#i-check"/></svg><span><strong>CPF</strong> — бразильский налоговый номер. Его просят почти на любой онлайн-кассе. Оформляется онлайн через Receita Federal или в консульстве.</span></li>
-      <li><svg class="svg"><use href="#i-check"/></svg><span><strong>iFood</strong> — главная доставка еды в Рио. Keeta в Рио не работает.</span></li>
+      <li><span class="emo" aria-hidden="true">✅</span><span><strong>Государственная медицина (SUS) бесплатна</strong> — в т.ч. для иностранцев. Частные клиники быстрее, но платные: нужна страховка или карта.</span></li>
+      <li><span class="emo" aria-hidden="true">✅</span><span><strong>CPF</strong> — бразильский налоговый номер. Его просят почти на любой онлайн-кассе. Оформляется онлайн через Receita Federal или в консульстве.</span></li>
+      <li><span class="emo" aria-hidden="true">✅</span><span><strong>iFood</strong> — главная доставка еды в Рио. Keeta в Рио не работает.</span></li>
     </ul></div>
+    <p class="credits">📷 Фото в шапках — Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:1_ipanema_beach_vidigal_sunset.jpg" target="_blank" rel="noopener">Ипанема на закате</a> — chensiyuan, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Drogarias_Pacheco.jpg" target="_blank" rel="noopener">Drogarias Pacheco</a> — Junius, общественное достояние · <a href="https://commons.wikimedia.org/wiki/File:Confeitaria_Colombo_-_Rio_de_Janeiro_-_20210911155216.jpg" target="_blank" rel="noopener">Confeitaria Colombo</a> — Ednei Fialho Lopes, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:HippieFeira.jpg" target="_blank" rel="noopener">Feira Hippie</a> — Brooks patty, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Ipanema_and_Leblon_as_seen_from_Morro_Dois_Irm%C3%A3os,_with_Lagoa_and_Cantagalo_in_the_background,_Rio_de_Janeiro,_Brazil.jpg" target="_blank" rel="noopener">Ипанема и Леблон</a> — Wilfredo Rodríguez, CC0. Фото уменьшены. <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru" target="_blank" rel="noopener">Лицензия CC BY-SA 4.0</a>.</p>
     <p class="note">Адреса и телефоны собраны из открытых источников (ссылки внизу каждого раздела) на 30.12.2026. Телефоны клиник в разных справочниках иногда расходятся — перед поездкой лучше открыть место в картах.</p>
   </main>
 </section>
 
 <!-- ================= МЕДИЦИНА ================= -->
 <section class="view" id="v-med">
-  <div class="hero dark"><div class="wrap">
+  <div class="hero photo" style="--img:url('img/med.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Здоровье</div>
     <h1>Медицина</h1>
     <p>Больницы с круглосуточной неотложкой, аптеки 24 часа и экстренные номера</p>
@@ -291,91 +285,91 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
   <main>
     <div class="chips" data-filter="med">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
-      <button class="chip" aria-pressed="false" data-f="private">Частные</button>
-      <button class="chip" aria-pressed="false" data-f="public">Государственные</button>
-      <button class="chip" aria-pressed="false" data-f="pharm">Аптеки</button>
-      <button class="chip" aria-pressed="false" data-f="sos">Номера</button>
+      <button class="chip" aria-pressed="false" data-f="private">🏥 Частные</button>
+      <button class="chip" aria-pressed="false" data-f="public">🏛️ Государственные</button>
+      <button class="chip" aria-pressed="false" data-f="pharm">💊 Аптеки</button>
+      <button class="chip" aria-pressed="false" data-f="sos">🚨 Номера</button>
     </div>
 
     <div data-group="private">
-      <h2 class="sec">Частные больницы (платно / по страховке)</h2>
+      <h2 class="sec">🏥 Частные больницы (платно / по страховке)</h2>
       <div class="grid">
         <article class="card"><div class="tag red">Частная · Копакабана · Rede D'Or</div><h3>Hospital Copa Star</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Figueiredo de Magalhães, 700</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Figueiredo de Magalhães, 700</div>
           <p>Премиальная больница сети Rede D'Or, неотложка 24/7, работает со страховками.</p>
-          <div class="actions"><a class="btn" data-map="Hospital Copa Star, Rua Figueiredo de Magalhães 700, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Hospital Copa Star, Rua Figueiredo de Magalhães 700, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag red">Частная · Копакабана · Rede D'Or</div><h3>Hospital Copa D'Or</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Figueiredo de Magalhães, 875 (вход в неотложку)</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Figueiredo de Magalhães, 875 (вход в неотложку)</div>
           <p>Отдельные входы для взрослой и детской неотложки.</p>
-          <div class="actions"><a class="btn call" href="tel:+552125453600"><svg class="svg"><use href="#i-phone"/></svg>+55 21 2545-3600</a><a class="btn" data-map="Hospital Copa D'Or, Rua Figueiredo de Magalhães 875, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552125453600"><span class="emo" aria-hidden="true">📞</span>+55 21 2545-3600</a><a class="btn" data-map="Hospital Copa D'Or, Rua Figueiredo de Magalhães 875, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag red">Частная · Ботафогу</div><h3>Hospital Samaritano Botafogo</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Bambina, 98</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Bambina, 98</div>
           <p>Многопрофильная частная больница, есть в списке клиник британского правительства (GOV.UK).</p>
-          <div class="actions"><a class="btn call" href="tel:+552134441000"><svg class="svg"><use href="#i-phone"/></svg>+55 21 3444-1000</a><a class="btn" data-map="Hospital Samaritano Botafogo, Rua Bambina 98, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552134441000"><span class="emo" aria-hidden="true">📞</span>+55 21 3444-1000</a><a class="btn" data-map="Hospital Samaritano Botafogo, Rua Bambina 98, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag red">Частная · Барра-да-Тижука</div><h3>Hospital Samaritano Barra</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Jorge Curi, 550</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Jorge Curi, 550</div>
           <p>Неотложка 24 часа.</p>
-          <div class="actions"><a class="btn call" href="tel:+552132631000"><svg class="svg"><use href="#i-phone"/></svg>+55 21 3263-1000</a><a class="btn" data-map="Hospital Samaritano Barra, Avenida Jorge Curi 550, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552132631000"><span class="emo" aria-hidden="true">📞</span>+55 21 3263-1000</a><a class="btn" data-map="Hospital Samaritano Barra, Avenida Jorge Curi 550, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag red">Частная · Барра · Rede D'Or</div><h3>Hospital Barra D'Or</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Взрослые и травма: Av. Nelson Mufarrej Filho, 255</div>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Дети: Av. Ayrton Senna, 3079</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Взрослые и травма: Av. Nelson Mufarrej Filho, 255</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Дети: Av. Ayrton Senna, 3079</div>
           <p>Взрослая и детская неотложка — по разным адресам.</p>
-          <div class="actions"><a class="btn" data-map="Hospital Barra D'Or, Avenida Ayrton Senna 3079, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Hospital Barra D'Or, Avenida Ayrton Senna 3079, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag red">Частная · Ботафогу · Кардиология</div><h3>Hospital Pró-Cardíaco</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. General Polidoro, 192</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. General Polidoro, 192</div>
           <p>Боль в груди, одышка, подозрение на инфаркт.</p>
-          <div class="actions"><a class="btn" data-map="Hospital Pró-Cardíaco, Rua General Polidoro 192, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Hospital Pró-Cardíaco, Rua General Polidoro 192, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="public">
-      <h2 class="sec">Государственные (SUS — бесплатно, 24 часа)</h2>
+      <h2 class="sec">🏛️ Государственные (SUS — бесплатно, 24 часа)</h2>
       <div class="grid">
         <article class="card"><div class="tag blue">Муниципальная · Леблон / Гавеа</div><h3>Hospital Municipal Miguel Couto</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Mário Ribeiro, 117</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Mário Ribeiro, 117</div>
           <p>Ближайшая госбольница для Леблона, Ипанемы, Гавеа.</p>
-          <div class="actions"><a class="btn call" href="tel:+552131113720"><svg class="svg"><use href="#i-phone"/></svg>+55 21 3111-3720</a><a class="btn" data-map="Hospital Municipal Miguel Couto, Rua Mário Ribeiro 117, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552131113720"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-3720</a><a class="btn" data-map="Hospital Municipal Miguel Couto, Rua Mário Ribeiro 117, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag blue">Муниципальная · Барра</div><h3>Hospital Municipal Lourenço Jorge</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Ayrton Senna, 2000</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ayrton Senna, 2000</div>
           <p>Главная госбольница западной части (Барра, Recreio).</p>
-          <div class="actions"><a class="btn call" href="tel:+552131114603"><svg class="svg"><use href="#i-phone"/></svg>+55 21 3111-4603</a><a class="btn" data-map="Hospital Municipal Lourenço Jorge, Avenida Ayrton Senna 2000, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552131114603"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-4603</a><a class="btn" data-map="Hospital Municipal Lourenço Jorge, Avenida Ayrton Senna 2000, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag blue">Муниципальная · Центр</div><h3>Hospital Municipal Souza Aguiar</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Praça da República, 111</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praça da República, 111</div>
           <p>Крупная скоропомощная больница в центре города.</p>
-          <div class="actions"><a class="btn call" href="tel:+552131112611"><svg class="svg"><use href="#i-phone"/></svg>+55 21 3111-2611</a><a class="btn" data-map="Hospital Municipal Souza Aguiar, Praça da República 111, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552131112611"><span class="emo" aria-hidden="true">📞</span>+55 21 3111-2611</a><a class="btn" data-map="Hospital Municipal Souza Aguiar, Praça da República 111, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="pharm">
-      <h2 class="sec">Аптеки 24 часа (Копакабана)</h2>
+      <h2 class="sec">💊 Аптеки 24 часа (Копакабана)</h2>
       <div class="grid">
         <article class="card"><div class="tag">Аптека · 24/7 · доставка</div><h3>Drogaria Pacheco</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Nossa Senhora de Copacabana, 698</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Nossa Senhora de Copacabana, 698</div>
           <p>Крупная сеть аптек Рио. Доставка по телефону.</p>
-          <div class="actions"><a class="btn call" href="tel:+5521995306298"><svg class="svg"><use href="#i-phone"/></svg>21 99530-6298</a><a class="btn" data-map="Drogaria Pacheco, Avenida Nossa Senhora de Copacabana 698, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+5521995306298"><span class="emo" aria-hidden="true">📞</span>21 99530-6298</a><a class="btn" data-map="Drogaria Pacheco, Avenida Nossa Senhora de Copacabana 698, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag">Аптека · 24/7</div><h3>Droga Raia</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Nossa Senhora de Copacabana, 919</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Nossa Senhora de Copacabana, 919</div>
           <p>Национальная сеть, открыта круглосуточно.</p>
-          <div class="actions"><a class="btn" data-map="Droga Raia, Avenida Nossa Senhora de Copacabana 919, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Droga Raia, Avenida Nossa Senhora de Copacabana 919, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag">Аптека · 24/7 · доставка</div><h3>Drogaria Peixoto</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Figueiredo de Magalhães, 615</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Figueiredo de Magalhães, 615</div>
           <p>Круглосуточно, доставка 24 часа.</p>
-          <div class="actions"><a class="btn call" href="tel:+552138166969"><svg class="svg"><use href="#i-phone"/></svg>21 3816-6969</a><a class="btn" data-map="Drogaria Peixoto, Rua Figueiredo de Magalhães 615, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn call" href="tel:+552138166969"><span class="emo" aria-hidden="true">📞</span>21 3816-6969</a><a class="btn" data-map="Drogaria Peixoto, Rua Figueiredo de Magalhães 615, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note">Аптека по-португальски — <strong>farmácia</strong> или <strong>drogaria</strong>. Чтобы найти ближайшую открытую — поиск «farmácia 24 horas» в Google Maps.</p>
     </div>
 
     <div data-group="sos">
-      <h2 class="sec">Экстренные номера</h2>
+      <h2 class="sec">🚨 Экстренные номера</h2>
       <div class="sos">
         <a class="sosc" href="tel:192"><b>192</b><span>Скорая (SAMU)</span></a>
         <a class="sosc" href="tel:190"><b>190</b><span>Полиция</span></a>
@@ -391,7 +385,7 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 
 <!-- ================= ЕДА ================= -->
 <section class="view" id="v-food">
-  <div class="hero" style="background:linear-gradient(135deg,#7A3E12,#B7791F 70%,#D9A441)"><div class="wrap">
+  <div class="hero photo" style="--img:url('img/food.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Гастрономия</div>
     <h1>Где поесть</h1>
     <p>Классика, бразильская кухня, еда на вес, пицца, асаи — и кто доставляет сам</p>
@@ -400,183 +394,183 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
   <main>
     <div class="chips" data-filter="food">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
-      <button class="chip" aria-pressed="false" data-f="own">Своя доставка</button>
-      <button class="chip" aria-pressed="false" data-f="delivery">Приложения</button>
-      <button class="chip" aria-pressed="false" data-f="places">Классика</button>
-      <button class="chip" aria-pressed="false" data-f="brazil">Бразильская</button>
-      <button class="chip" aria-pressed="false" data-f="kilo">На вес</button>
-      <button class="chip" aria-pressed="false" data-f="pizza">Пицца</button>
-      <button class="chip" aria-pressed="false" data-f="acai">Асаи и соки</button>
-      <button class="chip" aria-pressed="false" data-f="japan">Японская</button>
-      <button class="chip" aria-pressed="false" data-f="fine">Michelin</button>
+      <button class="chip" aria-pressed="false" data-f="own">🛵 Своя доставка</button>
+      <button class="chip" aria-pressed="false" data-f="delivery">📱 Приложения</button>
+      <button class="chip" aria-pressed="false" data-f="places">⭐ Классика</button>
+      <button class="chip" aria-pressed="false" data-f="brazil">🇧🇷 Бразильская</button>
+      <button class="chip" aria-pressed="false" data-f="kilo">⚖️ На вес</button>
+      <button class="chip" aria-pressed="false" data-f="pizza">🍕 Пицца</button>
+      <button class="chip" aria-pressed="false" data-f="acai">🍇 Асаи и соки</button>
+      <button class="chip" aria-pressed="false" data-f="japan">🍣 Японская</button>
+      <button class="chip" aria-pressed="false" data-f="fine">🍷 Michelin</button>
     </div>
 
     <div data-group="own">
-      <h2 class="sec">Рестораны со своей доставкой</h2>
+      <h2 class="sec">🛵 Рестораны со своей доставкой</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Пицца · сеть 30+ точек · своя доставка</div><h3>Parmê</h3>
           <p>Кариокская сеть пиццерий. Свой сайт доставки: выбираешь ближайшую точку (Копакабана, Ларгу-ду-Машаду, Тижука, Барра, Recreio и др.). Доставка от R$ 7,90 — зависит от точки.</p><span class="pill">Свой сайт</span>
-          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>delivery.parme.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>delivery.parme.com.br</a></div></article>
         <article class="card"><div class="tag gold">Здоровая еда · салаты · своя доставка</div><h3>Delírio Tropical</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Ипанема — R. Garcia d’Ávila; есть и другие точки</div><p>Салаты, боулы, сэндвичи. Заказы — через свой сайт; телефон точки в Центре — 21 2242-6369.</p><span class="pill">Свой сайт</span>
-          <div class="actions"><a class="btn" href="https://encomendas.delirio.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>encomendas.delirio.com.br</a><a class="btn call" href="tel:+552122426369"><svg class="svg"><use href="#i-phone"/></svg>21 2242-6369</a><a class="btn" data-map="Delírio Tropical Ipanema"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Ипанема — R. Garcia d’Ávila; есть и другие точки</div><p>Салаты, боулы, сэндвичи. Заказы — через свой сайт; телефон точки в Центре — 21 2242-6369.</p><span class="pill">Свой сайт</span>
+          <div class="actions"><a class="btn" href="https://encomendas.delirio.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>encomendas.delirio.com.br</a><a class="btn call" href="tel:+552122426369"><span class="emo" aria-hidden="true">📞</span>21 2242-6369</a><a class="btn" data-map="Delírio Tropical Ipanema"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Ресторан · Леблон · доставка и навынос</div><h3>Gula Gula</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Леблон</div><p>Салаты, гриль, домашняя кухня. По данным Tripadvisor, делает доставку и еду навынос. Телефон ресторана:</p><span class="pill">По телефону</span>
-          <div class="actions"><a class="btn call" href="tel:+552125408002"><svg class="svg"><use href="#i-phone"/></svg>21 2540-8002</a><a class="btn" data-map="Gula Gula Leblon"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Леблон</div><p>Салаты, гриль, домашняя кухня. По данным Tripadvisor, делает доставку и еду навынос. Телефон ресторана:</p><span class="pill">По телефону</span>
+          <div class="actions"><a class="btn call" href="tel:+552125408002"><span class="emo" aria-hidden="true">📞</span>21 2540-8002</a><a class="btn" data-map="Gula Gula Leblon"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Соки и асаи · Ипанема · доставка</div><h3>Polis Sucos</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Maria Quitéria, 70</div><p>Одно из самых известных мест Рио для соков и асаи. Есть доставка и навынос.</p><span class="pill">Доставка</span>
-          <div class="actions"><a class="btn" data-map="Polis Sucos, Rua Maria Quitéria 70, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Maria Quitéria, 70</div><p>Одно из самых известных мест Рио для соков и асаи. Есть доставка и навынос.</p><span class="pill">Доставка</span>
+          <div class="actions"><a class="btn" data-map="Polis Sucos, Rua Maria Quitéria 70, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Пицца · через iFood</div><h3>Ferro e Farinha</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Ботафогу — R. Arnaldo Quintela, 23; также Ипанема, Барра</div><p>Неаполитанская пицца. Официальный сайт отправляет заказы доставки в iFood (по каждой точке).</p><span class="pill gold">Через iFood</span>
-          <div class="actions"><a class="btn" href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ferroefarinha.com.br</a><a class="btn" data-map="Ferro e Farinha, Rua Arnaldo Quintela 23, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Ботафогу — R. Arnaldo Quintela, 23; также Ипанема, Барра</div><p>Неаполитанская пицца. Официальный сайт отправляет заказы доставки в iFood (по каждой точке).</p><span class="pill gold">Через iFood</span>
+          <div class="actions"><a class="btn" href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>ferroefarinha.com.br</a><a class="btn" data-map="Ferro e Farinha, Rua Arnaldo Quintela 23, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note">Хочешь заказать у конкретного ресторана — найди его в iFood или Rappi. Ещё стоит заглянуть в Instagram заведения: иногда там указан собственный сайт или WhatsApp для заказа.</p>
     </div>
 
     <div data-group="delivery">
-      <h2 class="sec">Доставка еды</h2>
+      <h2 class="sec">📱 Доставка еды</h2>
       <div class="grid">
         <article class="card"><div class="tag">Доставка · №1 в Рио</div><h3>iFood</h3>
           <p>Абсолютный лидер: больше всего ресторанов. Есть раздел продуктов и аптек.</p>
-          <div class="actions"><a class="btn" href="https://www.ifood.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ifood.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.ifood.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>ifood.com.br</a></div></article>
         <article class="card"><div class="tag">Доставка · в приложении 99</div><h3>99Food</h3>
           <p>Работает в Рио с 21 октября 2025, встроено в такси-приложение 99.</p>
-          <div class="actions"><a class="btn" href="https://99app.com" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>99app.com</a></div></article>
+          <div class="actions"><a class="btn" href="https://99app.com" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>99app.com</a></div></article>
         <article class="card"><div class="tag">Доставка · еда и продукты</div><h3>Rappi</h3>
           <p>Рестораны, супермаркеты, аптеки. Rappi Turbo — быстрая доставка продуктов.</p>
-          <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>rappi.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>rappi.com.br</a></div></article>
       </div>
       <p class="note">Keeta (Meituan) в Рио не запустилась — в приложении город недоступен.</p>
     </div>
 
     <div data-group="places">
-      <h2 class="sec">Классика Рио</h2>
+      <h2 class="sec">⭐ Классика Рио</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Кондитерская · Центр · с 1894</div><h3>Confeitaria Colombo</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Gonçalves Dias, 32</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Gonçalves Dias, 32</div>
           <p>Кафе в здании Belle Époque. Пирожные, кинжим (quindim), кофе.</p>
-          <div class="actions"><a class="btn" data-map="Confeitaria Colombo, Rua Gonçalves Dias 32, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Confeitaria Colombo, Rua Gonçalves Dias 32, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Бар-ресторан · Урка</div><h3>Bar e Restaurante Urca</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Cândido Gaffrée, 205</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Cândido Gaffrée, 205</div>
           <p>Бар внизу, ресторан наверху. Вид на залив Гуанабара.</p>
-          <div class="actions"><a class="btn" data-map="Bar Urca, Rua Cândido Gaffrée 205, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Bar Urca, Rua Cândido Gaffrée 205, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Чурраскария · Копакабана · с 1951</div><h3>Churrascaria Palace</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Rodolfo Dantas, 16</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Rodolfo Dantas, 16</div>
           <p>Родизио — мясо подают без ограничений по фиксированной цене.</p>
-          <div class="actions"><a class="btn" data-map="Churrascaria Palace, Rua Rodolfo Dantas 16, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Churrascaria Palace, Rua Rodolfo Dantas 16, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Гриль · Гавеа</div><h3>Braseiro da Gávea</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Praça Santos Dumont, 116</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praça Santos Dumont, 116</div>
           <p>Шумная и простая чурраскария, любимое место местных.</p>
-          <div class="actions"><a class="btn" data-map="Braseiro da Gávea, Praça Santos Dumont 116, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Braseiro da Gávea, Praça Santos Dumont 116, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Галето · Копакабана</div><h3>Galeto Sat's</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barata Ribeiro, 7</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Barata Ribeiro, 7</div>
           <p>Цыплёнок на гриле (galeto) и кайпиринья.</p>
-          <div class="actions"><a class="btn" data-map="Galeto Sat's, Rua Barata Ribeiro 7, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Galeto Sat's, Rua Barata Ribeiro 7, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Сэндвичи · Копакабана · с 1955</div><h3>Cervantes</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Prado Júnior, 335</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Prado Júnior, 335</div>
           <p>Легендарные сэндвичи с ананасом.</p>
-          <div class="actions"><a class="btn" data-map="Restaurante Cervantes, Avenida Prado Júnior 335, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Restaurante Cervantes, Avenida Prado Júnior 335, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
 
         <article class="card"><div class="tag gold">Соки · сеть</div><h3>Bibi Sucos</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Miguel Lemos, 31 (Копакабана); Av. Ataulfo de Paiva, 591A (Леблон)</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Miguel Lemos, 31 (Копакабана); Av. Ataulfo de Paiva, 591A (Леблон)</div>
           <p>Свежие соки и асаи, перекус.</p>
-          <div class="actions"><a class="btn" data-map="Bibi Sucos Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Все точки</a></div></article>
+          <div class="actions"><a class="btn" data-map="Bibi Sucos Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Все точки</a></div></article>
       </div>
     </div>
 
     <div data-group="brazil">
-      <h2 class="sec">Бразильская кухня</h2>
+      <h2 class="sec">🇧🇷 Бразильская кухня</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Фейжоада · Ипанема · с 1989</div><h3>Casa da Feijoada</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Prudente de Morais, 10-B</div><p>Главное бразильское блюдо — фейжоада (чёрная фасоль с мясом) каждый день.</p>
-          <div class="actions"><a class="btn" data-map="Casa da Feijoada, Rua Prudente de Morais 10, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Prudente de Morais, 10-B</div><p>Главное бразильское блюдо — фейжоада (чёрная фасоль с мясом) каждый день.</p>
+          <div class="actions"><a class="btn" data-map="Casa da Feijoada, Rua Prudente de Morais 10, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Стейкхаус · Леблон</div><h3>Giuseppe Grill</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Bartolomeu Mitre, 370</div><p>Мясной ресторан: стейки, гриль.</p>
-          <div class="actions"><a class="btn" data-map="Giuseppe Grill, Avenida Bartolomeu Mitre 370, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Bartolomeu Mitre, 370</div><p>Мясной ресторан: стейки, гриль.</p>
+          <div class="actions"><a class="btn" data-map="Giuseppe Grill, Avenida Bartolomeu Mitre 370, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Морепродукты · Ипанема</div><h3>Satyricon</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barão da Torre, 192</div><p>Дорогой ресторан рыбы и морепродуктов.</p>
-          <div class="actions"><a class="btn" data-map="Satyricon, Rua Barão da Torre 192, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Barão da Torre, 192</div><p>Дорогой ресторан рыбы и морепродуктов.</p>
+          <div class="actions"><a class="btn" data-map="Satyricon, Rua Barão da Torre 192, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Бистро · Ипанема</div><h3>Zazá Bistrô Tropical</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Joana Angélica, 40</div><p>Тропическое бистро: бразильские продукты, азиатские нотки.</p>
-          <div class="actions"><a class="btn" data-map="Zazá Bistrô Tropical, Rua Joana Angélica 40, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Joana Angélica, 40</div><p>Тропическое бистро: бразильские продукты, азиатские нотки.</p>
+          <div class="actions"><a class="btn" data-map="Zazá Bistrô Tropical, Rua Joana Angélica 40, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="kilo">
-      <h2 class="sec">Por quilo — еда на вес</h2>
+      <h2 class="sec">⚖️ Por quilo — еда на вес</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Por quilo · Ипанема</div><h3>Frontera</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Visconde de Pirajá, 128</div><p>Горячий буфет + суши-стойка. Одно из лучших по цене мест для обеда в Ипанеме. С 12:00 очередь — лучше прийти к 11:45.</p><span class="pill">Выгодно</span>
-          <div class="actions"><a class="btn" data-map="Frontera, Rua Visconde de Pirajá 128, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Visconde de Pirajá, 128</div><p>Горячий буфет + суши-стойка. Одно из лучших по цене мест для обеда в Ипанеме. С 12:00 очередь — лучше прийти к 11:45.</p><span class="pill">Выгодно</span>
+          <div class="actions"><a class="btn" data-map="Frontera, Rua Visconde de Pirajá 128, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Por quilo · вегетарианское · Ипанема</div><h3>Naturalie</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barão da Torre, 171</div><p>Лучшее «на вес» для вегетарианцев в Зоне Сул.</p><span class="pill">Вег</span>
-          <div class="actions"><a class="btn" data-map="Naturalie, Rua Barão da Torre 171, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Barão da Torre, 171</div><p>Лучшее «на вес» для вегетарианцев в Зоне Сул.</p><span class="pill">Вег</span>
+          <div class="actions"><a class="btn" data-map="Naturalie, Rua Barão da Torre 171, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note"><strong>Por quilo</strong> — набираешь что хочешь со шведского стола, тарелку взвешивают, платишь за вес. Самый простой и недорогой обед в Рио.</p>
     </div>
 
     <div data-group="pizza">
-      <h2 class="sec">Пицца</h2>
+      <h2 class="sec">🍕 Пицца</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Пиццерия · Жардин-Ботанику</div><h3>Bráz Pizzaria</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Maria Angélica, 129</div><p>Известная пиццерия из Сан-Паулу. Вс–чт 18:30–23:30, пт–сб 18:30–00:30. Есть доставка.</p>
-          <div class="actions"><a class="btn" data-map="Bráz Pizzaria, Rua Maria Angélica 129, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Maria Angélica, 129</div><p>Известная пиццерия из Сан-Паулу. Вс–чт 18:30–23:30, пт–сб 18:30–00:30. Есть доставка.</p>
+          <div class="actions"><a class="btn" data-map="Bráz Pizzaria, Rua Maria Angélica 129, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Пиццерия · Ботафогу / Ипанема / Барра</div><h3>Ferro e Farinha</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Arnaldo Quintela, 23 (Ботафогу)</div><p>Неаполитанская пицца на дровах. Доставка — через iFood.</p>
-          <div class="actions"><a class="btn" data-map="Ferro e Farinha, Rua Arnaldo Quintela 23, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Arnaldo Quintela, 23 (Ботафогу)</div><p>Неаполитанская пицца на дровах. Доставка — через iFood.</p>
+          <div class="actions"><a class="btn" data-map="Ferro e Farinha, Rua Arnaldo Quintela 23, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Сеть · доставка</div><h3>Parmê</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>30+ точек по городу</div><p>Пицца и паста, свой сайт доставки.</p>
-          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>Заказать</a><a class="btn" data-map="Parmê pizzaria Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>30+ точек по городу</div><p>Пицца и паста, свой сайт доставки.</p>
+          <div class="actions"><a class="btn" href="https://delivery.parme.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Заказать</a><a class="btn" data-map="Parmê pizzaria Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="acai">
-      <h2 class="sec">Асаи и соки</h2>
+      <h2 class="sec">🍇 Асаи и соки</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Асаи · Фламенгу · с 1973</div><h3>Tacacá do Norte</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Barão do Flamengo, 35</div><p>Амазонский асаи — его часто называют лучшим в Рио. Простое место в стиле бара.</p><span class="pill gold">Лучший асаи</span>
-          <div class="actions"><a class="btn" data-map="Tacacá do Norte, Rua Barão do Flamengo 35, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Barão do Flamengo, 35</div><p>Амазонский асаи — его часто называют лучшим в Рио. Простое место в стиле бара.</p><span class="pill gold">Лучший асаи</span>
+          <div class="actions"><a class="btn" data-map="Tacacá do Norte, Rua Barão do Flamengo 35, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Соки · Ипанема</div><h3>Polis Sucos</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Maria Quitéria, 70</div><p>Соки и асаи, есть доставка.</p>
-          <div class="actions"><a class="btn" data-map="Polis Sucos, Rua Maria Quitéria 70, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Maria Quitéria, 70</div><p>Соки и асаи, есть доставка.</p>
+          <div class="actions"><a class="btn" data-map="Polis Sucos, Rua Maria Quitéria 70, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Асаи · Ипанема</div><h3>Amazônia Soul</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Teixeira de Melo, 37</div><p>Традиционный асаи в Зоне Сул.</p>
-          <div class="actions"><a class="btn" data-map="Amazônia Soul, Rua Teixeira de Melo 37, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Teixeira de Melo, 37</div><p>Традиционный асаи в Зоне Сул.</p>
+          <div class="actions"><a class="btn" data-map="Amazônia Soul, Rua Teixeira de Melo 37, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Соки · Леблон</div><h3>Big Polis</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Ataulfo de Paiva, 505</div><p>Быстрый и надёжный вариант для сока или асаи.</p>
-          <div class="actions"><a class="btn" data-map="Big Polis, Avenida Ataulfo de Paiva 505, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ataulfo de Paiva, 505</div><p>Быстрый и надёжный вариант для сока или асаи.</p>
+          <div class="actions"><a class="btn" data-map="Big Polis, Avenida Ataulfo de Paiva 505, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="japan">
-      <h2 class="sec">Японская кухня</h2>
+      <h2 class="sec">🍣 Японская кухня</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Суши · Леблон</div><h3>Sushi Leblon</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Dias Ferreira, 256</div><p>Одно из самых известных суши-мест Рио.</p>
-          <div class="actions"><a class="btn" data-map="Sushi Leblon, Rua Dias Ferreira 256, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Dias Ferreira, 256</div><p>Одно из самых известных суши-мест Рио.</p>
+          <div class="actions"><a class="btn" data-map="Sushi Leblon, Rua Dias Ferreira 256, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Суши · Ипанема</div><h3>Gurume</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Aníbal de Mendonça, 132</div><p>Суши и японская кухня.</p>
-          <div class="actions"><a class="btn" data-map="Gurume, Rua Aníbal de Mendonça 132, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Aníbal de Mendonça, 132</div><p>Суши и японская кухня.</p>
+          <div class="actions"><a class="btn" data-map="Gurume, Rua Aníbal de Mendonça 132, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Фастфуд · сеть из Рио</div><h3>Koni</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Много точек</div><p>Японский фастфуд: темаки (рожки из нори). Сеть основана в Рио.</p>
-          <div class="actions"><a class="btn" href="https://www.koni.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>koni.com.br</a><a class="btn" data-map="Koni Store Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Много точек</div><p>Японский фастфуд: темаки (рожки из нори). Сеть основана в Рио.</p>
+          <div class="actions"><a class="btn" href="https://www.koni.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>koni.com.br</a><a class="btn" data-map="Koni Store Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="fine">
-      <h2 class="sec">Особый случай · звёзды Michelin</h2>
+      <h2 class="sec">🍷 Особый случай · звёзды Michelin</h2>
       <div class="grid">
         <article class="card"><div class="tag red">Michelin · Ботафогу</div><h3>Lasai</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Conde de Irajá, 191</div><p>Дегустационное меню, овощи с собственных органических огородов.</p>
-          <div class="actions"><a class="btn" data-map="Lasai, Rua Conde de Irajá 191, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Irajá, 191</div><p>Дегустационное меню, овощи с собственных органических огородов.</p>
+          <div class="actions"><a class="btn" data-map="Lasai, Rua Conde de Irajá 191, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag red">Michelin · Копакабана</div><h3>Mee</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Atlântica, 1702 (в отеле Copacabana Palace)</div><p>Паназиатская кухня, звезда Michelin.</p>
-          <div class="actions"><a class="btn" data-map="Mee Copacabana Palace"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Atlântica, 1702 (в отеле Copacabana Palace)</div><p>Паназиатская кухня, звезда Michelin.</p>
+          <div class="actions"><a class="btn" data-map="Mee Copacabana Palace"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note">Бронь обязательна. Звёзды Michelin обновляются каждый год — актуальный статус смотри на guide.michelin.com.</p>
     </div>
@@ -587,7 +581,7 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 
 <!-- ================= МАГАЗИНЫ ================= -->
 <section class="view" id="v-shops">
-  <div class="hero" style="background:linear-gradient(135deg,#1E4E8C,#2F6DB5 60%,#4C8BD1)"><div class="wrap">
+  <div class="hero photo" style="--img:url('img/shops.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Шопинг офлайн</div>
     <h1>Магазины</h1>
     <p>Супермаркеты, торговые центры, рынки, дом и одежда</p>
@@ -596,127 +590,127 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
   <main>
     <div class="chips" data-filter="shops">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
-      <button class="chip" aria-pressed="false" data-f="super">Супермаркеты</button>
-      <button class="chip" aria-pressed="false" data-f="malls">ТЦ</button>
-      <button class="chip" aria-pressed="false" data-f="markets">Рынки</button>
-      <button class="chip" aria-pressed="false" data-f="home">Дом и техника</button>
-      <button class="chip" aria-pressed="false" data-f="clothes">Одежда</button>
+      <button class="chip" aria-pressed="false" data-f="super">🛒 Супермаркеты</button>
+      <button class="chip" aria-pressed="false" data-f="malls">🏬 ТЦ</button>
+      <button class="chip" aria-pressed="false" data-f="markets">🧺 Рынки</button>
+      <button class="chip" aria-pressed="false" data-f="home">🛋️ Дом и техника</button>
+      <button class="chip" aria-pressed="false" data-f="clothes">👕 Одежда</button>
     </div>
 
     <div data-group="super">
-      <h2 class="sec">Супермаркеты</h2>
+      <h2 class="sec">🛒 Супермаркеты</h2>
       <div class="grid">
         <article class="card"><div class="tag blue">Сеть · премиум · Зона Сул</div><h3>Zona Sul</h3>
           <p>Много точек в Ипанеме, Копакабане, Леблоне. Широкий выбор, импортные продукты, цены выше среднего.</p>
-          <div class="actions"><a class="btn" data-map="Supermercado Zona Sul"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a><a class="btn ghost" href="https://www.zonasul.com.br" target="_blank" rel="noopener">Сайт</a></div></article>
+          <div class="actions"><a class="btn" data-map="Supermercado Zona Sul"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a><a class="btn ghost" href="https://www.zonasul.com.br" target="_blank" rel="noopener">Сайт</a></div></article>
         <article class="card"><div class="tag blue">Сеть · средний+</div><h3>Pão de Açúcar</h3>
           <p>Национальная сеть: органика, деликатесы, своя пекарня.</p>
-          <div class="actions"><a class="btn" data-map="Pão de Açúcar supermercado Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a><a class="btn ghost" href="https://www.paodeacucar.com" target="_blank" rel="noopener">Сайт</a></div></article>
+          <div class="actions"><a class="btn" data-map="Pão de Açúcar supermercado Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a><a class="btn ghost" href="https://www.paodeacucar.com" target="_blank" rel="noopener">Сайт</a></div></article>
         <article class="card"><div class="tag blue">Сеть · бюджет</div><h3>Guanabara</h3>
           <p>Одна из крупнейших местных сетей Рио. Низкие цены, большие магазины.</p>
-          <div class="actions"><a class="btn" data-map="Supermercados Guanabara Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Supermercados Guanabara Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Сеть · бюджет</div><h3>Mundial</h3>
           <p>Местная сеть с хорошими ценами, топ-3 по выручке в регионе.</p>
-          <div class="actions"><a class="btn" data-map="Supermercados Mundial Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Supermercados Mundial Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Сеть · овощи и фрукты</div><h3>Hortifruti</h3>
           <p>Фрукты, овощи, зелень — плюс базовые продукты. Например, Леблон: R. Dias Ferreira, 57.</p>
-          <div class="actions"><a class="btn" data-map="Hortifruti Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Hortifruti Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Сеть · 140+ магазинов</div><h3>Supermarket</h3>
           <p>Одна из крупнейших сетей штата Рио: больше 140 магазинов, много точек в жилых районах.</p>
-          <div class="actions"><a class="btn" data-map="Rede Supermarket Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Rede Supermarket Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Сеть · Cencosud · ~39 магазинов</div><h3>Prezunic</h3>
           <p>Средний ценовой сегмент. В 2026 обновили магазины в Барре, Катумби и Кампиньо; в Барре можно с собакой — есть специальные тележки.</p>
-          <div class="actions"><a class="btn" data-map="Prezunic supermercado Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Prezunic supermercado Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Атакадан · дёшево оптом</div><h3>Assaí Atacadista</h3>
           <p>Крупнейшая по выручке сеть штата. Формат «cash & carry»: большие упаковки, низкие цены — выгодно для закупки впрок.</p><span class="pill">Самое дешёвое</span>
-          <div class="actions"><a class="btn" data-map="Assaí Atacadista Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Assaí Atacadista Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
       </div>
       <p class="note">Самые свежие и дешёвые фрукты — на уличных <strong>feiras livres</strong>: еженедельные рынки в каждом районе, у каждого свой день недели.<br><strong>Поздно вечером:</strong> по отзывам, ночью работали Pão de Açúcar (Av. N. S. de Copacabana, 493) и Zona Sul (Av. N. S. de Copacabana, 936), но сейчас в справочниках у них указано открытие в 7:00 — перед ночным походом проверь в картах.</p>
     </div>
 
     <div data-group="malls">
-      <h2 class="sec">Торговые центры</h2>
+      <h2 class="sec">🏬 Торговые центры</h2>
       <div class="grid">
         <article class="card"><div class="tag blue">ТЦ · Леблон</div><h3>Shopping Leblon</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. Afrânio de Melo Franco, 290</div>
-          <div class="actions"><a class="btn" data-map="Shopping Leblon"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Afrânio de Melo Franco, 290</div>
+          <div class="actions"><a class="btn" data-map="Shopping Leblon"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag blue">ТЦ · Ботафогу</div><h3>Rio Sul</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Lauro Müller, 116</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Lauro Müller, 116</div>
           <p>Рядом с тоннелем в Копакабану.</p>
-          <div class="actions"><a class="btn" data-map="Shopping Rio Sul"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Shopping Rio Sul"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag blue">ТЦ · Ботафогу</div><h3>Botafogo Praia Shopping</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Praia de Botafogo, 400</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praia de Botafogo, 400</div>
           <p>С верхних этажей — вид на Сахарную Голову.</p>
-          <div class="actions"><a class="btn" data-map="Botafogo Praia Shopping"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Botafogo Praia Shopping"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag blue">ТЦ · Гавеа</div><h3>Shopping da Gávea</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Marquês de São Vicente, 52</div>
-          <div class="actions"><a class="btn" data-map="Shopping da Gávea"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Marquês de São Vicente, 52</div>
+          <div class="actions"><a class="btn" data-map="Shopping da Gávea"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag blue">ТЦ · Барра · самый большой</div><h3>BarraShopping</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. das Américas, 4666</div>
-          <div class="actions"><a class="btn" data-map="BarraShopping"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 4666</div>
+          <div class="actions"><a class="btn" data-map="BarraShopping"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag blue">ТЦ · Барра · премиум</div><h3>Village Mall</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. das Américas, 3900</div>
-          <div class="actions"><a class="btn" data-map="Village Mall Barra da Tijuca"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 3900</div>
+          <div class="actions"><a class="btn" data-map="Village Mall Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="home">
-      <h2 class="sec">Дом, техника, спорт</h2>
+      <h2 class="sec">🛋️ Дом, техника, спорт</h2>
       <div class="grid">
         <article class="card"><div class="tag blue">Универмаг · у дома</div><h3>Lojas Americanas</h3>
           <p>Штаб-квартира в Рио, магазины почти в каждом районе: бытовая химия, снеки, мелочи для дома, электроника.</p>
-          <div class="actions"><a class="btn" data-map="Lojas Americanas"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Lojas Americanas"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Дом и техника · сеть</div><h3>Casa &amp; Video</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. das Américas, 15500 (Américas Shopping)</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. das Américas, 19019 (Recreio Shopping)</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. das Laranjeiras, 49</div><p>Посуда, текстиль, мелкая техника, вентиляторы — всё для обустройства квартиры.</p>
-          <div class="actions"><a class="btn" data-map="Casa & Video Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 15500 (Américas Shopping)</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 19019 (Recreio Shopping)</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>R. das Laranjeiras, 49</div><p>Посуда, текстиль, мелкая техника, вентиляторы — всё для обустройства квартиры.</p>
+          <div class="actions"><a class="btn" data-map="Casa & Video Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Стройка и ремонт · Барра</div><h3>Leroy Merlin</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Барра-да-Тижука; также Жакарепагуа</div><p>Гипермаркет товаров для ремонта, дома и сада.</p>
-          <div class="actions"><a class="btn" data-map="Leroy Merlin Barra da Tijuca"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука; также Жакарепагуа</div><p>Гипермаркет товаров для ремонта, дома и сада.</p>
+          <div class="actions"><a class="btn" data-map="Leroy Merlin Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag blue">Спорт</div><h3>Decathlon</h3>
           <p>Спортивные товары: для пляжа, бега, плавания, походов.</p>
-          <div class="actions"><a class="btn" data-map="Decathlon Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="actions"><a class="btn" data-map="Decathlon Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
       </div>
     </div>
 
     <div data-group="clothes">
-      <h2 class="sec">Одежда и обувь</h2>
+      <h2 class="sec">👕 Одежда и обувь</h2>
       <div class="grid">
         <article class="card"><div class="tag blue">Одежда · масс-маркет</div><h3>Renner</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Av. N. S. de Copacabana, 739</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Sete de Setembro, 111 (Центр)</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>ТЦ Rio Sul</div><p>Бразильская сеть недорогой одежды — хорошее соотношение цены и качества.</p>
-          <div class="actions"><a class="btn" data-map="Lojas Renner Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. N. S. de Copacabana, 739</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Sete de Setembro, 111 (Центр)</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>ТЦ Rio Sul</div><p>Бразильская сеть недорогой одежды — хорошее соотношение цены и качества.</p>
+          <div class="actions"><a class="btn" data-map="Lojas Renner Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Одежда · масс-маркет</div><h3>Riachuelo</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Центр — R. do Ouvidor; есть в ТЦ</div><p>Недорогая одежда, бельё, товары для дома.</p>
-          <div class="actions"><a class="btn" data-map="Riachuelo Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Центр — R. do Ouvidor; есть в ТЦ</div><p>Недорогая одежда, бельё, товары для дома.</p>
+          <div class="actions"><a class="btn" data-map="Riachuelo Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Одежда · масс-маркет</div><h3>C&amp;A</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Есть в BarraShopping и других ТЦ</div><p>Базовая одежда для всей семьи.</p>
-          <div class="actions"><a class="btn" data-map="C&A Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Ближайший</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Есть в BarraShopping и других ТЦ</div><p>Базовая одежда для всей семьи.</p>
+          <div class="actions"><a class="btn" data-map="C&A Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Ближайший</a></div></article>
         <article class="card"><div class="tag blue">Шлёпанцы · Ипанема</div><h3>Havaianas</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Garcia d’Ávila, 124 — флагман</div><div class="addr"><svg class="svg"><use href="#i-pin"/></svg>R. Farme de Amoedo, 76</div><p>Во флагмане можно собрать свою пару. На пляжных лотках официально не продают — там часто подделки.</p><span class="pill gold">Оригинал — только в магазинах</span>
-          <div class="actions"><a class="btn" data-map="Havaianas, Rua Garcia d’Avila 124, Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Garcia d’Ávila, 124 — флагман</div><div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Farme de Amoedo, 76</div><p>Во флагмане можно собрать свою пару. На пляжных лотках официально не продают — там часто подделки.</p><span class="pill gold">Оригинал — только в магазинах</span>
+          <div class="actions"><a class="btn" data-map="Havaianas, Rua Garcia d’Avila 124, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
     </div>
 
     <div data-group="markets">
-      <h2 class="sec">Рынки</h2>
+      <h2 class="sec">🧺 Рынки</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Рынок · Ипанема · воскресенье</div><h3>Feira Hippie de Ipanema</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Praça General Osório · метро General Osório</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praça General Osório · метро General Osório</div>
           <p>Ремёсла, одежда, сувениры, уличная еда. Только по воскресеньям, примерно 9:00–18:00.</p>
           <span class="pill gold">Только вс</span>
-          <div class="actions"><a class="btn" data-map="Feira Hippie de Ipanema, Praça General Osório"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Feira Hippie de Ipanema, Praça General Osório"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Торговый квартал · Центр</div><h3>Saara</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Центр, район ул. Alfândega</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Центр, район ул. Alfândega</div>
           <p>Сотни дешёвых лавок: всё для дома, ткани, костюмы, мелочи. Пн–пт ~8–18, сб ~8–14, вс закрыто.</p>
           <span class="pill">Дёшево</span>
-          <div class="actions"><a class="btn" data-map="SAARA Centro Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="SAARA Centro Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Оптовый продуктовый · Бенфика</div><h3>CADEG</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Бенфика</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Бенфика</div>
           <p>Оптовый рынок продуктов и цветов. Лучше приходить рано утром.</p>
-          <div class="actions"><a class="btn" data-map="CADEG Benfica Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="CADEG Benfica Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Рынок · Сан-Кристован</div><h3>Feira de São Cristóvão</h3>
-          <div class="addr"><svg class="svg"><use href="#i-pin"/></svg>Сан-Кристован</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Сан-Кристован</div>
           <p>Рынок культуры северо-востока Бразилии: еда, музыка. Оживлённее всего с вечера четверга до выходных.</p>
-          <div class="actions"><a class="btn" data-map="Feira de São Cristóvão Rio de Janeiro"><svg class="svg"><use href="#i-map"/></svg>Карта</a></div></article>
+          <div class="actions"><a class="btn" data-map="Feira de São Cristóvão Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note">Часы работы рынков в разных источниках расходятся — проверь в картах перед поездкой.</p>
     </div>
@@ -727,7 +721,7 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 
 <!-- ================= ОНЛАЙН ================= -->
 <section class="view" id="v-online">
-  <div class="hero" style="background:linear-gradient(135deg,#3B2A6B,#5B3FA0 60%,#8A6BD1)"><div class="wrap">
+  <div class="hero photo" style="--img:url('img/online.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Шопинг онлайн</div>
     <h1>Онлайн</h1>
     <p>Маркетплейсы и доставка продуктов на дом</p>
@@ -735,59 +729,59 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
   <main>
     <div class="chips" data-filter="online">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
-      <button class="chip" aria-pressed="false" data-f="market">Маркетплейсы</button>
-      <button class="chip" aria-pressed="false" data-f="grocery">Продукты</button>
-      <button class="chip" aria-pressed="false" data-f="howto">Как покупать</button>
+      <button class="chip" aria-pressed="false" data-f="market">📦 Маркетплейсы</button>
+      <button class="chip" aria-pressed="false" data-f="grocery">🥑 Продукты</button>
+      <button class="chip" aria-pressed="false" data-f="howto">💡 Как покупать</button>
     </div>
 
     <div data-group="market">
-      <h2 class="sec">Маркетплейсы</h2>
+      <h2 class="sec">📦 Маркетплейсы</h2>
       <div class="grid">
         <article class="card"><div class="tag">Маркетплейс · №1 в Латинской Америке</div><h3>Mercado Livre</h3>
           <p>Всё подряд: техника, дом, одежда. Оплата через Mercado Pago.</p>
-          <div class="actions"><a class="btn" href="https://www.mercadolivre.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>mercadolivre.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.mercadolivre.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>mercadolivre.com.br</a></div></article>
         <article class="card"><div class="tag">Маркетплейс</div><h3>Amazon Brasil</h3>
           <p>Бразильский Amazon, доставка по Рио.</p>
-          <div class="actions"><a class="btn" href="https://www.amazon.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>amazon.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.amazon.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>amazon.com.br</a></div></article>
         <article class="card"><div class="tag">Маркетплейс · дёшево</div><h3>Shopee</h3>
           <p>Недорогие товары, много бразильских продавцов.</p>
-          <div class="actions"><a class="btn" href="https://shopee.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>shopee.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://shopee.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>shopee.com.br</a></div></article>
         <article class="card"><div class="tag">Маркетплейс · техника</div><h3>Magalu</h3>
           <p>Magazine Luiza — техника, бытовые приборы, мебель.</p>
-          <div class="actions"><a class="btn" href="https://www.magazineluiza.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>magazineluiza.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.magazineluiza.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>magazineluiza.com.br</a></div></article>
         <article class="card"><div class="tag">Зарубежный маркетплейс</div><h3>AliExpress</h3>
           <p>Посылки из Китая. С зарубежных покупок берут импортный налог.</p>
-          <div class="actions"><a class="btn" href="https://pt.aliexpress.com" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>aliexpress</a></div></article>
+          <div class="actions"><a class="btn" href="https://pt.aliexpress.com" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>aliexpress</a></div></article>
       </div>
     </div>
 
     <div data-group="grocery">
-      <h2 class="sec">Продукты и аптека на дом</h2>
+      <h2 class="sec">🥑 Продукты и аптека на дом</h2>
       <div class="grid">
         <article class="card"><div class="tag">Продукты · аптеки</div><h3>iFood Mercado</h3>
           <p>Раздел «Mercado» в iFood: супермаркеты и аптеки рядом.</p>
-          <div class="actions"><a class="btn" href="https://www.ifood.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ifood.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.ifood.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>ifood.com.br</a></div></article>
         <article class="card"><div class="tag">Продукты · быстро</div><h3>Rappi Turbo</h3>
           <p>Продукты с «тёмных складов» с очень быстрой доставкой.</p>
-          <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>rappi.com.br</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>rappi.com.br</a></div></article>
         <article class="card"><div class="tag">Продукты · 15 минут</div><h3>Daki</h3>
           <p>«Mercado em 15 minutos». Зону покрытия по своему адресу проверь в приложении.</p>
           </article>
         <article class="card"><div class="tag">Напитки</div><h3>Zé Delivery</h3>
           <p>Холодные напитки, пиво, лёд — на дом.</p>
-          <div class="actions"><a class="btn" href="https://www.ze.delivery" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>ze.delivery</a></div></article>
+          <div class="actions"><a class="btn" href="https://www.ze.delivery" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>ze.delivery</a></div></article>
       </div>
     </div>
 
     <div data-group="howto">
-      <h2 class="sec">Как покупать онлайн</h2>
-      <div class="panel"><h4>Что нужно знать</h4><ul>
-        <li><svg class="svg"><use href="#i-check"/></svg><span><strong>CPF обязателен почти везде.</strong> Бразильский налоговый номер просят на кассе маркетплейсов. Оформляется онлайн на сайте Receita Federal или в консульстве Бразилии (онлайн — до 1–2 недель).</span></li>
-        <li><svg class="svg"><use href="#i-alert"/></svg><span><strong>Не используй чужой CPF</strong> — покупка, SIM-карта или билет будут оформлены на другого человека.</span></li>
-        <li><svg class="svg"><use href="#i-check"/></svg><span><strong>Зарубежные посылки облагаются налогом.</strong> Площадки из программы «Remessa Conforme» берут налог сразу на кассе. Ставки в 2026 году менялись — актуальные смотри на сайте Receita Federal.</span></li>
-        <li><svg class="svg"><use href="#i-check"/></svg><span><strong>Внутренние продавцы</strong> (Mercado Livre, Amazon.com.br, Magalu) — без импортного налога и быстрее.</span></li>
+      <h2 class="sec">💡 Как покупать онлайн</h2>
+      <div class="panel"><h4>💡 Что нужно знать</h4><ul>
+        <li><span class="emo" aria-hidden="true">✅</span><span><strong>CPF обязателен почти везде.</strong> Бразильский налоговый номер просят на кассе маркетплейсов. Оформляется онлайн на сайте Receita Federal или в консульстве Бразилии (онлайн — до 1–2 недель).</span></li>
+        <li><span class="emo" aria-hidden="true">⚠️</span><span><strong>Не используй чужой CPF</strong> — покупка, SIM-карта или билет будут оформлены на другого человека.</span></li>
+        <li><span class="emo" aria-hidden="true">✅</span><span><strong>Зарубежные посылки облагаются налогом.</strong> Площадки из программы «Remessa Conforme» берут налог сразу на кассе. Ставки в 2026 году менялись — актуальные смотри на сайте Receita Federal.</span></li>
+        <li><span class="emo" aria-hidden="true">✅</span><span><strong>Внутренние продавцы</strong> (Mercado Livre, Amazon.com.br, Magalu) — без импортного налога и быстрее.</span></li>
       </ul></div>
-      <div class="actions"><a class="btn" href="https://www.gov.br/receitafederal/pt-br/servicos/cpf" target="_blank" rel="noopener"><svg class="svg"><use href="#i-link"/></svg>Receita Federal — CPF</a></div>
+      <div class="actions"><a class="btn" href="https://www.gov.br/receitafederal/pt-br/servicos/cpf" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Receita Federal — CPF</a></div>
     </div>
 
     <p class="src">Источники: <a href="https://www.borderpilot.com/blog/brazil-cpf-for-foreigners-the-complete-2026-guide" target="_blank" rel="noopener">Border Pilot — CPF</a> · <a href="https://relovida.com/br/articles/cpf-foreigners-step-by-step-2026" target="_blank" rel="noopener">Relovida — CPF</a> · <a href="https://www.paymoji.app/blog/cpf-for-tourists-brazil" target="_blank" rel="noopener">Paymoji</a> · <a href="https://braziltaxbrief.com/posts/import-tax-online-purchases-brazil/" target="_blank" rel="noopener">Brazil Tax Brief — Remessa Conforme</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio</a> · <a href="https://www.appstoretracker.com/br/food-drink" target="_blank" rel="noopener">App Store BR (Daki)</a></p>
@@ -796,11 +790,11 @@ nav.bottom a[aria-current=page] .svg{color:var(--accent)}
 
 <nav class="bottom" aria-label="Разделы">
   <div class="in">
-    <a href="#home"><svg class="svg"><use href="#i-home"/></svg>Главная</a>
-    <a href="#med"><svg class="svg"><use href="#i-med"/></svg>Медицина</a>
-    <a href="#food"><svg class="svg"><use href="#i-food"/></svg>Еда</a>
-    <a href="#shops"><svg class="svg"><use href="#i-shop"/></svg>Магазины</a>
-    <a href="#online"><svg class="svg"><use href="#i-web"/></svg>Онлайн</a>
+    <a href="#home"><span class="emo" aria-hidden="true">🏠</span>Главная</a>
+    <a href="#med"><span class="emo" aria-hidden="true">🏥</span>Медицина</a>
+    <a href="#food"><span class="emo" aria-hidden="true">🍽️</span>Еда</a>
+    <a href="#shops"><span class="emo" aria-hidden="true">🛍️</span>Магазины</a>
+    <a href="#online"><span class="emo" aria-hidden="true">💻</span>Онлайн</a>
   </div>
 </nav>
 
@@ -837,7 +831,7 @@ document.querySelectorAll('[data-filter]').forEach(bar=>{
 const tb=document.getElementById('theme');
 function setTheme(t){ if(t)document.documentElement.dataset.theme=t; else delete document.documentElement.dataset.theme;
   const dark=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  tb.querySelector('use').setAttribute('href',dark?'#i-moon':'#i-sun'); }
+  document.getElementById('themeico').textContent=dark?'🌙':'☀️'; }
 setTheme(localStorage.getItem('rio-theme'));
 tb.onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
   const n=cur==='dark'?'light':'dark'; localStorage.setItem('rio-theme',n); setTheme(n);};
@@ -853,10 +847,10 @@ function tick(){
 }
 tick(); setInterval(tick,1000);
 
-const WMO={0:['Ясно','i-sun'],1:['Преимущественно ясно','i-psun'],2:['Переменная облачность','i-psun'],3:['Пасмурно','i-cloud'],
-  45:['Туман','i-fog'],48:['Туман с изморозью','i-fog'],51:['Слабая морось','i-rain'],53:['Морось','i-rain'],55:['Сильная морось','i-rain'],
-  61:['Небольшой дождь','i-rain'],63:['Дождь','i-rain'],65:['Сильный дождь','i-rain'],80:['Ливень','i-rain'],81:['Ливень','i-rain'],82:['Сильный ливень','i-rain'],
-  95:['Гроза','i-storm'],96:['Гроза с градом','i-storm'],99:['Гроза с градом','i-storm']};
+const WMO={0:['Ясно','☀️'],1:['Преимущественно ясно','🌤️'],2:['Переменная облачность','⛅'],3:['Пасмурно','☁️'],
+  45:['Туман','🌫️'],48:['Туман с изморозью','🌫️'],51:['Слабая морось','🌦️'],53:['Морось','🌦️'],55:['Сильная морось','🌧️'],
+  61:['Небольшой дождь','🌦️'],63:['Дождь','🌧️'],65:['Сильный дождь','🌧️'],80:['Ливень','🌧️'],81:['Ливень','🌧️'],82:['Сильный ливень','⛈️'],
+  95:['Гроза','⛈️'],96:['Гроза с градом','⛈️'],99:['Гроза с градом','⛈️']};
 const dirs=['С','СВ','В','ЮВ','Ю','ЮЗ','З','СЗ'];
 const uvLvl=v=>v<3?['низкий','lv-good']:v<6?['умеренный','lv-mod']:v<8?['высокий','lv-bad']:v<11?['очень высокий','lv-vbad']:['экстремальный','lv-ext'];
 const aqiLvl=v=>v<=50?['Хороший','lv-good']:v<=100?['Умеренный','lv-mod']:v<=150?['Вредно для чувствит.','lv-bad']:v<=200?['Вредный','lv-vbad']:v<=300?['Очень вредный','lv-ext']:['Опасный','lv-ext'];
@@ -865,11 +859,11 @@ const nf=(v,d=2)=>v.toLocaleString('ru-RU',{minimumFractionDigits:d,maximumFract
 
 function renderWx(w,a){
   if(w){
-    const c=w.current, [desc,ico]=WMO[c.weather_code]||['—','i-cloud'];
+    const c=w.current, [desc,ico]=WMO[c.weather_code]||['—','☁️'];
     $('temp').textContent=Math.round(c.temperature_2m)+'°C';
     $('feels').textContent='ощущ. '+Math.round(c.apparent_temperature)+'°C';
     $('wxdesc').textContent=desc;
-    $('wxico').querySelector('use').setAttribute('href',(!c.is_day&&ico==='i-sun')?'#i-moon':'#'+ico);
+    $('wxico').textContent=(!c.is_day&&(ico==='☀️'||ico==='🌤️'))?'🌙':ico;
     $('hum').textContent=c.relative_humidity_2m+'%';
     $('wind').textContent=dirs[Math.round(c.wind_direction_10m/45)%8]+' '+c.wind_speed_10m.toFixed(1).replace('.',',')+' м/с';
     $('pres').textContent=Math.round(c.surface_pressure)+' гПа';
