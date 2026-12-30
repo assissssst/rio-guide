@@ -282,7 +282,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <a class="tile t2" href="#food"><span class="emo" aria-hidden="true">🍽️</span><b>Еда</b><span>Европейская, славянская, ПП, бразильская, кондитерские, доставка</span></a>
       <a class="tile t3" href="#shops"><span class="emo" aria-hidden="true">🛍️</span><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
       <a class="tile t4" href="#online"><span class="emo" aria-hidden="true">💻</span><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
-      <a class="tile t1" href="#fun"><span class="emo" aria-hidden="true">🎯</span><b>Досуг</b><span>Пляжи, спорт, самба, парки</span></a>
+      <a class="tile t1" href="#fun"><span class="emo" aria-hidden="true">🎯</span><b>Досуг</b><span>Барра, праздники, пляжи, спорт</span></a>
     </div>
 
     <h2 class="sec">💡 Коротко о главном</h2>
@@ -1383,12 +1383,14 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <div class="hero photo" style="--img:url('img/fun.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Отдых</div>
     <h1>Досуг</h1>
-    <p>Пляжи, спорт, символы города, парки и колорит</p>
-    <div class="stats"><div><b>28</b><span>мест</span></div><div><b>5</b><span>категорий</span></div><div><b>3</b><span>в Барре</span></div></div>
+    <p>Барра, праздники, пляжи, спорт, парки и колорит</p>
+    <div class="stats"><div><b>34</b><span>места</span></div><div><b>12</b><span>праздников</span></div><div><b>8</b><span>Барра и Recreio</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="fun">
       <button class="chip" aria-pressed="true" data-f="all">Все</button>
+      <button class="chip chip-barra" aria-pressed="false" data-f="barra">🏖️ Барра</button>
+      <button class="chip" aria-pressed="false" data-f="fest">🎊 Праздники</button>
       <button class="chip" aria-pressed="false" data-f="beach">🏖️ Пляжи</button>
       <button class="chip" aria-pressed="false" data-f="sport">⚽ Спорт</button>
       <button class="chip" aria-pressed="false" data-f="places">🏛️ Места</button>
@@ -1396,13 +1398,96 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <button class="chip" aria-pressed="false" data-f="color">🎉 Колорит</button>
     </div>
 
-    <div data-group="beach">
-      <h2 class="sec">🏖️ Пляжи</h2>
+    <div data-group="barra" class="barra-zone">
+      <h2 class="sec">🏖️ Барра и Recreio</h2>
       <div class="grid">
         <article class="card"><div class="tag gold">Пляж · Барра</div><h3>Praia da Barra</h3>
           <span class="pill gold">🏖️ Барра</span>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Lúcio Costa — от Jardim Oceânico до Pontal</div><p>Самый длинный пляж города: источники называют от 14 до 18 км. Широкий песок, волна сильнее, чем в Зоне Сул, вдоль всего пляжа — киоски и велодорожка.</p>
           <div class="actions"><a class="btn" data-map="Praia da Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Парк · Барра</div><h3>Bosque da Barra</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 6000</div><p>Природный парк с озёрами, дорожками и детскими площадками. Вход бесплатный; Вт–Вс 7:00–17:00 (по Diário do Rio — уточняйте).</p>
+          <div class="actions"><a class="btn" data-map="Bosque da Barra, Avenida das Américas 6000, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Остров · Барра</div><h3>Ilha da Gigóia</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Причал у Av. Armando Lombardi, рядом с Barra Point и метро Jardim Oceânico</div><p>«Венеция Барры»: на остров попадают только на лодке, плыть пару минут. На острове — бары и рестораны у воды (Laguna, Deck Bar, Cais Bar). Многие работают только в выходные; в воскресенье с 14 до 15 — очередь на лодку. Цена переправы в источниках разная (от R$ 5) — уточняйте на месте.</p>
+          <div class="actions"><a class="btn" data-map="Ilha da Gigóia, Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Культура · Барра</div><h3>Cidade das Artes</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 5300</div><p>Огромный концертный комплекс: опера, концерты, спектакли, выставки. Территория открыта ежедневно 8–20, касса — вт–вс 13–19. Экскурсия по зданию — по предварительной записи.</p>
+          <div class="actions"><a class="btn" data-map="Cidade das Artes, Avenida das Américas 5300"><span class="emo" aria-hidden="true">🗺️</span>Карта</a><a class="btn ghost" href="https://cidadedasartes.rio.rj.gov.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Афиша</a></div></article>
+        <article class="card"><div class="tag gold">Спорт · Барра</div><h3>Museu Olímpico и Parque Olímpico</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Velódromo, Parque Olímpico da Barra</div><p>Олимпийский парк Игр-2016. В велодроме с августа 2025 работает Олимпийский музей; позже он стал открываться и по воскресеньям. Часы работы парка и музея найти не удалось — уточняйте перед поездкой.</p>
+          <div class="actions"><a class="btn" data-map="Museu Olímpico Velódromo Parque Olímpico da Barra"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Парк · Recreio</div><h3>Parque Natural de Marapendi</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Alfredo Baltazar da Silveira, Recreio</div><p>Заповедник у лагуны Marapendi: песчаная растительность restinga, дорожки, смотровые площадки. Вт–Вс 6–17, пн закрыто (по Riotur — уточняйте).</p>
+          <div class="actions"><a class="btn" data-map="Parque Natural Municipal de Marapendi"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Парк · Recreio</div><h3>Parque Chico Mendes</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Jarbas de Carvalho, 679, Recreio · (21) 2437-6400</div><p>Природный парк ~44 га и почти 5 км троп. Можно увидеть кайманов (jacaré-de-papo-amarelo), капибар и птиц; есть детская площадка. Вт–Вс с 8:00, закрытие в 17 или 18 — источники расходятся.</p>
+          <div class="actions"><a class="btn" data-map="Parque Natural Municipal Chico Mendes, Recreio"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Тропа · Recreio</div><h3>Pedra do Pontal</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Конец пляжа Recreio, у Praia da Macumba</div><p>Скала на краю пляжа. Пройти к ней по песчаной косе можно только в отлив — смотрите таблицу приливов. Подъём недолгий, последний участок крутой; время подъёма — от 15 минут до часа, источники расходятся. С вершины — вид на Recreio и Prainha.</p>
+          <div class="actions"><a class="btn" data-map="Pedra do Pontal, Recreio dos Bandeirantes"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+    </div>
+
+    <div data-group="fest">
+      <h2 class="sec">🎊 Праздники Рио — по календарю</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Праздник · 31 декабря</div><h3>Réveillon — Новый год на Копакабане</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>31 декабря, с 18:00 до утра</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Пляж Copacabana</div><p>Главная ночь года. В 2027 ждут около 2,5 млн человек. Основная сцена начинает в 18:00, ровно в полночь — 12 минут салюта с барж и шоу дронов. Принято одеваться в белое и перепрыгнуть 7 волн «на удачу». Салюты также во Фламенгу и в Пенье. Метро в этот вечер работает по специальным билетам — покупать заранее.</p>
+          <div class="actions"><a class="btn" data-map="Praia de Copacabana"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · 20 января</div><h3>São Sebastião — день покровителя Рио</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>20 января (в 2027 — среда), выходной</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Santuário Basílica dos Capuchinhos, R. Haddock Lobo 266, Tijuca → Catedral Metropolitana</div><p>Городской выходной. Мессы с 5:00, в 16:00 — традиционная процессия от базилики в Тижуке до кафедрального собора в Центре (около 5 км). Процессия внесена в список нематериального наследия города.</p>
+          <div class="actions"><a class="btn" data-map="Santuário Basílica de São Sebastião, Rua Haddock Lobo 266"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · январь — февраль</div><h3>Уличные блоки карнавала</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>с 16 января 2027; пик — 6–10 февраля</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>По всему городу, в т. ч. в Барре</div><p>Бесплатные уличные шествия с оркестрами — главное народное веселье. Официальный уличный карнавал 2027 стартует 16 января, сам карнавал — 6–10 февраля. Расписание блоков публикует Riotur. Мегаблоки собирают сотни тысяч человек — телефон и деньги держите при себе.</p>
+          <div class="actions"><a class="btn ghost" href="https://riotur.rio/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Riotur</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · 2 февраля</div><h3>День Йеманжи на Арпоадоре</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>2 февраля, ближе к вечеру</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Praia do Arpoador</div><p>Праздник богини моря в афробразильских религиях: шествие в белом, цветы и лодочки-подношения в море. В 2026 шествие начиналось в 16:00.</p>
+          <div class="actions"><a class="btn" data-map="Praia do Arpoador"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Спорт · февраль</div><h3>Rio Open — теннис ATP 500</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>13–21 февраля 2027</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Jockey Club Brasileiro, вход с Av. Mario Ribeiro, 410 (Лагоа/Гавеа)</div><p>Крупнейший теннисный турнир Южной Америки, грунт. В 2027 — с расширенной площадкой и центральным кортом на 9 500 мест. Билеты от R$ 70 до R$ 990.</p>
+          <div class="actions"><a class="btn" data-map="Jockey Club Brasileiro Gávea"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · 23 апреля</div><h3>День святого Георгия (São Jorge)</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>23 апреля (в 2027 — пятница), выходной</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Igreja Matriz de São Jorge, Quintino · Santuário na R. da Alfândega, 382, Centro</div><p>Выходной в штате Рио. Самый «народный» святой города: в Кинтину в 5 утра — салют и месса-«алворада», в 2026 было шоу дронов; в Центре программа начинается в 4:30 с оркестром морской пехоты. Весь день — толпы, красное и белое, музыка и еда.</p>
+          <div class="actions"><a class="btn" data-map="Igreja Matriz de São Jorge Quintino"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Спорт · май</div><h3>Maratona do Rio</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>27–30 мая 2027 (праздник Corpus Christi)</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Набережные Барры, Зоны Сул и Центра</div><p>Юбилейный 25-й марафон: забеги 5, 10, 21 и 42 км. Марафон 42 км и «челлендж» 21+42 в 2027 уже распроданы. Даже если не бежите — учтите перекрытия дорог.</p>
+          <div class="actions"><a class="btn ghost" href="https://maratonadorio.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Сайт</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · июнь — июль</div><h3>Festas Juninas — «деревенские» праздники</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>июнь — июль, по выходным</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Feira de São Cristóvão и арраяи по городу</div><p>Праздник урожая в честь святых Иоанна, Антония и Петра: кадрили (quadrilha), костюмы «в клетку», кукурузные сладости, глинтвейн quentão. Самый большой — на Feira de São Cristóvão по выходным; есть бесплатные — например, в Quinta da Boa Vista. Даты и цены меняются каждый год.</p>
+          <div class="actions"><a class="btn" data-map="Feira de São Cristóvão"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · октябрь</div><h3>Festa da Penha</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>октябрь — начало ноября</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Basílica Santuário de Nossa Senhora da Penha, Penha</div><p>Один из старейших праздников города (с XVIII века): мессы, самба, концерты, детская программа у церкви на скале. Идёт больше месяца. В 2026 прошла уже 391-я.</p>
+          <div class="actions"><a class="btn" data-map="Basílica Santuário Nossa Senhora da Penha Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Кино · октябрь</div><h3>Festival do Rio</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>обычно октябрь — даты 2027 не объявлены</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Кинотеатры по всему городу</div><p>Главный кинофестиваль Рио. Обычно проходит в октябре (в 2025 — 2–12 октября). Даты 2027 ещё не объявлены.</p>
+          <div class="actions"><a class="btn ghost" href="https://www.festivaldorio.com.br/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Сайт</a></div></article>
+        <article class="card"><div class="tag gold">Музыка · сентябрь 2028</div><h3>Rock in Rio</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>сентябрь 2028, дни не объявлены</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Cidade do Rock, Parque Olímpico (рядом с Баррой)</div><p>Один из крупнейших музыкальных фестивалей мира. Следующий в Рио — в сентябре 2028, точные дни пока не названы.</p>
+          <div class="actions"><a class="btn" data-map="Cidade do Rock Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a><a class="btn ghost" href="https://rockinrio.com/rio/" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>Сайт</a></div></article>
+        <article class="card"><div class="tag gold">Праздник · 29 декабря</div><h3>Шествие Йеманжи на Копакабане</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📅</span>29 декабря, около 15:00</div>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>От Mercadão de Madureira до Copacabana (Posto 4)</div><p>Предновогоднее шествие в честь богини моря: в белом, с лодочками-подношениями. Примерно в 15:00 участники собираются на пляже у Posto 4.</p>
+          <div class="actions"><a class="btn" data-map="Posto 4 Copacabana"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <p class="note">Даты на 2027 взяты из новостей и анонсов; программа праздников меняется каждый год — проверяйте ближе к дате.</p>
+    </div>
+
+    <div data-group="beach">
+      <h2 class="sec">🏖️ Пляжи</h2>
+      <div class="grid">
         <article class="card"><div class="tag gold">Пляж · дикий</div><h3>Prainha</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>За Recreio, по Av. Estado da Guanabara</div><p>Небольшой пляж в окружении гор, ~700 м. Сильные волны и течения — место сёрферов, плавать осторожно. Доступ ограничен ради охраны природы; в выходные приезжайте рано.</p>
           <div class="actions"><a class="btn" data-map="Prainha Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
@@ -1477,10 +1562,6 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
     <div data-group="parks">
       <h2 class="sec">🌿 Парки и природа</h2>
       <div class="grid">
-        <article class="card"><div class="tag gold">Парк · Барра</div><h3>Bosque da Barra</h3>
-          <span class="pill gold">🏖️ Барра</span>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 6000</div><p>Природный парк с озёрами, дорожками и детскими площадками. Вход бесплатный; Вт–Вс 7:00–17:00 (по Diário do Rio — уточняйте).</p>
-          <div class="actions"><a class="btn" data-map="Bosque da Barra, Avenida das Américas 6000, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Парк</div><h3>Jardim Botânico</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Jardim Botânico, 1008</div><p>Ботанический сад, основанный в 1808 году: аллея королевских пальм, оранжереи, орхидеи.</p>
           <div class="actions"><a class="btn" data-map="Jardim Botânico do Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
@@ -1514,6 +1595,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       </div>
     </div>
 
+    <p class="src">Барра и праздники: <a href="https://riotur.rio/que_fazer/parque-natural-municipal-de-marapendi/" target="_blank" rel="noopener">Riotur — Marapendi</a> · <a href="https://carioca.rio/servicos/informacoes-sobre-a-programacao-da-cidade-das-artes/" target="_blank" rel="noopener">carioca.rio — Cidade das Artes</a> · <a href="https://diariodorio.com/ilha-da-gigoia-melhores-bares-e-restaurantes-da-veneza-carioca/" target="_blank" rel="noopener">Diário do Rio — Gigóia</a> · <a href="https://www.essemundoenosso.com.br/o-que-fazer-na-ilha-da-gigoia/" target="_blank" rel="noopener">Ese mundo — Gigóia</a> · <a href="https://diariodorio.com/museu-olimpico-na-barra-amplia-funcionamento-e-passa-a-abrir-aos-domingos/" target="_blank" rel="noopener">Diário do Rio — Museu Olímpico</a> · <a href="https://riotur.rio/que_fazer/parque-natural-municipal-chico-mendes/" target="_blank" rel="noopener">Riotur — Chico Mendes</a> · <a href="https://www.diariodorio.com/pedra-do-pontal-uma-joia-da-natureza-encravada-no-recreio-dos-bandeirantes/" target="_blank" rel="noopener">Diário do Rio — Pedra do Pontal</a> · <a href="https://diariodorio.com/turismo-e-viagem/2026/12/28/reveillon-de-copacabana-deve-reunir-25-milhoes-de-pessoas-na-virada-para-2027.html" target="_blank" rel="noopener">Diário do Rio — Réveillon 2027</a> · <a href="https://www.acessa.com/noticias/2026/12/346915-reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos.html" target="_blank" rel="noopener">Acessa — салют и дроны</a> · <a href="https://diariodorio.com/rio-de-janeiro/2026/10/12/feriados-no-rio-de-janeiro-em-2027.html" target="_blank" rel="noopener">Diário do Rio — праздники 2027</a> · <a href="https://diariodorio.com/religiao/2026/12/26/santuario-basilica-de-sao-sebastiao-se-prepara-para-celebrar-o-dia-do-padroeiro-da-cidade-do-rio-de-janeiro.html" target="_blank" rel="noopener">Diário do Rio — São Sebastião</a> · <a href="https://diariodorio.com/carnaval/2026/09/17/blocos-de-rua-do-carnaval-2027-tem-ate-24-de-setembro-para-se-inscrever-no-rio.html" target="_blank" rel="noopener">Diário do Rio — блоки 2027</a> · <a href="https://www.brasildefato.com.br/2026/01/30/dia-de-iemanja-sera-marcado-por-tradicional-cortejo-e-celebracoes-na-praia-do-arpoador-no-rio-de-janeiro/" target="_blank" rel="noopener">Brasil de Fato — Йеманжа 2 февраля</a> · <a href="https://diariodorio.com/esporte/2026/09/29/rio-open-2027-confirma-joao-fonseca-e-anuncia-nova-estrutura-no-jockey-club.html" target="_blank" rel="noopener">Diário do Rio — Rio Open 2027</a> · <a href="https://diariodorio.com/sao-jorge-no-rio-veja-a-programacao-das-celebracoes-em-quintino-e-no-centro/" target="_blank" rel="noopener">Diário do Rio — São Jorge</a> · <a href="https://www.diariodorio.com/esporte/2026/08/28/maratona-do-rio-lanca-selo-de-25-anos-para-a-edicao-de-2027.html" target="_blank" rel="noopener">Diário do Rio — Maratona 2027</a> · <a href="https://www.timeout.com/pt/rio-de-janeiro/noite/sao-joao-da-feira-de-sao-cristovao" target="_blank" rel="noopener">Time Out — São João в São Cristóvão</a> · <a href="https://diariodorio.com/agenda/2026/10/07/festa-da-penha-tera-samba-shows-e-procissao-veja-a-programacao-completa.html" target="_blank" rel="noopener">Diário do Rio — Festa da Penha</a> · <a href="https://diariodorio.com/agenda/2026/09/13/rock-in-rio-confirma-volta-em-2028-apos-edicao-de-chuva.html" target="_blank" rel="noopener">Diário do Rio — Rock in Rio 2028</a> · <a href="https://www.brasildefato.com.br/2023/12/29/reveillon-no-rio-saiba-a-historia-da-festa-que-comecou-com-a-umbanda/" target="_blank" rel="noopener">Brasil de Fato — шествие 29 декабря</a></p>
     <p class="src">Источники: <a href="https://catracalivre.com.br/samba-em-rede/toda-segunda-tem-roda-de-samba-na-pedra-do-sal/" target="_blank" rel="noopener">Catraca Livre — Pedra do Sal</a> · <a href="https://riotur.rio/editorial/confira-todos-os-sambas-de-segunda-feira-no-rio/" target="_blank" rel="noopener">Riotur — самба по понедельникам</a> · <a href="https://diariodorio.com/carnaval/2026/09/10/liesa-divulga-calendario-dos-ensaios-tecnicos-para-o-rio-carnaval-2027.html" target="_blank" rel="noopener">Diário do Rio — репетиции 2027</a> · <a href="https://istoe.com.br/liesa-inicia-venda-ingressos-rio-carnaval-2027" target="_blank" rel="noopener">IstoÉ — билеты на карнавал</a> · <a href="https://riotur.rio/que_fazer/maracana/" target="_blank" rel="noopener">Riotur — Маракана</a> · <a href="https://www.tremdocorcovado.rio/" target="_blank" rel="noopener">Trem do Corcovado</a> · <a href="https://www.bondinho.com.br/" target="_blank" rel="noopener">Bondinho</a> · <a href="https://www.diariodorio.com/bosque-da-barra-um-dos-parques-naturais-mais-tradicionais-do-rio/" target="_blank" rel="noopener">Diário do Rio — Bosque da Barra</a> · <a href="https://diariodorio.com/praias-do-rio-de-janeiro-guia-completo-das-melhores-faixas-de-areia-da-cidade-para-turistas-e-moradores/" target="_blank" rel="noopener">Diário do Rio — пляжи</a> · <a href="https://www.timeout.com/rio-de-janeiro/attractions/praia-da-barra-da-tijuca" target="_blank" rel="noopener">Time Out — пляж Барры</a> · <a href="https://www.lonelyplanet.com/pois/395195" target="_blank" rel="noopener">Lonely Planet — Лагоа</a> · <a href="https://www.360meridianos.com/bicicleta-rio-de-janeiro/" target="_blank" rel="noopener">360meridianos — вело</a> · <a href="https://www.maladeaventuras.com/como-e-voar-de-parapente-no-rio-de-janeiro/" target="_blank" rel="noopener">Mala de Aventuras — параплан</a> · <a href="https://diariodorio.com/rio-de-janeiro/2026/11/02/queda-de-asa-delta-em-sao-conrado-deixa-dois-mortos.html" target="_blank" rel="noopener">Diário do Rio — авария дельтаплана</a></p>
   </main>
 </section>
