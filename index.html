@@ -279,7 +279,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
     <h2 class="sec">🧭 Разделы</h2>
     <div class="tiles">
       <a class="tile t1" href="#med"><span class="emo" aria-hidden="true">🏥</span><b>Медицина</b><span>Барра + город: больницы, UPA, 27 аптек 24/7</span></a>
-      <a class="tile t2" href="#food"><span class="emo" aria-hidden="true">🍽️</span><b>Еда</b><span>Европейская, славянская, ПП, бразильская, доставка</span></a>
+      <a class="tile t2" href="#food"><span class="emo" aria-hidden="true">🍽️</span><b>Еда</b><span>Европейская, славянская, ПП, бразильская, кондитерские, доставка</span></a>
       <a class="tile t3" href="#shops"><span class="emo" aria-hidden="true">🛍️</span><b>Магазины</b><span>Супермаркеты, ТЦ, рынки, дом, одежда</span></a>
       <a class="tile t4" href="#online"><span class="emo" aria-hidden="true">💻</span><b>Онлайн</b><span>Маркетплейсы и доставка продуктов</span></a>
     </div>
@@ -509,8 +509,8 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
   <div class="hero photo" style="--img:url('img/food.jpg')"><div class="wrap">
     <div class="eyebrow">Рио · Гастрономия</div>
     <h1>Где поесть</h1>
-    <p>Европейская, славянская, ПП, бразильская кухня и доставка · 🏖️ — места в Барре</p>
-    <div class="stats"><div><b>37</b><span>мест</span></div><div><b>8</b><span>в Барре</span></div><div><b>5</b><span>своя доставка</span></div><div><b>3</b><span>приложения</span></div></div>
+    <p>Европейская, славянская, ПП, бразильская, кондитерские и доставка · 🏖️ — места в Барре</p>
+    <div class="stats"><div><b>58</b><span>мест</span></div><div><b>20</b><span>в Барре</span></div><div><b>5</b><span>своя доставка</span></div><div><b>3</b><span>приложения</span></div></div>
   </div></div>
   <main>
     <div class="chips" data-filter="food">
@@ -519,6 +519,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       <button class="chip" aria-pressed="false" data-f="slav">🥟 Славянская</button>
       <button class="chip" aria-pressed="false" data-f="pp">🥗 ПП</button>
       <button class="chip" aria-pressed="false" data-f="br">🇧🇷 Бразильская</button>
+      <button class="chip" aria-pressed="false" data-f="bake">🥐 Кондитерские</button>
       <button class="chip" aria-pressed="false" data-f="del">🛵 Доставка</button>
     </div>
 
@@ -539,12 +540,28 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
         <article class="card"><div class="tag gold">Пиццерия · Жардин-Ботанику</div><h3>Bráz Pizzaria</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Maria Angélica, 129</div><p>Известная пиццерия из Сан-Паулу. Вс–чт 18:30–23:30, пт–сб 18:30–00:30. Есть доставка.</p>
           <div class="actions"><a class="btn" data-map="Bráz Pizzaria, Rua Maria Angélica 129, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
-        <article class="card"><div class="tag gold">Кондитерская · Центр · с 1894</div><h3>Confeitaria Colombo</h3>
-          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Gonçalves Dias, 32</div>
-          <p>Кафе в здании Belle Époque. Пирожные, кинжим (quindim), кофе.</p>
-          <div class="actions"><a class="btn" data-map="Confeitaria Colombo, Rua Gonçalves Dias 32, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Французская · Леблон</div><h3>Chez Claude</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Bernadotte, 26</div>
+          <p>Ресторан шефа Клода Труагро.</p>
+          <div class="actions"><a class="btn" data-map="Chez Claude, Rua Conde de Bernadotte 26, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Французская · Леблон</div><h3>Le Blond</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ataulfo de Paiva, 1321</div>
+          <p>Ресторан шефа Тома Труагро.</p>
+          <div class="actions"><a class="btn" data-map="Le Blond, Avenida Ataulfo de Paiva 1321, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Французское бистро · Леблон</div><h3>CT Boucherie</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Dias Ferreira, 636</div>
+          <p>Французское бистро-стейкхаус: мясо и гарниры подают по системе родизио.</p>
+          <div class="actions"><a class="btn" data-map="CT Boucherie, Rua Dias Ferreira 636, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Французская брассери · Леблон</div><h3>Brasserie Mimolette</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Afrânio de Melo Franco, 290 (ТЦ Shopping Leblon)</div>
+          <p>Французское бистро внутри ТЦ.</p>
+          <div class="actions"><a class="btn" data-map="Brasserie Mimolette, Shopping Leblon"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Французская · Леблон</div><h3>Le Vin</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ataulfo de Paiva, 270 (Rio Design Leblon)</div>
+          <p>Французская брассери и вино.</p>
+          <div class="actions"><a class="btn" data-map="Le Vin, Avenida Ataulfo de Paiva 270, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
-      <p class="note">Пиццу с доставкой — Parmê и Ferro e Farinha — смотри во вкладке «Доставка».</p>
+      <p class="note">Пиццу с доставкой — Parmê и Ferro e Farinha — смотри во вкладке «Доставка». Кондитерская Colombo переехала во вкладку «Кондитерские».</p>
     </div>
 
     <div data-group="slav">
@@ -565,6 +582,31 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
     <div data-group="pp">
       <h2 class="sec">🥗 ПП — здоровая еда</h2>
       <div class="grid">
+        <article class="card"><div class="tag gold">Фастфуд ПП · Барра</div><h3>Mr. Fit</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 700</div>
+          <p>Здоровые снеки, блюда и соки; есть варианты без глютена, лактозы и сахара.</p>
+          <div class="actions"><a class="btn" data-map="Mr. Fit Fast Food Saudável, Avenida das Américas 700, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">ПП-перекусы · Барра · доставка</div><h3>Root Fit Lanches</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 700</div>
+          <p>Здоровая еда, доставка через Rappi.</p>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br/restaurantes/900309745-root-fit-lanches" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>В Rappi</a><a class="btn" data-map="Root Fit Lanches Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Веган и вегетарианское · Барра</div><h3>Pitada Verde</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 5001</div>
+          <p>Веганское и вегетарианское меню, есть доставка через Rappi.</p><span class="pill">Веган</span>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br/restaurantes/900641626-pitada-verde" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>В Rappi</a><a class="btn" data-map="Pitada Verde, Avenida das Américas 5001, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">100% веган · Барра</div><h3>Vegan Way Barra</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>ТЦ BarraShopping, Av. das Américas, 4666</div>
+          <p>Полностью веганский ресторан в главном ТЦ Барры.</p><span class="pill">Веган</span>
+          <div class="actions"><a class="btn call" href="tel:+552131535700"><span class="emo" aria-hidden="true">📞</span>21 3153-5700</a><a class="btn" data-map="Vegan Way BarraShopping"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Цельные продукты · Барра</div><h3>Grão Integral</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 500, Downtown, bloco 6</div>
+          <p>Натуральная еда из цельных продуктов.</p>
+          <div class="actions"><a class="btn call" href="tel:+552124848080"><span class="emo" aria-hidden="true">📞</span>21 2484-8080</a><a class="btn" data-map="Grão Integral Downtown Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
         <article class="card"><div class="tag gold">Здоровая еда · салаты · своя доставка</div><h3>Delírio Tropical</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>Ипанема — R. Garcia d’Ávila; есть и другие точки</div><p>Салаты, боулы, сэндвичи. Заказы — через свой сайт; телефон точки в Центре — 21 2242-6369.</p><span class="pill">Свой сайт</span>
           <div class="actions"><a class="btn" href="https://encomendas.delirio.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>encomendas.delirio.com.br</a><a class="btn call" href="tel:+552122426369"><span class="emo" aria-hidden="true">📞</span>21 2242-6369</a><a class="btn" data-map="Delírio Tropical Ipanema"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
@@ -651,8 +693,69 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
         <article class="card"><div class="tag red">Michelin · Ботафогу</div><h3>Lasai</h3>
           <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Conde de Irajá, 191</div><p>Дегустационное меню, овощи с собственных органических огородов.</p>
           <div class="actions"><a class="btn" data-map="Lasai, Rua Conde de Irajá 191, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Ботеко · Санта-Тереза</div><h3>Bar do Mineiro</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Paschoal Carlos Magno, 99</div>
+          <p>Классический бар кухни штата Минас-Жерайс: фейжоада, вяленое мясо, фасоль. Рядом с Largo dos Guimarães.</p>
+          <div class="actions"><a class="btn call" href="tel:+552122219227"><span class="emo" aria-hidden="true">📞</span>21 2221-9227</a><a class="btn" data-map="Bar do Mineiro, Rua Paschoal Carlos Magno 99, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note"><strong>Por quilo</strong> — набираешь что хочешь со шведского стола, тарелку взвешивают, платишь за вес. Самый простой и недорогой обед в Рио.</p>
+    </div>
+
+    <div data-group="bake">
+      <h2 class="sec">🥐 Кондитерские и пекарни</h2>
+      <div class="grid">
+        <article class="card"><div class="tag gold">Пекарня · Жардин-Осеанику</div><h3>João Padeiro &amp; Co.</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Rodolfo Amoedo, 167</div>
+          <p>Хлеб на закваске, выпечка во французском стиле, бранчи, сэндвичи и пицца. Журнал Veja Rio называл её хлеб лучшим в Рио.</p><span class="pill gold">Лучший хлеб</span>
+          <div class="actions"><a class="btn" data-map="João Padeiro, Avenida Rodolfo Amoedo 167, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Пекарня · Барра</div><h3>Alvéole</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 500, bloco 9, loja 102 (Downtown)</div>
+          <p>Ремесленный хлеб и выпечка во французском стиле.</p>
+          <div class="actions"><a class="btn" data-map="Alvéole padaria, Avenida das Américas 500, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Кондитерская · Барра</div><h3>Rio Sucrée</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div>
+          <p>Французская техника и бразильские вкусы — красивая витрина десертов.</p>
+          <div class="actions"><a class="btn" data-map="Rio Sucrée Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Пекарня · Барра</div><h3>Barra Bakery</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>ТЦ Shopping Novo Leblon, Барра</div>
+          <p>Большая пекарня; обслуживание бывает небыстрым, но качество выпечки хвалят.</p>
+          <div class="actions"><a class="btn" data-map="Barra Bakery Shopping Novo Leblon"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Домашние сладости · Жардин-Осеанику</div><h3>Doces da Rita</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Жардин-Осеанику, Барра</div>
+          <p>Уютная семейная кондитерская с домашними десертами.</p>
+          <div class="actions"><a class="btn" data-map="Doces da Rita Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Без сахара · Барра</div><h3>Carolina Sales Confeitaria &amp; Café</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Барра-да-Тижука</div>
+          <p>Торты, бригадейро и десерты без рафинированного сахара — ПП-сладкое.</p><span class="pill">Без сахара</span>
+          <div class="actions"><a class="btn" data-map="Carolina Sales Confeitaria Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Кондитерская · Центр · с 1894</div><h3>Confeitaria Colombo</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. Gonçalves Dias, 32</div>
+          <p>Кафе в здании Belle Époque. Пирожные, кинжим (quindim), кофе.</p>
+          <div class="actions"><a class="btn" data-map="Confeitaria Colombo, Rua Gonçalves Dias 32, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Кондитерская · Центр · XIX век</div><h3>Casa Cavé</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Центр</div>
+          <p>Старинная кондитерская XIX века — тихая альтернатива Colombo, хвалят выпечку.</p>
+          <div class="actions"><a class="btn" data-map="Casa Cavé Centro Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Деликатесы и пекарня · Леблон</div><h3>Talho Capixaba</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. Ataulfo de Paiva, 1022</div>
+          <p>Давняя пекарня-деликатесная; местные называют её среди лучших мест для pão de queijo.</p>
+          <div class="actions"><a class="btn" data-map="Talho Capixaba, Avenida Ataulfo de Paiva 1022, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Пекарня · Ботафогу</div><h3>The Slow Bakery</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>R. General Polidoro, 25</div>
+          <p>Хлеб на закваске.</p>
+          <div class="actions"><a class="btn" data-map="The Slow Bakery, Rua General Polidoro 25, Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Пекарня · Ипанема · 24 часа</div><h3>Padaria Ipanema</h3>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Ипанема</div>
+          <p>Классическая районная пекарня с прилавком; после ремонта работает круглосуточно.</p>
+          <div class="actions"><a class="btn" data-map="Padaria Ipanema Rio de Janeiro"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+      </div>
+      <p class="note"><strong>Padaria</strong> — пекарня, <strong>confeitaria</strong> — кондитерская. Обязательно попробуй <strong>pão de queijo</strong> (сырные булочки) и <strong>brigadeiro</strong> (шоколадные конфеты из сгущёнки).</p>
     </div>
 
     <div data-group="del">
@@ -686,6 +789,16 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
         <article class="card"><div class="tag">Доставка · еда и продукты</div><h3>Rappi</h3>
           <p>Рестораны, супермаркеты, аптеки. Rappi Turbo — быстрая доставка продуктов.</p>
           <div class="actions"><a class="btn" href="https://www.rappi.com.br" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>rappi.com.br</a></div></article>
+        <article class="card"><div class="tag gold">ПП · доставка Rappi · Барра</div><h3>Root Fit Lanches</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 700</div>
+          <p>Здоровые перекусы с доставкой по Барре.</p>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br/restaurantes/900309745-root-fit-lanches" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>В Rappi</a><a class="btn" data-map="Root Fit Lanches Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
+        <article class="card"><div class="tag gold">Веган · доставка Rappi · Барра</div><h3>Pitada Verde</h3>
+          <span class="pill gold">🏖️ Барра</span>
+          <div class="addr"><span class="emo" aria-hidden="true">📍</span>Av. das Américas, 5001</div>
+          <p>Веганская и вегетарианская еда с доставкой.</p>
+          <div class="actions"><a class="btn" href="https://www.rappi.com.br/restaurantes/900641626-pitada-verde" target="_blank" rel="noopener"><span class="emo" aria-hidden="true">🔗</span>В Rappi</a><a class="btn" data-map="Pitada Verde Barra da Tijuca"><span class="emo" aria-hidden="true">🗺️</span>Карта</a></div></article>
       </div>
       <p class="note">У Parmê есть точки в Барре и Recreio — на сайте выбери ближайшую. Хочешь заказать у конкретного ресторана — найди его в iFood или Rappi; ещё стоит заглянуть в Instagram заведения: иногда там указан собственный сайт или WhatsApp для заказа. Keeta (Meituan) в Рио не работает.</p>
     </div>
@@ -716,7 +829,7 @@ nav.bottom a:not([aria-current=page]) .emo{opacity:.75}
       </div>
     </div>
 
-    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a> · <a href="https://www.riotur.rio/en/restaurants/mocellin-steak" target="_blank" rel="noopener">Riotur — Mocellin</a> · <a href="https://blog.espaces.com.br/restaurantes-barra-da-tijuca/" target="_blank" rel="noopener">Espaces — рестораны Барры</a> · <a href="https://www.tripadvisor.com/Restaurants-g303506-zfn15621792-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Барра</a> · <a href="https://www.yelp.com/search?find_desc=Restaurants&find_loc=Barra+da+Tijuca%2C+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener">Yelp — Барра</a> · <a href="https://bafafa.com.br/mais-coisas/jornal-bafafa/fundado-em-1948-restaurante-a-polonesa-fecha-as-portas-em-copacabana" target="_blank" rel="noopener">Bafafá — закрытие A Polonesa</a> · <a href="https://www.tripadvisor.com/ShowUserReviews-g303509-d2235358-r524974163-Dona_Irene-Teresopolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Dona Irene</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303504-d28147070-Reviews-Romano_Russo-Petropolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Romano Russo</a></p>
+    <p class="src">Источники: <a href="https://culinarybackstreets.com/stories/rio/the-essentials-9" target="_blank" rel="noopener">Culinary Backstreets</a> · <a href="https://www.leftturnstravel.com/post/the-best-classic-restaurants-in-rio-de-janeiro-from-botecos-to-churrascarias" target="_blank" rel="noopener">Left Turns Travel</a> · <a href="https://brazilcore.com/where-to-eat-in-rio-brazil-restaurant-guide/" target="_blank" rel="noopener">Brazilcore</a> · <a href="https://planrio.com/rio-food-delivery-guide" target="_blank" rel="noopener">PlanRio — доставка</a> · <a href="https://nomada.tools/directory/food-delivery/brazil" target="_blank" rel="noopener">Nomada</a> · <a href="https://delivery.parme.com.br/" target="_blank" rel="noopener">Parmê</a> · <a href="https://www.yelp.com/biz/del%C3%ADrio-tropical-rio-de-janeiro-10" target="_blank" rel="noopener">Yelp — Delírio Tropical</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d8768914-Reviews-Gula_Gula_Restaurante-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Gula Gula</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303506-d1062904-Reviews-Polis_Sucos-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Polis Sucos</a> · <a href="https://www.ferroefarinha.com.br/" target="_blank" rel="noopener">Ferro e Farinha</a> · <a href="https://en.wikipedia.org/wiki/Koni_Store" target="_blank" rel="noopener">Wikipedia — Koni</a> · <a href="https://goingtorio.com/blog/best-restaurants-ipanema-rio-de-janeiro" target="_blank" rel="noopener">Going to Rio</a> · <a href="https://www.freecityguides.io/en/city/rio-de-janeiro/restaurants" target="_blank" rel="noopener">Free City Guides</a> · <a href="https://planrio.com/best-por-quilo-rio" target="_blank" rel="noopener">PlanRio — por quilo</a> · <a href="https://eatingtheworld.net/tag/acai/" target="_blank" rel="noopener">Eating the World — асаи</a> · <a href="https://www.grupodicas.com/onde-tomar-acai-no-rio-de-janeiro/" target="_blank" rel="noopener">Grupo Dicas — асаи</a> · <a href="https://www.rioculturalsecrets.com/rios-best-acai-bowls/" target="_blank" rel="noopener">Rio Cultural Secrets</a> · <a href="https://www.riotur.rio/en/restaurants/mocellin-steak" target="_blank" rel="noopener">Riotur — Mocellin</a> · <a href="https://blog.espaces.com.br/restaurantes-barra-da-tijuca/" target="_blank" rel="noopener">Espaces — рестораны Барры</a> · <a href="https://www.tripadvisor.com/Restaurants-g303506-zfn15621792-Rio_de_Janeiro_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Барра</a> · <a href="https://www.yelp.com/search?find_desc=Restaurants&find_loc=Barra+da+Tijuca%2C+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener">Yelp — Барра</a> · <a href="https://bafafa.com.br/mais-coisas/jornal-bafafa/fundado-em-1948-restaurante-a-polonesa-fecha-as-portas-em-copacabana" target="_blank" rel="noopener">Bafafá — закрытие A Polonesa</a> · <a href="https://www.tripadvisor.com/ShowUserReviews-g303509-d2235358-r524974163-Dona_Irene-Teresopolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Dona Irene</a> · <a href="https://www.tripadvisor.com/Restaurant_Review-g303504-d28147070-Reviews-Romano_Russo-Petropolis_State_of_Rio_de_Janeiro.html" target="_blank" rel="noopener">Tripadvisor — Romano Russo</a> · <a href="https://planrio.com/best-padarias-rio" target="_blank" rel="noopener">PlanRio — пекарни</a> · <a href="https://planrio.com/best-pao-de-queijo-rio" target="_blank" rel="noopener">PlanRio — pão de queijo</a> · <a href="https://riodejaneiroportal.com.br/as-melhores-docerias-na-barra-da-tijuca-no-rj/" target="_blank" rel="noopener">Кондитерские Барры</a> · <a href="https://visitrio.com.br/padarias-artesanais-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — пекарни</a> · <a href="https://www.odiariodeumaviajante.com.br/locais-para-tomar-cafe-na-barra-da-tijuca/" target="_blank" rel="noopener">Завтраки в Барре</a> · <a href="https://visitrio.com.br/restaurantes-franceses-rio-de-janeiro/" target="_blank" rel="noopener">Visit Rio — французские</a> · <a href="https://youmustgo.com.br/8-restaurantes-franceses-no-rio/" target="_blank" rel="noopener">You Must Go — французские</a> · <a href="https://www.foodtosave.com.br/onde-estamos/rj/rio-de-janeiro/barra-da-tijuca/mr-fit-fast-food-saudavel" target="_blank" rel="noopener">Mr. Fit</a> · <a href="https://www.barradatijuca.com.br/canal/restaurante/vegan-way-barra/" target="_blank" rel="noopener">Vegan Way Barra</a> · <a href="https://www.barradatijuca.com.br/canal/restaurante/vegano/" target="_blank" rel="noopener">Веган в Барре</a> · <a href="https://diariosgastronomicos.com.br/bar-do-mineiro-da-carne-seca-ao-impecavel-feijao/" target="_blank" rel="noopener">Bar do Mineiro</a></p>
   </main>
 </section>
 
